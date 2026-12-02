@@ -1,80 +1,88 @@
-/* Colours live in one place so dark mode only has to change these */
+/* Colours live in one place so dark mode only has to change these.
+   Theme: "editorial paper" - warm paper, ink text, terracotta ink accents, like a trusted
+   official form reimagined. Dark mode is the same idea in ink: dark paper, cream text. */
 :root {
-  --bg: #ffffff;
-  --card: #ffffff;
-  --text: #0f1f3a;
-  --muted: #5b6a82;
-  --border: #e1e8f2;
-  --navy: #0b1f3a;
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --primary-soft: #eaf1ff;
-  --ok: #15803d;
-  --ok-soft: #e8f7ee;
-  --warn: #b45309;
-  --warn-soft: #fff4e0;
-  --danger: #b91c1c;
-  --danger-soft: #fdeeee;
-  --surface: #f5f8fc;
+  --bg: #F6F0E4;          /* paper */
+  --card: #FFFBF2;        /* a fresh sheet on the paper */
+  --text: #1E1A14;        /* ink */
+  --muted: #6B5A44;
+  --border: #E2D3B6;
+  --border-strong: #B79C74;
+  --navy: #1E1A14;
+  --primary: #A8471A;     /* terracotta ink */
+  --primary-hover: #8E3A12;
+  --primary-soft: #F5E1CF;
+  --ok: #1F6B3A;
+  --ok-soft: #E3EFDF;
+  --warn: #8F4F00;
+  --warn-soft: #F8E7C8;
+  --danger: #A12A22;
+  --danger-soft: #F7DDD7;
+  --surface: #EFE6D3;
 
   /* Section backgrounds */
-  --band-blue: #eef4ff;
-  --band-cream: #fff8ec;
-  --band-warn: #fff3dd;
+  --band-blue: #F1E9D8;
+  --band-cream: #F1E9D8;
+  --band-warn: #F4E4C4;
 
   /* Illustration colours */
-  --art-blob: #dbe7ff;
-  --art-paper: #ffffff;
-  --art-stroke: #c9d6ee;
-  --art-line: #d6e0ee;
-  --art-skin: #f1c19c;
-  --art-hair: #1f2937;
-  --art-kurta: #f59e0b;
-  --art-green: #22c55e;
+  --art-blob: #F0DCC4;
+  --art-paper: #FFFBF2;
+  --art-stroke: #CDB894;
+  --art-line: #DCCBAA;
+  --art-skin: #E5B58F;
+  --art-hair: #2B241B;
+  --art-kurta: #C2611E;
+  --art-green: #2F8A4C;
 
-  --shadow: 0 1px 2px rgba(15, 31, 58, 0.05), 0 8px 24px rgba(15, 31, 58, 0.06);
-  --shadow-hover: 0 6px 14px rgba(15, 31, 58, 0.08), 0 18px 36px rgba(15, 31, 58, 0.1);
+  /* Printed, not floating: a hard offset shadow like a stamp or a stacked sheet */
+  --shadow: 0 1px 0 rgba(30, 26, 20, 0.04);
+  --shadow-hover: 4px 4px 0 var(--border-strong);
   --header-h: 76px; /* floating header bar incl. its outer padding */
 
   /* Category tints */
-  --cat-bank: #e7efff;        --cat-bank-ink: #1d4ed8;
-  --cat-government: #fff0e3;  --cat-government-ink: #c2410c;
-  --cat-uttarakhand: #e5f6ec; --cat-uttarakhand-ink: #15803d;
-  --cat-scholarship: #f1ebff; --cat-scholarship-ink: #6d28d9;
-  --cat-college: #fdecf2;     --cat-college-ink: #be185d;
+  --cat-bank: #E6ECF3;        --cat-bank-ink: #23466E;
+  --cat-government: #F6E3D2;  --cat-government-ink: #8E3A12;
+  --cat-uttarakhand: #E3EFDF; --cat-uttarakhand-ink: #1F6B3A;
+  --cat-scholarship: #ECE5F3; --cat-scholarship-ink: #553482;
+  --cat-college: #F5E1E6;     --cat-college-ink: #8A2445;
+
+  --serif: "Fraunces", "Noto Serif Devanagari", Georgia, serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0b1424;
-    --card: #12203a;
-    --text: #e8eef8;
-    --muted: #9fb0c8;
-    --border: #22324f;
-    --primary: #6b9bff;
-    --primary-hover: #8fb3ff;
-    --primary-soft: #172a52;
-    --ok: #4ade80;
-    --ok-soft: #10301f;
-    --warn: #fbbf24;
-    --warn-soft: #33270d;
-    --danger: #f87171;
-    --danger-soft: #3a1515;
-    --surface: #0f1b30;
-    --band-blue: #0f1d38;
-    --band-cream: #16182a;
-    --band-warn: #2a210d;
-    --art-blob: #1a2c55;
-    --art-paper: #1b2a48;
-    --art-stroke: #2f4370;
-    --art-line: #34496f;
+    --bg: #16120D;
+    --card: #201A13;
+    --text: #F3EAD8;
+    --muted: #C2B193;
+    --border: #3A3024;
+    --border-strong: #6B5A44;
+    --navy: #0E0B08;
+    --primary: #EE9A5F;
+    --primary-hover: #F4B184;
+    --primary-soft: #3D2716;
+    --ok: #7CCB93;
+    --ok-soft: #1E3324;
+    --warn: #F2B45C;
+    --warn-soft: #3A2A12;
+    --danger: #F08A80;
+    --danger-soft: #3A1915;
+    --surface: #2A2219;
+    --band-blue: #1C1711;
+    --band-cream: #1C1711;
+    --band-warn: #241C10;
+    --art-blob: #3A2A1A;
+    --art-paper: #2A2219;
+    --art-stroke: #5A4A36;
+    --art-line: #4A3D2C;
     --shadow: none;
-    --shadow-hover: 0 0 0 1px var(--primary);
-    --cat-bank: #172a52;        --cat-bank-ink: #8fb3ff;
-    --cat-government: #3a2414;  --cat-government-ink: #fdba74;
-    --cat-uttarakhand: #10301f; --cat-uttarakhand-ink: #6ee7a8;
-    --cat-scholarship: #26184a; --cat-scholarship-ink: #c4b5fd;
-    --cat-college: #3a1426;     --cat-college-ink: #f9a8d4;
+    --shadow-hover: 4px 4px 0 #4A3D2C;
+    --cat-bank: #1E2A38;        --cat-bank-ink: #A9C4E6;
+    --cat-government: #3D2716;  --cat-government-ink: #F4B184;
+    --cat-uttarakhand: #1E3324; --cat-uttarakhand-ink: #9AD9AC;
+    --cat-scholarship: #2C2238; --cat-scholarship-ink: #CDB6EE;
+    --cat-college: #38202A;     --cat-college-ink: #F0AFC2;
   }
 }
 
@@ -89,7 +97,7 @@ body {
   color: var(--text);
   -webkit-text-size-adjust: 100%;
   /* Long web addresses or document names must wrap instead of widening the page */
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 html:lang(hi) body { font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif; }
 
@@ -995,3 +1003,172 @@ a.tool { text-decoration: none; color: inherit; }
 /* Forms with many pages (marriage registration has 16): the page tabs scroll sideways on their own */
 .page-tabs { overflow-x: auto; scrollbar-width: thin; padding-bottom: 4px; overscroll-behavior-x: contain; }
 .page-tab { flex: none; }
+
+/* ======================================================================
+   Editorial paper theme
+   Paper, ink and stamps: the look of a trusted official form, made friendly.
+   Everything here only restyles; colours come from the tokens at the top.
+   ====================================================================== */
+
+/* Paper grain (very faint) */
+body {
+  background-color: var(--bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.35 0 0 0 0 0.2 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Serif headlines, sans body text */
+h1, h2, h3, .band-title, .hero h1, .tile-name, .ask-title, .checklist-head h2, #form-header h1 {
+  font-family: var(--serif);
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  font-variation-settings: "opsz" 96;
+}
+html:lang(hi) h1, html:lang(hi) h2, html:lang(hi) h3, html:lang(hi) .band-title, html:lang(hi) .hero h1 {
+  font-family: "Noto Serif Devanagari", var(--serif);
+  letter-spacing: 0;
+}
+
+/* Header: a sheet of paper with a printed rule underneath */
+.site-header .header-row {
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 0 var(--border);
+}
+.brand-text strong { font-family: var(--serif); font-weight: 700; font-size: 21px; letter-spacing: -0.01em; }
+.brand-mark, .footer-brand .brand-mark {
+  background: var(--text); color: var(--bg);
+  font-family: "Noto Serif Devanagari", serif; font-weight: 700;
+  border-radius: 8px;
+}
+.site-header .main-nav a { color: var(--text); font-weight: 600; }
+.site-header .main-nav a:hover { background: var(--surface); color: var(--primary); }
+
+/* Ink buttons with a printed offset shadow */
+.btn-glow, .search-go, .ask-action, .ask-send, .ask-fab {
+  background: var(--text); color: var(--bg);
+  border: 1.5px solid var(--text);
+  box-shadow: 3px 3px 0 var(--primary);
+  border-radius: 10px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-glow:hover, .search-go:hover, .ask-action:hover, .ask-send:hover, .ask-fab:hover {
+  filter: none; transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--primary);
+}
+.btn-glow:active, .search-go:active, .ask-action:active, .ask-fab:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--primary); }
+.ask-fab { border-radius: 999px; }
+.ask-fab.is-open { background: var(--text); }
+.ask-more { background: var(--card); color: var(--text); border-color: var(--border-strong); box-shadow: 3px 3px 0 var(--border-strong); }
+.more-btn { border: 1.5px solid var(--text); color: var(--text); background: var(--card); border-radius: 10px; box-shadow: 3px 3px 0 var(--border-strong); }
+.more-btn:hover { background: var(--card); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--border-strong); }
+
+/* Selected states: ink fill with paper text (inverts nicely in dark mode) */
+.lang-toggle { border-color: var(--border-strong); }
+.site-header .lang-toggle button { color: var(--muted); }
+.site-header .lang-toggle button.active, .view-tab.active, .page-tab.active, .tool.active {
+  background: var(--text); border-color: var(--text); color: var(--bg);
+}
+.chip-indicator { background: var(--text); border-radius: 999px; }
+.chip { background: var(--card); border: 1.5px solid var(--border); }
+.chip.active { color: var(--bg); }
+.size-btn { background: var(--card); border-color: var(--border-strong); }
+.size-btn[data-size="2"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+/* Eyebrows: a small printed label with a rule, like a form section heading */
+.eyebrow {
+  background: none; border: 0; padding: 0; border-radius: 0;
+  color: var(--primary); letter-spacing: 0.14em; font-size: 12.5px;
+}
+.eyebrow-dot { width: 26px; height: 1.5px; border-radius: 0; background: currentColor; box-shadow: none; animation: none; }
+
+/* Hero: ruled lines like a form, a margin rule, and a stamp on the preview */
+.hero {
+  background:
+    linear-gradient(90deg, transparent calc(clamp(16px, 4vw, 72px) - 14px), color-mix(in srgb, var(--primary) 35%, transparent) calc(clamp(16px, 4vw, 72px) - 14px), color-mix(in srgb, var(--primary) 35%, transparent) calc(clamp(16px, 4vw, 72px) - 13px), transparent calc(clamp(16px, 4vw, 72px) - 13px)),
+    repeating-linear-gradient(180deg, transparent 0 37px, color-mix(in srgb, var(--border) 70%, transparent) 37px 38px);
+}
+.hero h1 { font-size: clamp(42px, 5.6vw, 78px); line-height: 1.02; font-weight: 700; max-width: 14ch; }
+.accent-line {
+  font-family: var(--serif); font-style: italic; font-weight: 600;
+  font-size: clamp(26px, 2.8vw, 40px); color: var(--primary); transform: none; margin-top: 8px;
+}
+html:lang(hi) .accent-line { font-family: "Noto Serif Devanagari", var(--serif); font-style: normal; }
+.search {
+  background: var(--card); border: 1.5px solid var(--text); border-radius: 12px;
+  box-shadow: 4px 4px 0 var(--border-strong);
+}
+.search:focus-within { border-color: var(--primary); box-shadow: 4px 4px 0 var(--primary); }
+.pop { background: var(--card); border: 1.5px solid var(--border); border-radius: 999px; }
+.pop:hover { border-color: var(--text); color: var(--text); }
+.hero-visual { position: relative; }
+.stamp {
+  position: absolute; z-index: 3; top: -18px; right: -8px;
+  max-width: 190px; padding: 8px 14px; text-align: center;
+  font: 800 12px/1.25 "Inter", "Noto Sans Devanagari", sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ok); border: 2.5px double var(--ok); border-radius: 8px;
+  background: color-mix(in srgb, var(--card) 85%, transparent);
+  transform: rotate(-7deg); pointer-events: none;
+}
+
+/* Cards: sheets of paper that lift like a stack when you point at them */
+.form-card, #list-view .form-card, .life-panel, .mock, .box, .panel, .cat-tile, .change-row, .checklist {
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px; box-shadow: none;
+}
+#list-view .form-card { background: var(--card); border-color: var(--border); }
+.form-card:hover, #list-view .form-card:hover, .mock:hover {
+  transform: translate(-2px, -2px); border-color: var(--text); box-shadow: 4px 4px 0 var(--border-strong);
+}
+.change-row { border-radius: 0; border-width: 0 0 1px; background: none; }
+.card-icon { border-radius: 8px; }
+.card-name { font-weight: 650; }
+
+/* Badges become rubber stamps */
+.badge {
+  background: transparent; border: 1.5px solid currentColor; border-radius: 4px;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase;
+  padding: 1px 6px; transform: rotate(-2deg);
+}
+.badge-ok { color: var(--ok); }
+.badge-warn { color: var(--warn); }
+.badge-muted { color: var(--muted); }
+html:lang(hi) .badge { letter-spacing: 0; text-transform: none; }
+
+/* "What's happening in your life?": tiles look like the tick boxes on a form */
+.life-tile { background: var(--card); border: 1.5px solid var(--border); border-radius: 10px; }
+.life-tile:hover { background: var(--card); border-color: var(--text); }
+.life-tile.active { background: var(--card); border-color: var(--text); box-shadow: 3px 3px 0 var(--primary); }
+.life-icon { background: var(--surface); color: var(--text); border-radius: 6px; border: 1.5px solid var(--border-strong); }
+.life-tile.active .life-icon { background: var(--text); color: var(--bg); border-color: var(--text); }
+.life-panel { box-shadow: 6px 6px 0 var(--border); }
+.life-need { color: var(--primary); }
+.life-link:hover, .life-link:focus-visible { background: var(--surface); color: var(--text); }
+
+/* Section dividers: a printed double rule */
+#list-view .band + .band { border-top: 3px double var(--border-strong); }
+
+/* Form page: ink pins and a terracotta spotlight */
+.pin { border-color: var(--primary); color: var(--primary); background: var(--card); }
+.pin.active { background: var(--primary); border-color: var(--primary); color: var(--bg); }
+.spot { border-color: var(--primary) !important; }
+@keyframes spot-pulse { 50% { border-color: var(--warn); } }
+.flow-step.active .flow-dot, .flow-dot { font-family: var(--serif); }
+.tool { background: var(--card); border: 1.5px solid var(--border); border-radius: 10px; }
+.tool:hover { border-color: var(--text); }
+
+/* Ask Saathi panel on paper */
+.ask-panel { background: var(--card); border: 1.5px solid var(--text); border-radius: 14px; box-shadow: 6px 6px 0 var(--border-strong); }
+.ask-bot { background: var(--surface); }
+.ask-user { background: var(--text); color: var(--bg); }
+.ask-chip { background: var(--card); color: var(--text); border-color: var(--border-strong); }
+.ask-chip:hover { border-color: var(--text); background: var(--surface); }
+
+/* Footer stays dark ink in both modes */
+.site-footer { background: #1E1A14; color: rgba(243, 234, 216, 0.75); }
+.site-footer .brand-mark { background: #F3EAD8; color: #1E1A14; }
+
+@media (max-width: 960px) {
+  .stamp { top: -14px; right: 4px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .form-card:hover, .mock:hover, .btn-glow:hover, .search-go:hover { transform: none; }
+}

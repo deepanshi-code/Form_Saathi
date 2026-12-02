@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Inter for text, Plus Jakarta Sans for headlines, Noto Sans Devanagari for Hindi,
        Caveat (English) and Kalam (Hindi) for the handwritten accent line -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Caveat:wght@600;700&family=Kalam:wght@400;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261125-5">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261202-1">
 </head>
 <body>
   <a class="skip-link" href="#main" id="skip-link" data-text="skip"></a>
@@ -79,6 +79,7 @@
           </div>
           <!-- The real PAN form with one box spotlighted, as in the guide -->
           <div class="hero-visual" id="preview">
+            <span class="stamp" data-text="stamp" aria-hidden="true"></span>
             <a class="mock" href="#form/pan-application" id="mock">
               <span class="mock-bar"><i></i><i></i><i></i><b id="mock-title"></b></span>
               <span class="mock-sheet"><span class="mock-inner" id="mock-inner">
@@ -219,13 +220,13 @@
   </footer>
 
   <!-- All form guides in one file (built by tools/build-data.mjs from forms/*.js), then the catalog and the app -->
-  <script src="forms/bundle.js?v=20261125-5"></script>
-  <script src="forms/catalog.js?v=20261125-5"></script>
-  <script src="forms/layout.js?v=20261125-5"></script>
-  <script src="app.js?v=20261125-5"></script>
+  <script src="forms/bundle.js?v=20261202-1"></script>
+  <script src="forms/catalog.js?v=20261202-1"></script>
+  <script src="forms/layout.js?v=20261202-1"></script>
+  <script src="app.js?v=20261202-1"></script>
   <!-- config.js switches on the optional AI answers (see worker/README.md) -->
-  <script src="config.js?v=20261125-5"></script>
-  <script src="search.js?v=20261125-5"></script>
-  <script src="assistant.js?v=20261125-5"></script>
+  <script src="config.js?v=20261202-1"></script>
+  <script src="search.js?v=20261202-1"></script>
+  <script src="assistant.js?v=20261202-1"></script>
 </body>
 </html>

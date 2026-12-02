@@ -27,6 +27,10 @@ const ASK = {
     none: "Sorry, I couldn't find that. Try simple words like PAN, bank account, passport, scholarship or marriage.",
     noMic: "Voice input isn't supported in this browser. Please type instead.",
     micError: "I couldn't hear that. Please try again or type.",
+    micBlocked: "Microphone permission is off. Click the lock icon next to the website address, allow the microphone, then try again.",
+    micNoDevice: "No microphone was found on this device. Please type instead.",
+    micNetwork: "Voice typing needs Google's speech service, which this browser blocks (Brave does this for privacy). Please use Chrome or Edge for voice, or type here.",
+    micBrave: "Voice typing doesn't work in Brave (it blocks the speech service for privacy). Please use Chrome or Edge for voice, or type here.",
     note: "Answers come only from the verified guides on this site.",
     aiLabel: "Saathi AI (beta)",
     aiThinking: "Reading the guides…",
@@ -57,6 +61,10 @@ const ASK = {
     none: "माफ़ कीजिए, यह नहीं मिला। आसान शब्द लिखें, जैसे पैन, बैंक खाता, पासपोर्ट, छात्रवृत्ति या शादी।",
     noMic: "इस ब्राउज़र में बोलकर पूछना नहीं चलता। कृपया लिखकर पूछें।",
     micError: "आवाज़ साफ़ नहीं आई। फिर से कोशिश करें या लिखें।",
+    micBlocked: "माइक्रोफ़ोन की अनुमति बंद है। वेबसाइट के पते के पास ताले वाले निशान पर क्लिक करके माइक्रोफ़ोन चालू करें, फिर दोबारा कोशिश करें।",
+    micNoDevice: "इस डिवाइस में माइक्रोफ़ोन नहीं मिला। कृपया लिखकर पूछें।",
+    micNetwork: "बोलकर लिखने के लिए Google की स्पीच सेवा चाहिए, जिसे यह ब्राउज़र रोकता है (Brave प्राइवेसी के लिए ऐसा करता है)। बोलने के लिए Chrome या Edge इस्तेमाल करें, या यहाँ लिखें।",
+    micBrave: "Brave में बोलकर लिखना नहीं चलता (वह प्राइवेसी के लिए स्पीच सेवा रोकता है)। बोलने के लिए Chrome या Edge इस्तेमाल करें, या यहाँ लिखें।",
     note: "जवाब सिर्फ़ इस साइट की जाँची हुई गाइड से आते हैं।",
     aiLabel: "साथी AI (बीटा)",
     aiThinking: "गाइड पढ़ रहा हूँ…",
@@ -238,8 +246,12 @@ function askStopMic() {
   $("ask-input").placeholder = ASK[lang].placeholder;
 }
 
+// Brave has the speech API but blocks the Google service behind it, so voice always fails there.
+const isBrave = Boolean(navigator.brave);
+
 function askMic() {
   if (!SpeechRec) { askAdd("bot", [askText(ASK[lang].noMic)]); return; }
+  if (isBrave) { askAdd("bot", [askText(ASK[lang].micBrave)]); return; }
   if (askState.listening) { askStopMic(); return; }
   const rec = new SpeechRec();
   rec.lang = lang === "hi" ? "hi-IN" : "en-IN";
@@ -259,7 +271,17 @@ function askMic() {
       $("ask-input").value = "";
     }
   };
-  rec.onerror = () => { askStopMic(); askAdd("bot", [askText(ASK[lang].micError)]); };
+  // Say what actually went wrong, so the person knows what to do.
+  rec.onerror = e => {
+    askStopMic();
+    const t = ASK[lang];
+    const message = {
+      "not-allowed": t.micBlocked, "service-not-allowed": t.micBlocked,
+      "audio-capture": t.micNoDevice,
+      "network": t.micNetwork
+    }[e.error] || t.micError;
+    if (e.error !== "aborted") askAdd("bot", [askText(message)]);
+  };
   rec.onend = () => { if (askState.listening) askStopMic(); };
   try { rec.start(); } catch { askStopMic(); }
 }

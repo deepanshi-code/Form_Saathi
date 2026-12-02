@@ -6,7 +6,7 @@
 // - Form page images: use the saved copy first (they never change), else download and save.
 // Only forms the person has opened before are available offline.
 
-const CACHE = "form-saathi-v2";
+const CACHE = "form-saathi-v3";
 const SHELL = [
   "./", "index.html", "style.css", "app.js", "search.js", "assistant.js", "config.js",
   "forms/bundle.js", "forms/catalog.js", "forms/layout.js", "img/preview.png"
