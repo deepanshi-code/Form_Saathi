@@ -48,7 +48,8 @@ window.CATALOG = {
   "form-a2-lrs":             { icon: "rupee",       short: { en: "Send money abroad (Form A2)", hi: "विदेश पैसे भेजना (फॉर्म A2)" } },
   "police-clearance-certificate": { icon: "shield",      short: { en: "Police Clearance Certificate (PCC)", hi: "पुलिस क्लीयरेंस सर्टिफिकेट (PCC)" } },
   "sbi-cheque-book":         { icon: "bank",        short: { en: "Cheque book request (SBI)", hi: "चेक बुक मँगाना (एसबीआई)" } },
-  "fill-cheque":             { icon: "bank",        short: { en: "How to fill a cheque", hi: "चेक कैसे भरें" } }
+  "fill-cheque":             { icon: "bank",        short: { en: "How to fill a cheque", hi: "चेक कैसे भरें" } },
+  "uk-ews-certificate":       { icon: "certificate", short: { en: "EWS certificate",       hi: "ईडब्ल्यूएस प्रमाण पत्र" } }
 };
 
 // Filter chips on the home page. A chip can cover more than one form category.
@@ -67,7 +68,7 @@ window.LIFE = [
   { icon: "cake",      title: { en: "I just turned 18",              hi: "मेरी उम्र 18 साल हो गई" },
     forms: ["voter-id-form-6", "pan-application", "aadhaar-update", "learner-licence", "sbi-account-opening"] },
   { icon: "cap",       title: { en: "Going to college",              hi: "कॉलेज में दाख़िला" },
-    forms: ["nsp-scholarship", "pm-vidyalaxmi-loan", "ugc-anti-ragging", "uk-income-certificate", "uk-caste-certificate", "uk-domicile-certificate", "uk-tenant-verification"] },
+    forms: ["nsp-scholarship", "pm-vidyalaxmi-loan", "ugc-anti-ragging", "uk-income-certificate", "uk-caste-certificate", "uk-ews-certificate", "uk-domicile-certificate", "uk-tenant-verification"] },
   { icon: "briefcase", title: { en: "Starting my first job",         hi: "पहली नौकरी की शुरुआत" },
     forms: ["epf-form-11", "pan-application", "sbi-account-opening", "bank-nomination-da1"] },
   { icon: "exit",      title: { en: "Leaving or changing a job",     hi: "नौकरी छोड़ना या बदलना" },
