@@ -1294,7 +1294,7 @@ html:lang(hi) .badge { text-transform: none; letter-spacing: 0; }
    Noto Sans everywhere. A light version: no dark photo banner.
    ====================================================================== */
 :root {
-  --red: #C8102E; --red-hover: #A50D26; --red-soft: #FDECEF;
+  --accent: #12408F; --accent-hover: #0D3170; --accent-soft: #E8EEF8; /* navy: buttons, icons, underlines */
   --ink: #1A1D24; --header-h: 82px;
 }
 h1, h2, h3, h4, .band-title, .hero h1, #form-header h1, .form-head h1, .card-name, .life-name, .brand-text strong {
@@ -1312,9 +1312,9 @@ html:lang(hi) h1, html:lang(hi) h2, html:lang(hi) h3, html:lang(hi) .band-title,
   background: linear-gradient(90deg, var(--saffron) 0 45%, transparent 45% 55%, var(--green) 55% 100%) bottom / 100% 3px no-repeat;
 }
 .site-header .main-nav a, .main-nav a, .main-nav a:first-child { color: var(--ink); }
-.site-header .main-nav a:hover, .main-nav a:hover, .main-nav a:first-child:hover { background: var(--red-soft); color: var(--red); }
-.btn-glow { background: var(--red); color: #fff; text-transform: none; letter-spacing: 0; font-size: 15px; border-radius: 6px; }
-.btn-glow:hover { background: var(--red-hover); }
+.site-header .main-nav a:hover, .main-nav a:hover, .main-nav a:first-child:hover { background: var(--accent-soft); color: var(--accent); }
+.btn-glow { background: var(--accent); color: #fff; text-transform: none; letter-spacing: 0; font-size: 15px; border-radius: 6px; }
+.btn-glow:hover { background: var(--accent-hover); }
 
 /* Banner: light, centred, big search */
 .hero {
@@ -1330,25 +1330,25 @@ html:lang(hi) h1, html:lang(hi) h2, html:lang(hi) h3, html:lang(hi) .band-title,
 .hero-inner { display: block; }
 .hero-text { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
 .hero h1 { color: var(--ink); font-size: clamp(28px, 3vw, 42px); font-weight: 800; max-width: none; line-height: 1.2; }
-.accent-line { color: var(--red); font-size: clamp(17px, 1.6vw, 21px); font-weight: 600; font-style: normal; }
+.accent-line { color: var(--accent); font-size: clamp(17px, 1.6vw, 21px); font-weight: 600; font-style: normal; }
 .hero-sub, .hero-note { color: var(--muted); }
 .hero .eyebrow { color: var(--muted); justify-content: center; }
 .hero .eyebrow-dot { background: var(--saffron); }
 .hero .search-box { width: min(100%, 720px); max-width: none; margin: 8px auto 0; }
 .hero .search { border: 1px solid var(--border-strong); border-radius: 8px; box-shadow: 0 6px 20px rgba(26, 29, 36, 0.08); padding: 6px 6px 6px 16px; }
-.hero .search:focus-within { border-color: var(--red); box-shadow: 0 0 0 3px var(--red-soft); }
-.search-go { background: var(--red); color: #fff; text-transform: none; letter-spacing: 0; font-size: 16px; font-weight: 600; border-radius: 6px; padding: 12px 26px; }
-.search-go:hover { background: var(--red-hover); }
+.hero .search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search-go { background: var(--accent); color: #fff; text-transform: none; letter-spacing: 0; font-size: 16px; font-weight: 600; border-radius: 6px; padding: 12px 26px; }
+.search-go:hover { background: var(--accent-hover); }
 @media (max-width: 480px) { .search-go { font-size: 0; padding: 12px 14px; } }
 .hero .popular { justify-content: center; color: var(--ink); font-weight: 600; }
 .hero .pop { background: #fff; color: var(--ink); border: 1px solid var(--border-strong); border-radius: 6px; font-weight: 500; }
-.hero .pop:hover { border-color: var(--red); color: var(--red); background: #fff; }
+.hero .pop:hover { border-color: var(--accent); color: var(--accent); background: #fff; }
 
 /* Key numbers row */
 .stats { background: #fff; border-bottom: 1px solid var(--border); }
 .stats-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding-top: 22px; padding-bottom: 22px; }
 .stat { display: flex; align-items: center; gap: 12px; }
-.stat-icon { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--red); color: var(--red); }
+.stat-icon { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); }
 .stat-icon .icon { width: 22px; height: 22px; }
 .stat-text { display: flex; flex-direction: column; line-height: 1.2; }
 .stat-num { font-size: 24px; font-weight: 800; color: var(--ink); }
@@ -1357,16 +1357,16 @@ html:lang(hi) h1, html:lang(hi) h2, html:lang(hi) h3, html:lang(hi) .band-title,
 
 /* Section titles: centred, bold, red underline */
 #list-view .band-title, .band-title { color: var(--ink); font-weight: 800; font-size: clamp(24px, 2.4vw, 32px); }
-#list-view .band-title::after, .band-title::after { width: 64px; height: 4px; border-radius: 2px; background: var(--red); margin-top: 10px; }
+#list-view .band-title::after, .band-title::after { width: 64px; height: 4px; border-radius: 2px; background: var(--accent); margin-top: 10px; }
 #forms .band-row .band-title::after { margin-left: 0; }
-.eyebrow { color: var(--red); }
-.eyebrow-dot { background: var(--red); }
+.eyebrow { color: var(--accent); }
+.eyebrow-dot { background: var(--accent); }
 
 /* "See how it works" section with the preview centred */
 #see { background: #F4F6FB; }
 .see-wrap .hero-visual { max-width: 760px; margin: 28px auto 0; }
 .see-wrap .mock { box-shadow: 0 10px 30px rgba(26, 29, 36, 0.12); border: 1px solid var(--border); }
-.see-wrap .mock-caption a { color: var(--red); }
+.see-wrap .mock-caption a { color: var(--accent); }
 
 /* Cards: white, soft shadow, red rounded icon squares */
 #list-view .form-card, .form-card, .life-panel, .box, .panel, .mock {
@@ -1374,29 +1374,29 @@ html:lang(hi) h1, html:lang(hi) h2, html:lang(hi) h3, html:lang(hi) .band-title,
 }
 #list-view .form-card:hover, .form-card:hover { box-shadow: 0 8px 24px rgba(26, 29, 36, 0.14); transform: translateY(-2px); border: 0; }
 .card-icon, .card-icon.cat-bank, .card-icon.cat-uttarakhand, .card-icon.cat-scholarship, .card-icon.cat-college {
-  background: var(--red); color: #fff; border-radius: 10px;
+  background: var(--accent); color: #fff; border-radius: 10px;
 }
 .card-name { color: var(--ink); font-weight: 700; }
 .life-tile { border: 0; border-radius: 10px; box-shadow: 0 2px 12px rgba(26, 29, 36, 0.08); background: #fff; }
 .life-tile:hover { box-shadow: 0 8px 24px rgba(26, 29, 36, 0.14); background: #fff; }
-.life-tile.active { background: #fff; box-shadow: 0 0 0 2px var(--red), 0 8px 24px rgba(26, 29, 36, 0.12); }
-.life-icon { background: var(--red); color: #fff; border-radius: 10px; }
-.life-tile.active .life-icon { background: var(--red); }
+.life-tile.active { background: #fff; box-shadow: 0 0 0 2px var(--accent), 0 8px 24px rgba(26, 29, 36, 0.12); }
+.life-icon { background: var(--accent); color: #fff; border-radius: 10px; }
+.life-tile.active .life-icon { background: var(--accent); }
 .life-name { color: var(--ink); font-weight: 700; }
-.life-need { color: var(--red); }
-.life-link:hover, .life-link:focus-visible { background: var(--red-soft); color: var(--red); }
+.life-need { color: var(--accent); }
+.life-link:hover, .life-link:focus-visible { background: var(--accent-soft); color: var(--accent); }
 
 /* Buttons and tags */
 .more-btn { border: 1.5px solid var(--ink); color: var(--ink); border-radius: 999px; text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 600; padding: 10px 26px; }
 .more-btn:hover { background: var(--ink); color: #fff; }
-.chip-indicator { background: var(--red); }
+.chip-indicator { background: var(--accent); }
 .chip { border-radius: 999px; }
 .badge { text-transform: none; letter-spacing: 0; font-size: 12px; }
-.view-tab.active, .page-tab.active, .tool.active { background: var(--red); border-color: var(--red); }
-.pin { border-color: var(--red); color: var(--red); }
-.pin.active { background: var(--red); border-color: var(--red); }
-.ask-fab, .ask-action, .ask-send { background: var(--red); }
-.ask-fab:hover { background: var(--red-hover); }
+.view-tab.active, .page-tab.active, .tool.active { background: var(--accent); border-color: var(--accent); }
+.pin { border-color: var(--accent); color: var(--accent); }
+.pin.active { background: var(--accent); border-color: var(--accent); }
+.ask-fab, .ask-action, .ask-send { background: var(--accent); }
+.ask-fab:hover { background: var(--accent-hover); }
 .ask-user { background: var(--ink); }
 
 /* Page title on form pages: light */
@@ -1404,3 +1404,29 @@ html:lang(hi) h1, html:lang(hi) h2, html:lang(hi) h3, html:lang(hi) .band-title,
 #form-header h1, .form-head h1 { color: var(--ink); }
 .hero .popular > span { color: var(--muted); font-weight: 600; }
 .brand-text strong { align-self: flex-start; width: fit-content; }
+
+/* Banner photo: India Gate, New Delhi (photo: Shagil Kannur, Wikimedia Commons, CC BY-SA 4.0).
+   A white veil at the top keeps the text easy to read; the gate shows through at the bottom. */
+.hero {
+  background-color: #EEF3FA;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.86) 45%, rgba(255, 255, 255, 0.55) 80%, rgba(255, 255, 255, 0.35) 100%),
+    url("img/hero-india-gate.jpg");
+  background-size: cover;
+  background-position: center 62%;
+  padding: clamp(48px, 6vw, 88px) 0 clamp(64px, 8vw, 120px);
+}
+.hero .search { box-shadow: 0 10px 30px rgba(18, 64, 143, 0.15); }
+.photo-credit { margin-top: 10px; font-size: 12.5px; color: #9FB0CC; }
+.photo-credit a { color: #C9D3E6; }
+.hero {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.80) 40%, rgba(255, 255, 255, 0.30) 75%, rgba(255, 255, 255, 0.05) 100%),
+    url("img/hero-india-gate.jpg");
+  background-position: center 38%;
+  padding-bottom: clamp(120px, 14vw, 220px);
+}
+.hero .hero-note { display: none; } /* the top strip already says this */
+.hero .pop { box-shadow: 0 2px 6px rgba(18, 64, 143, 0.08); }
+.hero .popular > span { background: rgba(255, 255, 255, 0.9); color: var(--ink); padding: 3px 9px; border-radius: 4px; }
+@media (max-width: 560px) { .hero .popular > span { width: auto; flex-basis: 100%; max-width: max-content; margin: 0 auto; } }
