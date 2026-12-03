@@ -36,6 +36,9 @@ const UI = {
     lifeTitle: "What’s happening in your life?",
     lifeSub: "Pick what is going on, and see every form you will need for it.",
     lifeCount: n => n === 1 ? "1 form" : `${n} forms`,
+    seeTitle: "See how it works",
+    seeSub: "The real form, with the box you are filling highlighted, and what to write in it.",
+    stats: ["Forms explained", "Boxes explained", "Rule changes flagged", "Forms shown on the real page"],
     allForms: "All forms",
     showAll: n => `Show all ${n} forms`,
     showLess: "Show fewer",
@@ -149,6 +152,9 @@ const UI = {
     lifeTitle: "आपकी ज़िंदगी में अभी क्या हो रहा है?",
     lifeSub: "जो चल रहा है वह चुनें, और उसके लिए ज़रूरी सारे फॉर्म देखें।",
     lifeCount: n => `${n} फॉर्म`,
+    seeTitle: "देखें यह कैसे काम करता है",
+    seeSub: "असली फॉर्म, जिसमें आप जो खाना भर रहे हैं वह चमकता है, और उसमें क्या लिखना है।",
+    stats: ["फॉर्म समझाए गए", "खाने समझाए गए", "नियम-बदलाव बताए गए", "फॉर्म असली पन्ने पर"],
     allForms: "सभी फॉर्म",
     showAll: n => `सभी ${n} फॉर्म देखें`,
     showLess: "कम दिखाएँ",
@@ -700,6 +706,27 @@ function renderWhatsNew() {
   $("whats-new").hidden = !list.length;
 }
 
+// Key numbers row; every number is counted from the guides, so it stays true.
+function renderStats() {
+  const forms = window.FORMS;
+  const values = [
+    forms.length,
+    forms.reduce((n, f) => n + f.fields.length, 0),
+    forms.reduce((n, f) => n + changedFields(f).length, 0),
+    forms.filter(f => f.id === "pan-application" || (window.LAYOUT_FILES || []).includes(f.id)).length
+  ];
+  const icons = ["doc", "check", "alert", "card"];
+  $("stats").replaceChildren(...values.map((v, i) => {
+    const item = el("div", "stat");
+    const ic = el("span", "stat-icon");
+    ic.append(icon(icons[i]));
+    const text = el("div", "stat-text");
+    text.append(el("strong", "stat-num", v.toLocaleString("en-IN")), el("span", "stat-label", UI[lang].stats[i]));
+    item.append(ic, text);
+    return item;
+  }));
+}
+
 function renderFooter() {
   const list = $("footer-categories");
   list.replaceChildren();
@@ -717,6 +744,7 @@ function renderHome() {
   renderSearchResults();
   renderPopular();
   renderRecent();
+  renderStats();
   renderPreview();
   renderLife();
   renderChips();

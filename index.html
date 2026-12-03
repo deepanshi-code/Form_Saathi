@@ -16,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Merriweather (serif) for headings, Noto Sans for text; Noto Serif/Sans Devanagari for Hindi -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261203-9">
+  <!-- Noto Sans for English and Hindi, as on the national portal -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261203-11">
 </head>
 <body>
   <a class="skip-link" href="#main" id="skip-link" data-text="skip"></a>
@@ -105,19 +105,12 @@
             </div>
             <p class="hero-note" data-text="topbar"></p>
           </div>
-          <!-- The real PAN form with one box spotlighted, as in the guide -->
-          <div class="hero-visual" id="preview">
-            <a class="mock" href="#form/pan-application" id="mock">
-              <span class="mock-bar"><i></i><i></i><i></i><b id="mock-title"></b></span>
-              <span class="mock-sheet"><span class="mock-inner" id="mock-inner">
-                <img src="forms/img/pan-application-1.jpg" alt="" decoding="async" id="mock-img">
-                <span class="mock-spot" id="mock-spot"></span>
-              </span></span>
-              <span class="mock-steps" id="mock-steps"></span>
-            </a>
-            <p class="mock-caption"><a href="#form/pan-application" data-text="previewCaption"></a></p>
-          </div>
         </div>
+      </div>
+
+      <!-- Key numbers, as on the national portal -->
+      <div class="stats" id="stats-band">
+        <div class="wrap stats-row" id="stats"></div>
       </div>
 
       <!-- Start from a life situation instead of a form name -->
@@ -129,6 +122,26 @@
           <div class="life-box">
             <div id="life-picker" class="life-picker" role="group"></div>
             <div id="life-panel" class="life-panel" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- See how it works: the real PAN form with one box spotlighted -->
+      <section class="band" id="see">
+        <div class="wrap see-wrap">
+          <h2 class="band-title center" data-text="seeTitle"></h2>
+          <p class="band-sub center" data-text="seeSub"></p>
+          <!-- The real PAN form with one box spotlighted, as in the guide -->
+          <div class="hero-visual" id="preview">
+            <a class="mock" href="#form/pan-application" id="mock">
+              <span class="mock-bar"><i></i><i></i><i></i><b id="mock-title"></b></span>
+              <span class="mock-sheet"><span class="mock-inner" id="mock-inner">
+                <img src="forms/img/pan-application-1.jpg" alt="" decoding="async" id="mock-img">
+                <span class="mock-spot" id="mock-spot"></span>
+              </span></span>
+              <span class="mock-steps" id="mock-steps"></span>
+            </a>
+            <p class="mock-caption"><a href="#form/pan-application" data-text="previewCaption"></a></p>
           </div>
         </div>
       </section>
@@ -247,13 +260,13 @@
   </footer>
 
   <!-- All form guides in one file (built by tools/build-data.mjs from forms/*.js), then the catalog and the app -->
-  <script src="forms/bundle.js?v=20261203-9"></script>
-  <script src="forms/catalog.js?v=20261203-9"></script>
-  <script src="forms/layout.js?v=20261203-9"></script>
-  <script src="app.js?v=20261203-9"></script>
+  <script src="forms/bundle.js?v=20261203-11"></script>
+  <script src="forms/catalog.js?v=20261203-11"></script>
+  <script src="forms/layout.js?v=20261203-11"></script>
+  <script src="app.js?v=20261203-11"></script>
   <!-- config.js switches on the optional AI answers (see worker/README.md) -->
-  <script src="config.js?v=20261203-9"></script>
-  <script src="search.js?v=20261203-9"></script>
-  <script src="assistant.js?v=20261203-9"></script>
+  <script src="config.js?v=20261203-11"></script>
+  <script src="search.js?v=20261203-11"></script>
+  <script src="assistant.js?v=20261203-11"></script>
 </body>
 </html>
