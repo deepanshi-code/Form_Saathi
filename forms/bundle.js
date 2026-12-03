@@ -12983,3 +12983,1048 @@ window.FORMS.push({
     }
   ]
 });
+window.FORMS.push({
+  id: "atal-pension-yojana",
+  verified: true,
+  source: {
+    title: "Atal Pension Yojana (APY) Subscriber Registration Form - English, PFRDA (PDF dated 04-01-2018, listed on pfrda.org.in on 27-06-2025)",
+    url: "https://pfrda.org.in/documents/33652/252002/APY+Subscriber+Registration+Form+-+English.pdf"
+  },
+  caution: {
+    en: "The newest official APY form on the PFRDA website is from January 2018. It is older than the rule of 1 October 2022 that stops income-tax payers from joining, so the form does not explain that rule; this guide does. Your bank or post office may give you its own newer version of the form, or let you join online (eAPY or net banking). Use the form they give you.",
+    hi: "PFRDA की वेबसाइट पर APY का सबसे नया आधिकारिक फॉर्म जनवरी 2018 का है। यह 1 अक्टूबर 2022 वाले नियम से पुराना है, जिसके बाद आयकर देने वाले लोग APY में नहीं जुड़ सकते, इसलिए फॉर्म में यह नियम समझाया नहीं गया है; यह गाइड उसे समझाती है। आपका बैंक या डाकघर अपना नया फॉर्म दे सकता है, या ऑनलाइन (eAPY या नेट बैंकिंग) से जुड़ने देता है। जो फॉर्म वे दें, वही भरें।"
+  },
+  lastChecked: "2026-12-03",
+
+  category: { en: "Bank", hi: "बैंक" },
+  name: { en: "Atal Pension Yojana (APY) Registration Form", hi: "अटल पेंशन योजना (APY) रजिस्ट्रेशन फॉर्म" },
+  about: {
+    en: "Atal Pension Yojana is a Government of India pension scheme run by PFRDA, started from 1 June 2015. You choose a monthly pension of Rs 1000, 2000, 3000, 4000 or 5000 that you get after age 60, for life. You pay a fixed amount by auto-debit from your savings account until you turn 60. After you, your spouse gets the same pension, and after both of you, the nominee gets the money saved till your age 60. Who can join: an Indian citizen aged 18 to 40 with a savings account in a bank or post office. From 1 October 2022, anyone who is or has been an income-tax payer cannot join. Only one APY account is allowed per person. You fill this form at the branch or post office where your savings account is. Fill it in English and BLOCK letters; boxes marked * are mandatory.",
+    hi: "अटल पेंशन योजना भारत सरकार की पेंशन योजना है, जिसे PFRDA चलाता है और जो 1 जून 2015 से शुरू हुई। आप ₹1000, 2000, 3000, 4000 या 5000 की मासिक पेंशन चुनते हैं, जो 60 साल के बाद जीवन भर मिलती है। 60 साल पूरे होने तक आपके बचत खाते से तय रकम ऑटो-डेबिट से कटती है। आपके बाद पति/पत्नी को वही पेंशन मिलती है, और दोनों के बाद नॉमिनी को आपकी 60 साल की उम्र तक जमा हुई रकम मिलती है। कौन जुड़ सकता है: 18 से 40 साल का भारतीय नागरिक, जिसका बैंक या डाकघर में बचत खाता हो। 1 अक्टूबर 2022 से जो व्यक्ति आयकर देता है या पहले दे चुका है, वह नहीं जुड़ सकता। एक व्यक्ति का सिर्फ़ एक APY खाता हो सकता है। यह फॉर्म उसी शाखा या डाकघर में भरें जहाँ आपका बचत खाता है। फॉर्म अंग्रेज़ी में और बड़े (कैपिटल) अक्षरों में भरें; * वाले खाने ज़रूरी हैं।"
+  },
+
+  fields: [
+    {
+      label: { en: "To the Branch Manager: Branch and Bank / Dept. of Post", hi: "शाखा प्रबंधक के नाम: शाखा और बैंक / डाक विभाग" },
+      quick: { en: "Your branch name and your bank or post office", hi: "अपनी शाखा का नाम और बैंक या डाकघर" },
+      meaning: {
+        en: "The first line addresses the form to your branch. The two blanks are the branch name and the name of the bank (or \"Dept. of Post\" if your account is in a post office).",
+        hi: "पहली लाइन में फॉर्म आपकी शाखा के नाम लिखा जाता है। दो खाली जगहों में शाखा का नाम और बैंक का नाम (या खाता डाकघर में है तो \"डाक विभाग\") आता है।"
+      },
+      write: {
+        en: "Write the branch where your savings account is, and the bank's name. PFRDA's FAQ says to approach the bank branch or post office where your savings account is held, or open a savings account first if you do not have one.",
+        hi: "वह शाखा लिखें जहाँ आपका बचत खाता है, और बैंक का नाम। PFRDA के FAQ के अनुसार उसी बैंक शाखा या डाकघर में जाएँ जहाँ आपका बचत खाता है; खाता न हो तो पहले बचत खाता खुलवाएँ।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Giving the form at a branch where you have no savings account"],
+        hi: ["ऐसी शाखा में फॉर्म देना जहाँ आपका बचत खाता ही नहीं है"]
+      }
+    },
+    {
+      label: { en: "1. Bank Details: Bank A/c Number*, Bank Name*, Bank Branch*", hi: "1. बैंक की जानकारी: बैंक खाता नंबर*, बैंक का नाम*, शाखा*" },
+      quick: { en: "Savings account number, bank name, branch, from passbook", hi: "पासबुक से बचत खाता नंबर, बैंक का नाम, शाखा" },
+      meaning: {
+        en: "The savings account from which your APY contribution will be auto-debited. One digit per box for the account number.",
+        hi: "वह बचत खाता जिससे आपका APY अंशदान ऑटो-डेबिट होगा। खाता नंबर में हर डिब्बे में एक अंक।"
+      },
+      write: {
+        en: "Copy the account number exactly from your passbook. The official FAQ says a savings bank account or post office savings account is mandatory; you cannot open APY without one. Contributions are collected only by auto-debit from this account.",
+        hi: "खाता नंबर पासबुक से बिल्कुल वैसा ही लिखें। आधिकारिक FAQ के अनुसार बैंक या डाकघर का बचत खाता ज़रूरी है; इसके बिना APY नहीं खुलता। अंशदान सिर्फ़ इसी खाते से ऑटो-डेबिट होता है।"
+      },
+      documents: { en: ["Savings account passbook"], hi: ["बचत खाते की पासबुक"] },
+      mistakes: {
+        en: ["Missing or swapping a digit in the account number", "Giving an account that usually has low balance on the debit date"],
+        hi: ["खाता नंबर का कोई अंक छूट जाना या आगे-पीछे हो जाना", "ऐसा खाता देना जिसमें कटौती के दिन अक्सर पैसे कम रहते हैं"]
+      }
+    },
+    {
+      label: { en: "2. Name of Applicant in full* (Shri / Smt. / Kumari, Full Name*)", hi: "2. आवेदक का पूरा नाम* (श्री / श्रीमती / कुमारी, पूरा नाम*)" },
+      quick: { en: "Tick Shri, Smt. or Kumari; full name as in bank", hi: "श्री, श्रीमती या कुमारी पर टिक; बैंक रिकॉर्ड वाला पूरा नाम" },
+      meaning: {
+        en: "Tick one title box (Shri for a man, Smt. for a married woman, Kumari for an unmarried woman) and write your full name.",
+        hi: "एक संबोधन पर टिक करें (पुरुष के लिए श्री, विवाहित महिला के लिए श्रीमती, अविवाहित महिला के लिए कुमारी) और अपना पूरा नाम लिखें।"
+      },
+      write: {
+        en: "Write your full name in BLOCK letters. The form does not say which document the name must match; writing it the same way as in your bank account and Aadhaar avoids mismatch. If they differ, ask the branch.",
+        hi: "पूरा नाम बड़े अक्षरों में लिखें। फॉर्म में यह नहीं लिखा कि नाम किस दस्तावेज़ से मिलना चाहिए; बैंक खाते और आधार में जैसा है वैसा ही लिखने से गड़बड़ी नहीं होती। दोनों में फ़र्क हो तो शाखा से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Not ticking any title box", "Writing a short or nickname instead of the full name"],
+        hi: ["कोई संबोधन टिक न करना", "पूरे नाम की जगह छोटा या घर का नाम लिखना"]
+      }
+    },
+    {
+      label: { en: "Date of Birth* and Age", hi: "जन्म तिथि* और उम्र" },
+      quick: { en: "DOB as dd/mm/yyyy and age; must be 18 to 40", hi: "जन्म तिथि dd/mm/yyyy और उम्र; 18 से 40 के बीच" },
+      meaning: {
+        en: "Your date of birth in the dd/mm/yyyy boxes, and your present age. Your age at joining decides how much you pay every month.",
+        hi: "dd/mm/yyyy वाले डिब्बों में आपकी जन्म तिथि, और आपकी अभी की उम्र। जुड़ते समय की उम्र से तय होता है कि हर महीने कितना देना है।"
+      },
+      write: {
+        en: "The minimum age to join is 18 and the maximum is 40. PFRDA's FAQ says you can join till your 40th birthday: for example, a person who turns 40 on 1 January 2023 can join till 1 January 2023, not from 2 January 2023. A minor cannot open an APY account. You pay until age 60, so joining earlier means a smaller amount for the same pension.",
+        hi: "जुड़ने की कम से कम उम्र 18 और ज़्यादा से ज़्यादा 40 साल है। PFRDA के FAQ के अनुसार आप अपने 40वें जन्मदिन तक जुड़ सकते हैं: जैसे जो व्यक्ति 1 जनवरी 2023 को 40 का हुआ, वह 1 जनवरी 2023 तक जुड़ सकता था, 2 जनवरी 2023 से नहीं। नाबालिग APY खाता नहीं खोल सकता। आपको 60 साल तक पैसे देने होते हैं, इसलिए जल्दी जुड़ने पर उसी पेंशन के लिए कम रकम देनी पड़ती है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing the year in two digits", "Applying after the 40th birthday"],
+        hi: ["साल सिर्फ़ दो अंकों में लिखना", "40वें जन्मदिन के बाद आवेदन करना"]
+      }
+    },
+    {
+      label: { en: "Mobile No, Email ID and Aadhaar*", hi: "मोबाइल नंबर, ईमेल और आधार*" },
+      quick: { en: "Your mobile, email if any, and 12-digit Aadhaar", hi: "अपना मोबाइल, ईमेल (हो तो) और 12 अंकों का आधार" },
+      meaning: {
+        en: "Your mobile number and email, and your Aadhaar number. Aadhaar has a * on the form.",
+        hi: "आपका मोबाइल नंबर और ईमेल, और आपका आधार नंबर। फॉर्म पर आधार के साथ * लगा है।"
+      },
+      write: {
+        en: "Give a mobile number you use: PFRDA's FAQ says updates on your APY account (PRAN activation, balance, contribution credits) come by SMS to the registered mobile. On Aadhaar, the form note says APY is under Section 7 of the Aadhaar Act and all new registrations must give proof of Aadhaar or enrol for it. PFRDA's FAQ says giving Aadhaar at enrolment is \"desirable (not mandatory)\" but it must be given later if not given now. Best is to write it; if you do not have Aadhaar yet, ask the branch. By signing, you also let PFRDA use your Aadhaar to verify you.",
+        hi: "जो मोबाइल नंबर आप चलाते हैं वही दें: PFRDA के FAQ के अनुसार APY खाते की जानकारी (PRAN चालू होना, बैलेंस, जमा) रजिस्टर्ड मोबाइल पर SMS से आती है। आधार के बारे में फॉर्म के नोट में लिखा है कि APY आधार क़ानून की धारा 7 में आता है और हर नए रजिस्ट्रेशन में आधार का सबूत देना या आधार बनवाना होगा। PFRDA के FAQ में लिखा है कि जुड़ते समय आधार देना \"अच्छा है (ज़रूरी नहीं)\", पर अभी न दें तो बाद में देना होगा। बेहतर है अभी लिख दें; आधार अभी नहीं है तो शाखा से पूछें। साइन करके आप PFRDA को आधार से अपनी पहचान जाँचने की अनुमति भी देते हैं।"
+      },
+      documents: { en: ["Aadhaar card"], hi: ["आधार कार्ड"] },
+      mistakes: {
+        en: ["Giving a parent's mobile number you do not see messages on", "Wrong Aadhaar digit"],
+        hi: ["माता-पिता का ऐसा मोबाइल नंबर देना जिसके SMS आप नहीं देखते", "आधार का कोई अंक ग़लत लिखना"]
+      }
+    },
+    {
+      label: { en: "Married (Yes / No), Name of Spouse and spouse's Aadhaar", hi: "विवाहित (हाँ / नहीं), पति/पत्नी का नाम और उनका आधार" },
+      quick: { en: "Tick Yes or No; if married, spouse name is a must", hi: "हाँ या नहीं टिक करें; विवाहित हैं तो पति/पत्नी का नाम ज़रूरी" },
+      meaning: {
+        en: "Whether you are married. The form says: \"If married, spouse name is mandatory. Spouse will be the default nominee under APY.\"",
+        hi: "आप विवाहित हैं या नहीं। फॉर्म में लिखा है: विवाहित हैं तो पति/पत्नी का नाम ज़रूरी है, और APY में पति/पत्नी ही अपने-आप नॉमिनी होंगे।"
+      },
+      write: {
+        en: "Most 18-year-olds will tick No and leave the spouse line blank. If married, tick Yes and write your spouse's name; the Aadhaar box next to it is optional, though the FAQ says spouse and nominee Aadhaar \"may be provided\". After your death your spouse gets the same pension for life. If you marry later, the FAQ says you must give spouse details after marriage.",
+        hi: "ज़्यादातर 18 साल वाले \"नहीं\" पर टिक करेंगे और पति/पत्नी वाली लाइन खाली छोड़ेंगे। विवाहित हैं तो \"हाँ\" पर टिक करके पति/पत्नी का नाम लिखें; बगल का आधार वाला खाना ज़रूरी नहीं है, पर FAQ के अनुसार पति/पत्नी और नॉमिनी का आधार दिया जा सकता है। आपकी मृत्यु के बाद पति/पत्नी को जीवन भर वही पेंशन मिलती है। बाद में शादी हो तो FAQ के अनुसार पति/पत्नी की जानकारी देनी होगी।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Ticking Yes but leaving the spouse name blank", "Forgetting to update spouse details after marriage"],
+        hi: ["\"हाँ\" पर टिक करके पति/पत्नी का नाम खाली छोड़ना", "शादी के बाद पति/पत्नी की जानकारी अपडेट न कराना"]
+      }
+    },
+    {
+      label: { en: "Nominee's Name*, Aadhaar and relationship with the subscriber", hi: "नॉमिनी का नाम*, आधार और आपसे रिश्ता" },
+      quick: { en: "Nominee's full name and relation, e.g. MOTHER", hi: "नॉमिनी का पूरा नाम और रिश्ता, जैसे माँ" },
+      meaning: {
+        en: "The person who gets the money saved in your APY account after the death of both you and your spouse. Nominee's name is mandatory.",
+        hi: "वह व्यक्ति जिसे आपकी और आपके पति/पत्नी, दोनों की मृत्यु के बाद APY खाते में जमा रकम मिलती है। नॉमिनी का नाम ज़रूरी है।"
+      },
+      write: {
+        en: "The official FAQ says nominee details are mandatory. If you are married, your spouse is the default nominee. If you are unmarried, you can nominate any other person, such as a parent. Write the nominee's full name, their Aadhaar if you have it, and how they are related to you.",
+        hi: "आधिकारिक FAQ के अनुसार नॉमिनी की जानकारी देना ज़रूरी है। विवाहित हैं तो पति/पत्नी अपने-आप नॉमिनी हैं। अविवाहित हैं तो किसी और को, जैसे माता या पिता को, नॉमिनी बना सकते हैं। नॉमिनी का पूरा नाम, आधार (हो तो) और आपसे रिश्ता लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the nominee blank", "Not writing the relationship"],
+        hi: ["नॉमिनी खाली छोड़ देना", "रिश्ता न लिखना"]
+      }
+    },
+    {
+      label: { en: "Additional details if nominee is a minor: Date of Birth*, Guardian's Name*", hi: "नॉमिनी नाबालिग हो तो: जन्म तिथि*, अभिभावक का नाम*" },
+      quick: { en: "Only if nominee is under 18: their DOB, guardian", hi: "सिर्फ़ नॉमिनी 18 से कम हो तो: जन्म तिथि, अभिभावक" },
+      meaning: {
+        en: "If your nominee is a child, write the child's date of birth and the name of a guardian who will receive the money for the child.",
+        hi: "अगर नॉमिनी बच्चा है, तो बच्चे की जन्म तिथि और उस अभिभावक का नाम लिखें जो बच्चे के लिए रकम लेगा।"
+      },
+      write: {
+        en: "Fill this only when the nominee is a minor; both boxes are then mandatory. If your nominee is an adult (like a parent), leave this part blank.",
+        hi: "यह हिस्सा सिर्फ़ तब भरें जब नॉमिनी नाबालिग हो; तब दोनों खाने ज़रूरी हैं। नॉमिनी बालिग है (जैसे माता-पिता), तो यह हिस्सा खाली छोड़ें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Filling this part for an adult nominee"],
+        hi: ["बालिग नॉमिनी के लिए भी यह हिस्सा भर देना"]
+      }
+    },
+    {
+      label: { en: "Whether beneficiary of other statutory social security schemes (Yes / No)", hi: "क्या आप किसी दूसरी वैधानिक सामाजिक सुरक्षा योजना के लाभार्थी हैं (हाँ / नहीं)" },
+      quick: { en: "Tick Yes or No; ask branch if unsure", hi: "हाँ या नहीं टिक करें; पक्का न हो तो शाखा से पूछें" },
+      meaning: {
+        en: "Whether you are already covered by another social security scheme made under a law.",
+        hi: "क्या आप पहले से किसी क़ानून के तहत बनी दूसरी सामाजिक सुरक्षा योजना में शामिल हैं।"
+      },
+      write: {
+        en: "Tick Yes or No. The form does not list which schemes count. This question was linked to the Government co-contribution, which was only for people who joined between 1 June 2015 and 31 March 2016 and were not covered by any statutory social security scheme. Today it does not stop you from joining: the FAQ says government and PSU employees and NPS subscribers can also join. If you are unsure, ask the branch.",
+        hi: "हाँ या नहीं पर टिक करें। फॉर्म में यह नहीं लिखा कि कौन-सी योजनाएँ गिनी जाती हैं। यह सवाल सरकारी सह-अंशदान से जुड़ा था, जो सिर्फ़ उन लोगों को मिला जो 1 जून 2015 से 31 मार्च 2016 के बीच जुड़े और किसी वैधानिक सामाजिक सुरक्षा योजना में नहीं थे। आज इससे जुड़ने पर रोक नहीं है: FAQ के अनुसार सरकारी/PSU कर्मचारी और NPS वाले भी जुड़ सकते हैं। पक्का न हो तो शाखा से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving both boxes empty"],
+        hi: ["दोनों खाने खाली छोड़ देना"]
+      }
+    },
+    {
+      label: { en: "Whether Income Tax Payer (Yes / No)", hi: "क्या आप आयकर देते हैं (हाँ / नहीं)" },
+      quick: { en: "Must be No to join now; tick truthfully", hi: "अभी जुड़ने के लिए \"नहीं\" होना चाहिए; सच टिक करें" },
+      meaning: {
+        en: "Whether you pay, or have ever paid, income tax.",
+        hi: "क्या आप आयकर देते हैं, या कभी दिया है।"
+      },
+      write: {
+        en: "From 1 October 2022, any citizen who is or has been an income-tax payer cannot join APY. The notification says an income-tax payer means a person liable to pay income tax under the Income-tax Act. Only people who are not income-tax payers on the date of application can be registered. If your income is below the taxable limit, you can join. If you later start paying tax, your APY account continues. But if someone who joined on or after 1 October 2022 is later found to have been an income-tax payer on or before the application date, the account is closed and the money saved till then is returned (PFRDA says no penalty).",
+        hi: "1 अक्टूबर 2022 से जो नागरिक आयकर देता है या पहले दे चुका है, वह APY में नहीं जुड़ सकता। अधिसूचना के अनुसार आयकर-दाता वह है जिस पर आयकर क़ानून के तहत आयकर देने की देनदारी हो। सिर्फ़ वही लोग रजिस्टर हो सकते हैं जो आवेदन की तारीख़ पर आयकर नहीं देते। आपकी आमदनी टैक्स वाली सीमा से कम है तो आप जुड़ सकते हैं। बाद में टैक्स देने लगें तो APY खाता चलता रहेगा। पर 1 अक्टूबर 2022 या उसके बाद जुड़ने वाला कोई व्यक्ति अगर बाद में आवेदन की तारीख़ तक आयकर देने वाला पाया जाए, तो खाता बंद होगा और तब तक जमा रकम वापस मिलेगी (PFRDA के अनुसार कोई जुर्माना नहीं)।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Ticking No when you have paid income tax before", "Ticking Yes only because you have a PAN; the notification means a person liable to pay income tax"],
+        hi: ["पहले आयकर देने के बाद भी \"नहीं\" पर टिक करना", "सिर्फ़ PAN होने की वजह से \"हाँ\" टिक करना; अधिसूचना में आयकर-दाता का मतलब है जिस पर आयकर देने की देनदारी हो"]
+      },
+      changed: {
+        en: "Changed: since 1 October 2022 (Gazette notification of the Department of Financial Services dated 10 August 2022), income-tax payers cannot join APY. Before that, this box did not stop anyone from joining. People who joined on or before 30 September 2022 can continue.",
+        hi: "बदलाव: 1 अक्टूबर 2022 से (वित्तीय सेवाएँ विभाग की 10 अगस्त 2022 की गज़ट अधिसूचना) आयकर देने वाले APY में नहीं जुड़ सकते। पहले इस खाने से किसी के जुड़ने पर रोक नहीं थी। 30 सितंबर 2022 तक जुड़े लोग खाता चालू रख सकते हैं।"
+      }
+    },
+    {
+      label: { en: "Is FATCA/CRS* applicable (Yes / No) and FATCA/CRS Declaration (pages 2-4)", hi: "क्या FATCA/CRS* लागू है (हाँ / नहीं) और FATCA/CRS घोषणा (पेज 2-4)" },
+      quick: { en: "Tick No if you are Indian-born, Indian tax resident only", hi: "सिर्फ़ भारत में जन्मे और टैक्स निवासी हैं तो \"नहीं\"" },
+      meaning: {
+        en: "FATCA/CRS are foreign tax reporting rules. The form says they apply to US persons and tax residents of countries other than India.",
+        hi: "FATCA/CRS विदेशी टैक्स जानकारी के नियम हैं। फॉर्म के अनुसार ये अमेरिकी व्यक्तियों और भारत के अलावा दूसरे देशों के टैक्स निवासियों पर लागू होते हैं।"
+      },
+      write: {
+        en: "Tick No if your country of birth, citizenship and residence for tax are all India and you are not a US person. Tick Yes if you are a US person, or any of those countries is not India; then you must also fill and sign the FATCA/CRS self-certification on pages 2-4 (countries, TIN, declaration).",
+        hi: "अगर आपका जन्म, नागरिकता और टैक्स वाला निवास, तीनों भारत हैं और आप अमेरिकी व्यक्ति नहीं हैं, तो \"नहीं\" पर टिक करें। अगर आप अमेरिकी व्यक्ति हैं या इनमें से कोई देश भारत नहीं है, तो \"हाँ\" पर टिक करें; तब पेज 2-4 पर FATCA/CRS स्व-प्रमाणन (देश, TIN, घोषणा) भी भरकर साइन करना होगा।"
+      },
+      documents: { en: ["Only if Yes: TIN of the other country, or one ID proof listed on page 4 (Passport, Election ID, PAN, Driving Licence, UIDAI letter, NREGA job card or Govt ID card)"], hi: ["सिर्फ़ \"हाँ\" होने पर: दूसरे देश का TIN, या पेज 4 में दिया कोई पहचान प्रमाण (पासपोर्ट, वोटर आईडी, PAN, ड्राइविंग लाइसेंस, UIDAI पत्र, नरेगा जॉब कार्ड या सरकारी पहचान पत्र)"] },
+      mistakes: {
+        en: ["Leaving this mandatory box blank", "Ticking Yes without filling the declaration pages"],
+        hi: ["यह ज़रूरी खाना खाली छोड़ना", "\"हाँ\" पर टिक करके घोषणा वाले पेज न भरना"]
+      }
+    },
+    {
+      label: { en: "3. Frequency of Contribution* (Monthly / Quarterly / Half Yearly)", hi: "3. अंशदान कितनी बार* (मासिक / तिमाही / छमाही)" },
+      quick: { en: "Tick how often the bank should debit you", hi: "टिक करें कि बैंक कितने समय पर पैसे काटे" },
+      meaning: {
+        en: "How often your contribution is auto-debited: every month, every quarter or every half year.",
+        hi: "आपका अंशदान कितने समय पर ऑटो-डेबिट होगा: हर महीने, हर तिमाही या हर छमाही।"
+      },
+      write: {
+        en: "Tick one. Choose what matches when you get money. Quarters are April-June, July-September, October-December and January-March; half years are April-September and October-March. The FAQ says the debit happens on any date in the month (monthly) or in the first month of the quarter or half year. When you join, you pay the full amount for the current quarter or half year. You can change the frequency once a year.",
+        hi: "एक पर टिक करें। वह चुनें जो आपकी कमाई के समय से मेल खाए। तिमाही: अप्रैल-जून, जुलाई-सितंबर, अक्टूबर-दिसंबर और जनवरी-मार्च; छमाही: अप्रैल-सितंबर और अक्टूबर-मार्च। FAQ के अनुसार पैसा महीने की किसी भी तारीख़ को (मासिक में) या तिमाही/छमाही के पहले महीने में कटता है। जुड़ते समय चालू तिमाही या छमाही की पूरी रकम देनी होती है। यह विकल्प साल में एक बार बदला जा सकता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Ticking more than one box", "Choosing monthly when your account often has no money mid-month"],
+        hi: ["एक से ज़्यादा खाने टिक करना", "मासिक चुनना जबकि महीने के बीच खाते में अक्सर पैसे नहीं रहते"]
+      }
+    },
+    {
+      label: { en: "Pension Amount* (1000 / 2000 / 3000 / 4000 / 5000) and Contribution Amount (filled by bank)", hi: "पेंशन राशि* (1000 / 2000 / 3000 / 4000 / 5000) और अंशदान राशि (बैंक भरेगा)" },
+      quick: { en: "Tick monthly pension wanted; bank writes contribution amount", hi: "चाहिए वाली मासिक पेंशन टिक करें; अंशदान बैंक लिखेगा" },
+      meaning: {
+        en: "The monthly pension you want after age 60. The contribution amount box is \"To be filled by the Bank\": it depends on your age, the pension and the frequency. Next to it you authorise the bank to debit your account till age 60.",
+        hi: "60 साल के बाद आपको कितनी मासिक पेंशन चाहिए। अंशदान राशि वाला खाना \"बैंक द्वारा भरा जाएगा\": यह आपकी उम्र, पेंशन और कितनी बार पैसे देने हैं, इस पर निर्भर है। बगल में आप बैंक को 60 साल तक खाते से पैसे काटने की अनुमति देते हैं।"
+      },
+      write: {
+        en: "Tick one pension amount. From the official contribution chart (Annex-1, jansuraksha.gov.in, dated November 2023), monthly contribution if you join at age 18: Rs 42 (for Rs 1000 pension), 84 (2000), 126 (3000), 168 (4000), 210 (5000). At 18, quarterly is Rs 125 and half-yearly Rs 248 for Rs 1000 pension. If you join at 40: Rs 291, 582, 873, 1164, 1454 a month. Check the bank's figure against the chart for your age. If the debit fails, you pay overdue interest of Re 1 for every Rs 100 per month of delay. You can raise or lower the pension once a financial year (Rs 50 fee).",
+        hi: "एक पेंशन राशि पर टिक करें। आधिकारिक अंशदान तालिका (Annex-1, jansuraksha.gov.in, नवंबर 2023) के अनुसार 18 साल में जुड़ने पर हर महीने: ₹42 (₹1000 पेंशन के लिए), 84 (2000), 126 (3000), 168 (4000), 210 (5000)। 18 साल पर ₹1000 पेंशन के लिए तिमाही ₹125 और छमाही ₹248। 40 साल में जुड़ें तो हर महीने ₹291, 582, 873, 1164, 1454। बैंक की लिखी रकम अपनी उम्र के हिसाब से तालिका से मिला लें। पैसा न कटे तो देरी के हर महीने हर ₹100 पर ₹1 ब्याज देना पड़ता है। पेंशन राशि वित्त वर्ष में एक बार बढ़ा या घटा सकते हैं (₹50 फ़ीस)।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing an amount in the contribution box yourself", "Picking a pension whose contribution you cannot keep paying till 60"],
+        hi: ["अंशदान वाले खाने में ख़ुद रकम लिख देना", "ऐसी पेंशन चुनना जिसका अंशदान 60 साल तक नहीं दे पाएँगे"]
+      }
+    },
+    {
+      label: { en: "Declaration & Authorization: Date, Place, Signature/Thumb Impression*", hi: "घोषणा और अनुमति: तारीख़, जगह, हस्ताक्षर/अँगूठे का निशान*" },
+      quick: { en: "Date, place, and sign in the box", hi: "तारीख़, जगह लिखें और खाने में साइन करें" },
+      meaning: {
+        en: "By signing you declare you meet the eligibility rules, the details are true, you have no other APY account, and you allow PFRDA to verify your identity with Aadhaar.",
+        hi: "साइन करके आप घोषणा करते हैं कि आप पात्र हैं, जानकारी सही है, आपका कोई दूसरा APY खाता नहीं है, और PFRDA आधार से आपकी पहचान जाँच सकता है।"
+      },
+      write: {
+        en: "Write the date (dd/mm/yyyy) and place, and sign in the box. If you cannot sign, give a thumb impression: the form says left thumb (LTI) for a male and right thumb (RTI) for a female. Only one APY account is allowed per person; you are liable for any false information.",
+        hi: "तारीख़ (dd/mm/yyyy) और जगह लिखें, और खाने में साइन करें। साइन नहीं कर सकते तो अँगूठा लगाएँ: फॉर्म के अनुसार पुरुष बाएँ अँगूठे (LTI) और महिला दाएँ अँगूठे (RTI) का निशान लगाएँ। एक व्यक्ति का सिर्फ़ एक APY खाता हो सकता है; ग़लत जानकारी की ज़िम्मेदारी आपकी है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Signing differently from your bank signature", "Applying again when you already have an APY account"],
+        hi: ["बैंक वाले हस्ताक्षर से अलग साइन करना", "पहले से APY खाता होते हुए फिर आवेदन करना"]
+      }
+    },
+    {
+      label: { en: "Acknowledgement (to be filled by the Bank)", hi: "पावती (बैंक भरेगा)" },
+      quick: { en: "Leave blank; bank fills and returns this slip", hi: "खाली छोड़ें; बैंक भरकर यह पर्ची लौटाएगा" },
+      meaning: {
+        en: "The bottom part is your receipt. The bank fills in your name, PRAN number, pension amount, frequency, contribution amount, branch, officer's name and date, and stamps it.",
+        hi: "नीचे का हिस्सा आपकी रसीद है। बैंक इसमें आपका नाम, PRAN नंबर, पेंशन राशि, कितनी बार, अंशदान राशि, शाखा, अधिकारी का नाम और तारीख़ लिखकर मुहर लगाता है।"
+      },
+      write: {
+        en: "Do not write here. Ask for the stamped acknowledgement and keep it safe. PRAN is your APY account number (different from any NPS PRAN). You can check your account in the \"APY and NPS Lite\" app.",
+        hi: "यहाँ कुछ न लिखें। मुहर लगी पावती माँगें और सँभालकर रखें। PRAN आपका APY खाता नंबर है (NPS वाले PRAN से अलग)। खाता \"APY and NPS Lite\" ऐप में देख सकते हैं।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the branch without the stamped acknowledgement"],
+        hi: ["मुहर लगी पावती लिए बिना शाखा से चले जाना"]
+      }
+    }
+  ]
+});
+window.FORMS.push({
+  id: "pmsby",
+  verified: true,
+  source: {
+    title: "PMSBY Consent-cum-Declaration Form (English), jansuraksha.gov.in, PDF dated 01-06-2022, with PMSBY Rules w.e.f. 1.6.2022",
+    url: "https://jansuraksha.gov.in/Files/PMSBY/English/ApplicationForm.pdf"
+  },
+  caution: {
+    en: "This is the model form published on jansuraksha.gov.in in June 2022. Each bank or post office prints its own copy with the insurance company's name and logo and the Master Policy number, so the layout you get may look a little different, but the boxes are the same. The premium of Rs 20 a year is from the Scheme Rules effective 1 June 2022; the Rules say it can be revised, so check the amount with your branch.",
+    hi: "यह jansuraksha.gov.in पर जून 2022 में डाला गया नमूना फॉर्म है। हर बैंक या डाकघर इसकी अपनी कॉपी छापता है, जिसमें बीमा कंपनी का नाम, लोगो और मास्टर पॉलिसी नंबर होता है, इसलिए आपको मिला फॉर्म थोड़ा अलग दिख सकता है, पर खाने वही होते हैं। ₹20 सालाना प्रीमियम 1 जून 2022 से लागू योजना नियमों के अनुसार है; नियमों में लिखा है कि यह बदल सकता है, इसलिए रकम अपनी शाखा से पक्की कर लें।"
+  },
+  lastChecked: "2026-12-03",
+
+  category: { en: "Bank", hi: "बैंक" },
+  name: { en: "PMSBY Accident Insurance Form (Pradhan Mantri Suraksha Bima Yojana)", hi: "PMSBY दुर्घटना बीमा फॉर्म (प्रधानमंत्री सुरक्षा बीमा योजना)" },
+  about: {
+    en: "Pradhan Mantri Suraksha Bima Yojana is a Government accident insurance scheme that you join through your savings account. It is a one-year cover from 1 June to 31 May, renewed every year by auto-debit. Under the Rules effective 1 June 2022, the premium is Rs 20 a year. It pays Rs 2 lakh on death or total permanent disability due to an accident, and Rs 1 lakh on permanent partial disability. Any individual account holder (single or joint) of a participating bank or post office aged 18 (completed) to 70 can join, through one account only. You give this consent-cum-declaration form at your branch. Boxes marked ** are checked by the bank against its records. Hospital expenses are not reimbursed under this scheme.",
+    hi: "प्रधानमंत्री सुरक्षा बीमा योजना सरकार की दुर्घटना बीमा योजना है, जिसमें आप अपने बचत खाते से जुड़ते हैं। यह 1 जून से 31 मई तक एक साल का बीमा है, जो हर साल ऑटो-डेबिट से नया होता है। 1 जून 2022 से लागू नियमों के अनुसार प्रीमियम ₹20 सालाना है। दुर्घटना से मृत्यु या पूरी स्थायी विकलांगता पर ₹2 लाख, और स्थायी आंशिक विकलांगता पर ₹1 लाख मिलते हैं। भाग लेने वाले बैंक या डाकघर का कोई भी व्यक्तिगत खाताधारक (अकेला या संयुक्त), जिसकी उम्र 18 (पूरे) से 70 साल हो, सिर्फ़ एक खाते से जुड़ सकता है। यह सहमति-सह-घोषणा फॉर्म अपनी शाखा में दें। ** वाले खाने बैंक अपने रिकॉर्ड से मिलाता है। अस्पताल के ख़र्च का पैसा इसमें नहीं मिलता।"
+  },
+
+  fields: [
+    {
+      label: { en: "Consent and auto-debit authorisation (page 1)", hi: "सहमति और ऑटो-डेबिट की अनुमति (पेज 1)" },
+      quick: { en: "Read it; insurer and policy number come pre-printed", hi: "ध्यान से पढ़ें; बीमा कंपनी और पॉलिसी नंबर पहले से छपे होते हैं" },
+      meaning: {
+        en: "By signing the form you agree to join PMSBY with the insurer named, and allow the branch to debit Rs 20 now and every year \"after 25th May and not later than on 1st of June\" until you tell them to stop, or any revised amount they inform you of.",
+        hi: "फॉर्म पर साइन करके आप बताई गई बीमा कंपनी के साथ PMSBY में जुड़ने की सहमति देते हैं, और शाखा को अभी ₹20 और फिर हर साल 25 मई के बाद और 1 जून से पहले तक पैसे काटने की अनुमति देते हैं, जब तक आप मना न करें; रकम बदले तो बताई गई नई रकम।"
+      },
+      write: {
+        en: "You do not write anything here: the insurer's name and Master Policy number are \"To be pre-printed\" by the bank. Read the notes: \"accident\" means a sudden, unforeseen and involuntary event caused by external, violent and visible means, and the risk cover starts from the date the premium is auto-debited. You also declare you have not authorised any other bank or post office for this scheme. The FAQ says natural calamities and murder are covered, but suicide is not, and hospital expenses are not paid.",
+        hi: "यहाँ आपको कुछ नहीं लिखना है: बीमा कंपनी का नाम और मास्टर पॉलिसी नंबर बैंक पहले से छापता है। नोट पढ़ें: \"दुर्घटना\" का मतलब है बाहरी, हिंसक और दिखाई देने वाले कारण से अचानक, अनचाही और अनजानी घटना, और बीमा उसी दिन से शुरू होता है जिस दिन प्रीमियम खाते से कटता है। आप यह भी घोषणा करते हैं कि इस योजना के लिए किसी और बैंक या डाकघर को अनुमति नहीं दी है। FAQ के अनुसार प्राकृतिक आपदा और हत्या से मृत्यु शामिल है, पर आत्महत्या नहीं, और अस्पताल का ख़र्च नहीं मिलता।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Joining through two accounts: cover stays only Rs 2 lakh and the extra premium can be forfeited", "Thinking the cover starts the day you sign, not the day of debit"],
+        hi: ["दो खातों से जुड़ना: बीमा फिर भी सिर्फ़ ₹2 लाख रहेगा और ज़्यादा दिया प्रीमियम ज़ब्त हो सकता है", "यह समझना कि बीमा साइन करने के दिन से शुरू होता है, जबकि यह पैसा कटने के दिन से शुरू होता है"]
+      },
+      changed: {
+        en: "Changed: the premium was revised from Rs 12 a year (older official FAQ, 2016) to Rs 20 a year, under the Scheme Rules with effect from 1 June 2022. Old forms printed with Rs 12 are out of date.",
+        hi: "बदलाव: प्रीमियम पहले ₹12 सालाना था (2016 का पुराना आधिकारिक FAQ), जो 1 जून 2022 से लागू योजना नियमों में ₹20 सालाना हो गया। ₹12 छपे पुराने फॉर्म अब पुराने हैं।"
+      }
+    },
+    {
+      label: { en: "Name of the account holder** and Father's / husband's name**", hi: "खाताधारक का नाम** और पिता / पति का नाम**" },
+      quick: { en: "Your name and father's or husband's name, as in bank", hi: "अपना और पिता या पति का नाम, बैंक रिकॉर्ड जैसा" },
+      meaning: {
+        en: "Your name and your father's or husband's name. Both have ** so the bank checks them against your account records.",
+        hi: "आपका नाम और आपके पिता या पति का नाम। दोनों पर ** है, यानी बैंक इन्हें आपके खाते के रिकॉर्ड से मिलाएगा।"
+      },
+      write: {
+        en: "Write your name exactly as in your bank or post office account. Write your father's name, or your husband's name if you are a married woman and prefer that.",
+        hi: "अपना नाम वैसा ही लिखें जैसा बैंक या डाकघर खाते में है। पिता का नाम लिखें, या विवाहित महिला हैं और चाहें तो पति का नाम।"
+      },
+      documents: { en: ["Passbook"], hi: ["पासबुक"] },
+      mistakes: {
+        en: ["Name spelling different from the bank account"],
+        hi: ["बैंक खाते से अलग स्पेलिंग में नाम लिखना"]
+      }
+    },
+    {
+      label: { en: "Address of the account holder, City / town / village, District, State, Pin Code", hi: "खाताधारक का पता, शहर / कस्बा / गाँव, ज़िला, राज्य, पिन कोड" },
+      quick: { en: "Your full address with district, state and PIN", hi: "ज़िला, राज्य और पिन सहित पूरा पता" },
+      meaning: {
+        en: "Your postal address split into address, city/town/village, district, state and PIN code.",
+        hi: "आपका डाक पता, जो पता, शहर/कस्बा/गाँव, ज़िला, राज्य और पिन कोड में बँटा है।"
+      },
+      write: {
+        en: "Write your current address. The form does not say it must match a particular document; writing the address your bank has avoids confusion. If you have moved, ask the branch.",
+        hi: "अपना अभी का पता लिखें। फॉर्म में यह नहीं लिखा कि पता किसी ख़ास दस्तावेज़ से मिलना चाहिए; बैंक में दर्ज पता लिखने से उलझन नहीं होती। पता बदल गया हो तो शाखा से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving out the PIN code"],
+        hi: ["पिन कोड न लिखना"]
+      }
+    },
+    {
+      label: { en: "Mobile number of account holder", hi: "खाताधारक का मोबाइल नंबर" },
+      quick: { en: "Your own 10-digit mobile number", hi: "अपना 10 अंकों का मोबाइल नंबर" },
+      meaning: {
+        en: "Your mobile number.",
+        hi: "आपका मोबाइल नंबर।"
+      },
+      write: {
+        en: "Write a number you use yourself. The form does not say what messages are sent to it; ask the branch if you want to know.",
+        hi: "वह नंबर लिखें जो आप ख़ुद चलाते हैं। फॉर्म में यह नहीं लिखा कि इस पर कौन-से संदेश आएँगे; जानना हो तो शाखा से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing a wrong or old number"],
+        hi: ["ग़लत या पुराना नंबर लिखना"]
+      }
+    },
+    {
+      label: { en: "Bank / Post Office Account No.** and IFSC Code of Bank Branch**", hi: "बैंक / डाकघर खाता नंबर** और शाखा का IFSC कोड**" },
+      quick: { en: "Savings account number and branch IFSC, from passbook", hi: "पासबुक से बचत खाता नंबर और शाखा का IFSC" },
+      meaning: {
+        en: "The account from which the Rs 20 premium will be auto-debited every year, and your branch's IFSC code.",
+        hi: "वह खाता जिससे हर साल ₹20 प्रीमियम ऑटो-डेबिट होगा, और आपकी शाखा का IFSC कोड।"
+      },
+      write: {
+        en: "Copy both from your passbook or cheque book. You can join through only one account, even if you have accounts in many banks. Keep enough balance around 25 May to 1 June every year: the Rules say cover ends if the account is closed or the balance is not enough. If the cover stops, it can be restarted by paying the full annual premium, subject to conditions.",
+        hi: "दोनों पासबुक या चेकबुक से लिखें। कई बैंकों में खाते हों, तब भी सिर्फ़ एक खाते से जुड़ सकते हैं। हर साल 25 मई से 1 जून के आसपास खाते में पैसे रखें: नियमों के अनुसार खाता बंद होने या पैसे कम होने पर बीमा ख़त्म हो जाता है। बीमा रुक जाए तो पूरा सालाना प्रीमियम देकर, शर्तों के साथ, फिर शुरू हो सकता है।"
+      },
+      documents: { en: ["Passbook or cheque book"], hi: ["पासबुक या चेकबुक"] },
+      mistakes: {
+        en: ["Wrong digit in the account number", "Empty account on the debit date, so the cover lapses"],
+        hi: ["खाता नंबर का कोई अंक ग़लत लिखना", "कटौती के दिन खाता ख़ाली रहना, जिससे बीमा रुक जाता है"]
+      }
+    },
+    {
+      label: { en: "Name of the KYC document submitted, KYC Id number, and \"I hereby enclose a copy of my ...\"", hi: "जमा किए KYC दस्तावेज़ का नाम, KYC आईडी नंबर, और \"मैं अपनी ... की कॉपी लगा रहा/रही हूँ\"" },
+      quick: { en: "Name one ID, e.g. AADHAAR, its number; attach copy", hi: "एक पहचान पत्र का नाम, जैसे आधार, उसका नंबर; कॉपी लगाएँ" },
+      meaning: {
+        en: "Which identity document you are giving as KYC, and its number. The same document name goes in the blank of the line \"I hereby enclose a copy of my ---- as proof of my identity (KYC)\" below the table.",
+        hi: "KYC के लिए आप कौन-सा पहचान दस्तावेज़ दे रहे हैं, और उसका नंबर। यही नाम तालिका के नीचे वाली लाइन \"मैं अपनी पहचान के सबूत (KYC) के लिए ---- की कॉपी लगा रहा/रही हूँ\" की खाली जगह में भी लिखें।"
+      },
+      write: {
+        en: "The form accepts any one of: Aadhaar card, Electoral Photo Identity Card (voter ID), MGNREGA card, Driving Licence, PAN card or Passport. The Rules say Aadhaar is the primary KYC for the account. Write the document's name, its number, and attach a copy.",
+        hi: "फॉर्म के अनुसार इनमें से कोई एक चलेगा: आधार कार्ड, वोटर आईडी (EPIC), मनरेगा कार्ड, ड्राइविंग लाइसेंस, PAN कार्ड या पासपोर्ट। नियमों के अनुसार खाते के लिए आधार मुख्य KYC है। दस्तावेज़ का नाम, उसका नंबर लिखें और कॉपी लगाएँ।"
+      },
+      documents: { en: ["Copy of one of: Aadhaar, voter ID, MGNREGA card, Driving Licence, PAN card, Passport"], hi: ["इनमें से एक की कॉपी: आधार, वोटर आईडी, मनरेगा कार्ड, ड्राइविंग लाइसेंस, PAN कार्ड, पासपोर्ट"] },
+      mistakes: {
+        en: ["Leaving the blank in the \"I hereby enclose\" line empty", "Writing one document's name but attaching another"],
+        hi: ["\"मैं ... की कॉपी लगा रहा हूँ\" वाली खाली जगह न भरना", "एक दस्तावेज़ का नाम लिखकर दूसरे की कॉपी लगाना"]
+      }
+    },
+    {
+      label: { en: "PAN Number, if available** and AADHAAR Number, if available**", hi: "PAN नंबर, अगर हो** और आधार नंबर, अगर हो**" },
+      quick: { en: "PAN and Aadhaar numbers if you have them", hi: "PAN और आधार नंबर, अगर हों" },
+      meaning: {
+        en: "Your PAN and Aadhaar numbers. The form says \"if available\", so you leave a box blank only if you do not have that card.",
+        hi: "आपका PAN और आधार नंबर। फॉर्म में लिखा है \"अगर हो\", इसलिए कोई खाना तभी खाली छोड़ें जब वह कार्ड आपके पास न हो।"
+      },
+      write: {
+        en: "Write the 10-character PAN and the 12-digit Aadhaar number if you have them.",
+        hi: "PAN हो तो 10 अक्षरों वाला PAN और आधार हो तो 12 अंकों वाला आधार नंबर लिखें।"
+      },
+      documents: { en: ["PAN card and Aadhaar card, if you have them"], hi: ["PAN कार्ड और आधार कार्ड, अगर हों"] },
+      mistakes: {
+        en: ["Mixing up O and 0 in the PAN"],
+        hi: ["PAN में O और 0 में गड़बड़ करना"]
+      }
+    },
+    {
+      label: { en: "Date of birth** and E-mail Id**", hi: "जन्म तिथि** और ईमेल**" },
+      quick: { en: "Date of birth (18 to 70) and your email", hi: "जन्म तिथि (18 से 70 साल) और अपना ईमेल" },
+      meaning: {
+        en: "Your date of birth, which shows you are in the allowed age, and your email address.",
+        hi: "आपकी जन्म तिथि, जिससे पता चलता है कि आपकी उम्र सही सीमा में है, और आपका ईमेल।"
+      },
+      write: {
+        en: "The Rules allow people aged 18 years (completed) to 70 years (age nearer birthday), and the cover ends at age 70. Write the full date with a four-digit year. If you have no email, ask the branch what to write.",
+        hi: "नियमों के अनुसार 18 साल (पूरे) से 70 साल (नज़दीकी जन्मदिन के हिसाब से) तक के लोग जुड़ सकते हैं, और 70 साल पर बीमा ख़त्म होता है। पूरी तारीख़, चार अंकों के साल के साथ लिखें। ईमेल न हो तो शाखा से पूछें कि क्या लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Applying before completing 18 years", "Writing a date of birth different from the bank record"],
+        hi: ["18 साल पूरे होने से पहले आवेदन करना", "बैंक रिकॉर्ड से अलग जन्म तिथि लिखना"]
+      }
+    },
+    {
+      label: { en: "Whether suffering from any disability; If yes, details thereof", hi: "क्या कोई विकलांगता है; अगर हाँ, तो उसका ब्यौरा" },
+      quick: { en: "Write NO, or YES with short details", hi: "\"नहीं\" लिखें, या \"हाँ\" के साथ छोटा ब्यौरा" },
+      meaning: {
+        en: "Whether you already have any disability, and if so, what it is.",
+        hi: "क्या आपको पहले से कोई विकलांगता है, और है तो कौन-सी।"
+      },
+      write: {
+        en: "Answer honestly. The declaration says that if any information is found untrue, your membership is treated as cancelled. The form does not say how an existing disability affects claims; ask the branch.",
+        hi: "सच-सच लिखें। घोषणा में लिखा है कि कोई जानकारी ग़लत निकली तो सदस्यता रद्द मानी जाएगी। पहले से मौजूद विकलांगता का दावे पर क्या असर होगा, यह फॉर्म में नहीं लिखा; शाखा से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving it blank instead of writing NO"],
+        hi: ["\"नहीं\" लिखने के बजाय खाली छोड़ देना"]
+      }
+    },
+    {
+      label: { en: "Name and address of nominee, Date of Birth of nominee, Relationship with the account holder", hi: "नॉमिनी का नाम और पता, नॉमिनी की जन्म तिथि, खाताधारक से रिश्ता" },
+      quick: { en: "Nominee's name, address, date of birth and relation", hi: "नॉमिनी का नाम, पता, जन्म तिथि और रिश्ता" },
+      meaning: {
+        en: "The person who gets the Rs 2 lakh if you die in an accident.",
+        hi: "वह व्यक्ति जिसे दुर्घटना में आपकी मृत्यु होने पर ₹2 लाख मिलेंगे।"
+      },
+      write: {
+        en: "Write the nominee's full name and address, date of birth, and relationship to you (for example MOTHER). The FAQ says a death claim is paid into the bank account of the nominee, or of the legal heirs if there is no nomination, so naming a nominee makes things easier for your family. A disability claim is paid into your own account.",
+        hi: "नॉमिनी का पूरा नाम और पता, जन्म तिथि और आपसे रिश्ता (जैसे माँ) लिखें। FAQ के अनुसार मृत्यु का दावा नॉमिनी के बैंक खाते में, और नॉमिनी न हो तो क़ानूनी वारिसों के खाते में जाता है, इसलिए नॉमिनी बनाने से परिवार को आसानी होती है। विकलांगता का दावा आपके अपने खाते में आता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the nominee blank", "Not writing the nominee's date of birth"],
+        hi: ["नॉमिनी खाली छोड़ना", "नॉमिनी की जन्म तिथि न लिखना"]
+      }
+    },
+    {
+      label: { en: "Name and address of Guardian / appointee (if nominee is minor) and relationship with the nominee", hi: "अभिभावक / नियुक्त व्यक्ति का नाम और पता (नॉमिनी नाबालिग हो तो) और नॉमिनी से रिश्ता" },
+      quick: { en: "Only if nominee is under 18: guardian's details", hi: "सिर्फ़ नॉमिनी 18 से कम हो तो: अभिभावक की जानकारी" },
+      meaning: {
+        en: "If your nominee is a child, an adult (guardian or appointee) who will receive the claim for the child.",
+        hi: "अगर नॉमिनी बच्चा है, तो एक बालिग व्यक्ति (अभिभावक या नियुक्त व्यक्ति) जो बच्चे की ओर से दावे की रकम लेगा।"
+      },
+      write: {
+        en: "Fill only when the nominee is a minor: guardian's name, address and relationship with the nominee. If your nominee is an adult, leave it blank.",
+        hi: "सिर्फ़ तब भरें जब नॉमिनी नाबालिग हो: अभिभावक का नाम, पता और नॉमिनी से रिश्ता। नॉमिनी बालिग है तो खाली छोड़ें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Naming a minor nominee without a guardian"],
+        hi: ["नाबालिग नॉमिनी के साथ अभिभावक का नाम न लिखना"]
+      }
+    },
+    {
+      label: { en: "Mobile number and Email id of nominee and of guardian / appointee", hi: "नॉमिनी और अभिभावक / नियुक्त व्यक्ति का मोबाइल नंबर और ईमेल" },
+      quick: { en: "Nominee's mobile and email; guardian's only if minor", hi: "नॉमिनी का मोबाइल और ईमेल; अभिभावक का सिर्फ़ नाबालिग होने पर" },
+      meaning: {
+        en: "Contact details of the nominee, and of the guardian if there is one.",
+        hi: "नॉमिनी का, और अगर अभिभावक है तो उसका, संपर्क।"
+      },
+      write: {
+        en: "Write the nominee's mobile number and email if they have them. Fill the guardian's columns only if you named a guardian.",
+        hi: "नॉमिनी का मोबाइल नंबर और ईमेल (हो तो) लिखें। अभिभावक वाले खाने तभी भरें जब आपने अभिभावक का नाम लिखा हो।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing your own number in the nominee's box"],
+        hi: ["नॉमिनी के खाने में अपना ही नंबर लिख देना"]
+      }
+    },
+    {
+      label: { en: "Declaration: Date and Signature", hi: "घोषणा: तारीख़ और हस्ताक्षर" },
+      quick: { en: "Date and sign as in your bank records", hi: "तारीख़ लिखें और बैंक रिकॉर्ड जैसे साइन करें" },
+      meaning: {
+        en: "You declare everything is true and that, if anything is found untrue, your membership is treated as cancelled.",
+        hi: "आप घोषणा करते हैं कि सब जानकारी सही है, और कुछ ग़लत निकला तो आपकी सदस्यता रद्द मानी जाएगी।"
+      },
+      write: {
+        en: "Write the date and sign. The bank verifies your signature against its records, so sign the same way as on your account. The cover year runs 1 June to 31 May; the Rules say you can join later in the year by paying the full annual premium, and cover starts from the debit date.",
+        hi: "तारीख़ लिखें और साइन करें। बैंक आपके साइन अपने रिकॉर्ड से मिलाता है, इसलिए खाते जैसा ही साइन करें। बीमा का साल 1 जून से 31 मई तक है; नियमों के अनुसार साल के बीच में भी पूरा सालाना प्रीमियम देकर जुड़ सकते हैं, और बीमा पैसा कटने के दिन से शुरू होता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Signature not matching the bank record"],
+        hi: ["साइन बैंक के रिकॉर्ड से न मिलना"]
+      }
+    },
+    {
+      label: { en: "Bank / Post Office verification (official's signature and stamp) and Acknowledgement slip", hi: "बैंक / डाकघर की जाँच (अधिकारी के साइन और मुहर) और पावती पर्ची" },
+      quick: { en: "Leave blank; collect the acknowledgement-cum-certificate slip", hi: "खाली छोड़ें; पावती-सह-बीमा प्रमाणपत्र पर्ची ले लें" },
+      meaning: {
+        en: "The bank official confirms your details and signature from their records, then signs and stamps. Page 3 of the form is the \"Acknowledgement slip cum Certificate of Insurance\" and agent/BC details, also filled by the bank.",
+        hi: "बैंक अधिकारी अपने रिकॉर्ड से आपकी जानकारी और साइन की पुष्टि करके साइन और मुहर लगाता है। फॉर्म का पेज 3 \"पावती पर्ची-सह-बीमा प्रमाणपत्र\" और एजेंट/BC की जानकारी है, जिसे भी बैंक भरता है।"
+      },
+      write: {
+        en: "Do not write here. Ask for the signed acknowledgement slip with your name, account number and Master Policy number, and keep it. To stop the yearly debit later, tell your branch; the authorisation runs \"until further instructions\".",
+        hi: "यहाँ कुछ न लिखें। अपने नाम, खाता नंबर और मास्टर पॉलिसी नंबर वाली साइन की हुई पावती पर्ची माँगें और सँभालकर रखें। बाद में सालाना कटौती बंद करनी हो तो शाखा को बताएँ; अनुमति \"अगले निर्देश तक\" चलती है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Not taking the acknowledgement slip"],
+        hi: ["पावती पर्ची न लेना"]
+      }
+    }
+  ]
+});
+window.FORMS.push({
+  id: "pmjjby",
+  verified: true,
+  source: {
+    title: "Department of Financial Services PMJJBY page and FAQ (updated 05.01.2026), with the PMJJBY Consent-cum-Declaration Form (June 2022) and PIB release of 09-05-2026",
+    url: "https://financialservices.gov.in/pmjjby"
+  },
+  caution: {
+    en: "This is the common model form from the JanSuraksha portal (made in June 2022, when the premium became Rs 436). Each bank or post office prints its own copy with its insurer's name, logo and master policy number, so your copy may look a little different. The premium of Rs 436 a year is confirmed by the Finance Ministry's FAQ (January 2026) and PIB (May 2026). Ask your bank if anything has changed since.",
+    hi: "यह JanSuraksha पोर्टल का साझा मॉडल फॉर्म है (जून 2022 में बना, जब प्रीमियम 436 रुपये हुआ)। हर बैंक या डाकघर इसकी अपनी कॉपी छापता है, जिसमें बीमा कंपनी का नाम, लोगो और मास्टर पॉलिसी नंबर होता है, इसलिए आपकी कॉपी थोड़ी अलग दिख सकती है। 436 रुपये सालाना प्रीमियम की पुष्टि वित्त मंत्रालय के FAQ (जनवरी 2026) और PIB (मई 2026) से होती है। उसके बाद कुछ बदला हो तो अपने बैंक से पूछें।"
+  },
+  lastChecked: "2026-12-03",
+
+  category: { en: "Bank", hi: "बैंक" },
+  name: { en: "PMJJBY Life Insurance Form (Jeevan Jyoti Bima)", hi: "पीएमजेजेबीवाई जीवन बीमा फॉर्म (जीवन ज्योति बीमा)" },
+  about: {
+    en: "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is a one-year life insurance cover, renewed every year, run through your bank or post office account. Rs 2 lakh is paid to your nominee if you die due to any cause. The premium is Rs 436 a year, taken from your account by auto-debit. Anyone aged 18 to 50 with an individual bank or post office account can join, through ONE account only. The cover year runs from 1 June to 31 May, and the cover ends at age 55. For the first 30 days after joining (lien period), death other than by accident is not covered. You fill this consent-cum-declaration form at your bank or post office branch; the PIB release says you can also enrol online through the Jan Suraksha portal. Keep the acknowledgement slip they give back.",
+    hi: "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) एक साल का जीवन बीमा है, जो हर साल रिन्यू होता है और आपके बैंक या डाकघर खाते से चलता है। किसी भी कारण से मृत्यु होने पर आपके नॉमिनी को 2 लाख रुपये मिलते हैं। प्रीमियम 436 रुपये साल है, जो ऑटो-डेबिट से आपके खाते से कटता है। 18 से 50 साल का कोई भी व्यक्ति, जिसका बैंक या डाकघर में खाता है, जुड़ सकता है, लेकिन सिर्फ़ एक खाते से। बीमा साल 1 जून से 31 मई तक चलता है, और 55 साल की उम्र पर बीमा ख़त्म हो जाता है। जुड़ने के बाद पहले 30 दिन (लियन पीरियड) में दुर्घटना के अलावा किसी और कारण से मृत्यु पर पैसा नहीं मिलता। यह सहमति-सह-घोषणा फॉर्म अपनी बैंक या डाकघर ब्रांच में भरें; PIB के अनुसार Jan Suraksha पोर्टल से ऑनलाइन भी जुड़ सकते हैं। ब्रांच से मिली पावती पर्ची संभालकर रखें।"
+  },
+
+  fields: [
+    {
+      label: { en: "Name of Insurer, Bank / Post Office and Master Policy No. (top of page 1)", hi: "बीमा कंपनी, बैंक / डाकघर का नाम और मास्टर पॉलिसी नंबर (पेज 1 पर ऊपर)" },
+      quick: { en: "Pre-printed by your bank; check the insurer's name", hi: "बैंक पहले से छापता है; बीमा कंपनी का नाम देख लें" },
+      meaning: {
+        en: "The top of the form has the insurer's name and logo, the bank or post office name and logo, and the Master Policy No. The first paragraph says you agree to join PMJJBY of that insurer, run by your bank or post office. A later line lets the bank send your details to that insurer.",
+        hi: "फॉर्म के ऊपर बीमा कंपनी का नाम और लोगो, बैंक या डाकघर का नाम और लोगो, और मास्टर पॉलिसी नंबर होता है। पहले पैराग्राफ़ में आप उस बीमा कंपनी की PMJJBY में जुड़ने की सहमति देते हैं, जिसे आपका बैंक या डाकघर चलाता है। आगे की एक लाइन में आप बैंक को अपनी जानकारी उस बीमा कंपनी को भेजने की अनुमति देते हैं।"
+      },
+      write: {
+        en: "Usually nothing. The form says the Master Policy No. is \"To be pre-printed\". The DFS FAQ says the scheme is run by LIC and other life insurers, and each bank or post office chooses its own insurer. If the insurer's name is blank on your copy, ask the branch to fill it.",
+        hi: "आमतौर पर कुछ नहीं लिखना। फॉर्म पर लिखा है कि मास्टर पॉलिसी नंबर पहले से छपा होगा। DFS के FAQ के अनुसार यह योजना LIC और दूसरी जीवन बीमा कंपनियाँ चलाती हैं, और हर बैंक या डाकघर अपनी बीमा कंपनी ख़ुद चुनता है। आपकी कॉपी में बीमा कंपनी का नाम खाली हो, तो ब्रांच से भरवा लें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing your own name in the insurer's blank", "Using another bank's printed form at your branch"],
+        hi: ["बीमा कंपनी वाली खाली जगह में अपना नाम लिख देना", "अपनी ब्रांच में किसी दूसरे बैंक का छपा फॉर्म देना"]
+      }
+    },
+    {
+      label: { en: "Premium amount \"Rs. ____\" and yearly auto-debit (#premium table)", hi: "प्रीमियम की रक़म \"Rs. ____\" और हर साल ऑटो-डेबिट (# प्रीमियम तालिका)" },
+      quick: { en: "Rs 436, 342, 228 or 114, by joining month", hi: "जुड़ने के महीने के हिसाब से 436, 342, 228 या 114 रुपये" },
+      meaning: {
+        en: "You allow the branch to debit the first premium now, and then every year after 25 May and not later than 1 June, Rs 436 (or any revised amount they inform you of) to renew the cover.",
+        hi: "आप ब्रांच को अभी पहला प्रीमियम काटने की अनुमति देते हैं, और फिर हर साल 25 मई के बाद और 1 जून से पहले, कवर रिन्यू करने के लिए 436 रुपये (या जो नई रक़म बताई जाए) काटने की।"
+      },
+      write: {
+        en: "Write the amount for the month you join, from the table on the form: June, July, August Rs 436; September, October, November Rs 342; December, January, February Rs 228; March, April, May Rs 114. From the next 1 June the full Rs 436 is taken every year. Keep enough balance: the DFS FAQ says cover ends if the account is closed or has too little balance. The premium became Rs 436 (from Rs 330) at the June 2022 renewal (DFS Annual Report 2022-23), and is still Rs 436 per PIB (9 May 2026).",
+        hi: "जिस महीने में जुड़ रहे हैं, उसकी रक़म फॉर्म की तालिका से लिखें: जून, जुलाई, अगस्त 436 रुपये; सितंबर, अक्टूबर, नवंबर 342 रुपये; दिसंबर, जनवरी, फ़रवरी 228 रुपये; मार्च, अप्रैल, मई 114 रुपये। अगली 1 जून से हर साल पूरे 436 रुपये कटेंगे। खाते में पैसे रखें: DFS के FAQ के अनुसार खाता बंद होने या बैलेंस कम होने पर बीमा ख़त्म हो जाता है। प्रीमियम जून 2022 के रिन्यूअल से 330 से बढ़कर 436 रुपये हुआ (DFS वार्षिक रिपोर्ट 2022-23), और PIB (9 मई 2026) के अनुसार अब भी 436 रुपये है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing Rs 436 when joining in, say, December (Rs 228 applies)", "Keeping too little balance around 25 May to 1 June, so the renewal fails"],
+        hi: ["जैसे दिसंबर में जुड़ते समय 436 लिख देना (तब 228 रुपये लगते हैं)", "25 मई से 1 जून के आसपास खाते में कम पैसे रखना, जिससे रिन्यूअल न हो"]
+      }
+    },
+    {
+      label: { en: "One account only, and the 30-day lien period (declaration paragraphs)", hi: "सिर्फ़ एक खाता, और 30 दिन का लियन पीरियड (घोषणा वाले पैराग्राफ़)" },
+      quick: { en: "Read: join through one account only; 30-day waiting", hi: "पढ़ें: सिर्फ़ एक खाते से जुड़ें; 30 दिन इंतज़ार" },
+      meaning: {
+        en: "You confirm you have not allowed any other bank or post office to debit PMJJBY premium. If you enrol more than once, the cover is still only Rs 2 lakh and the extra premium can be forfeited. You also accept that for the first 30 days after joining or re-joining (lien period), death other than by accident is not covered.",
+        hi: "आप पुष्टि करते हैं कि आपने किसी दूसरे बैंक या डाकघर को PMJJBY का प्रीमियम काटने की अनुमति नहीं दी है। एक से ज़्यादा बार जुड़ने पर भी बीमा सिर्फ़ 2 लाख का रहेगा और ज़्यादा भरा प्रीमियम ज़ब्त हो सकता है। आप यह भी मानते हैं कि जुड़ने या दोबारा जुड़ने के पहले 30 दिन (लियन पीरियड) में दुर्घटना के अलावा किसी और कारण से मृत्यु पर दावा नहीं मिलेगा।"
+      },
+      write: {
+        en: "Nothing to write; read these before you sign. If you already have PMJJBY through another bank, do not join again. The DFS FAQ says the cover runs 1 June to 31 May, and the risk starts from the date the premium is auto-debited.",
+        hi: "कुछ नहीं लिखना; हस्ताक्षर से पहले इन्हें पढ़ लें। अगर किसी दूसरे बैंक से पहले से PMJJBY है, तो दोबारा न जुड़ें। DFS के FAQ के अनुसार बीमा 1 जून से 31 मई तक चलता है, और बीमा उस दिन से शुरू होता है जिस दिन प्रीमियम ऑटो-डेबिट होता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Joining from a second bank account (you pay twice but get Rs 2 lakh only)"],
+        hi: ["दूसरे बैंक खाते से भी जुड़ जाना (पैसे दो बार कटेंगे पर बीमा 2 लाख ही रहेगा)"]
+      }
+    },
+    {
+      label: { en: "Name of the account holder** and Father's / husband's name**", hi: "खाताधारक का नाम** और पिता / पति का नाम**" },
+      quick: { en: "Your name and father's/husband's name as in bank records", hi: "बैंक रिकॉर्ड जैसा अपना और पिता/पति का नाम" },
+      meaning: {
+        en: "Your name as the account holder, and your father's or husband's name. Boxes marked ** are checked by the bank official against the bank's records (or your KYC document).",
+        hi: "खाताधारक के रूप में आपका नाम, और आपके पिता या पति का नाम। ** वाले खाने बैंक अधिकारी बैंक के रिकॉर्ड (या आपके KYC काग़ज़) से मिलाते हैं।"
+      },
+      write: {
+        en: "Write your name exactly as it is in your bank or post office account. In a joint account, the DFS FAQ says every holder can join if eligible, each paying the premium; ask the branch whether each holder fills a separate form.",
+        hi: "अपना नाम बिल्कुल वैसा लिखें जैसा बैंक या डाकघर खाते में है। DFS के FAQ के अनुसार संयुक्त खाते में हर योग्य खाताधारक अपना प्रीमियम देकर जुड़ सकता है; क्या हर खाताधारक अलग फॉर्म भरेगा, यह ब्रांच से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Spelling the name differently from the bank account"],
+        hi: ["नाम की स्पेलिंग बैंक खाते से अलग लिखना"]
+      }
+    },
+    {
+      label: { en: "Address of the account holder, City / town / village, District, State, Pin Code", hi: "खाताधारक का पता, शहर / कस्बा / गाँव, ज़िला, राज्य, पिन कोड" },
+      quick: { en: "Your full address with district, state and PIN", hi: "ज़िला, राज्य और पिन के साथ पूरा पता" },
+      meaning: {
+        en: "Your address, split into address, city/town/village, district, state and PIN code.",
+        hi: "आपका पता, जो पता, शहर/कस्बा/गाँव, ज़िला, राज्य और पिन कोड में बँटा है।"
+      },
+      write: {
+        en: "Write your present address. The form does not say it must match a document; if unsure, use the address in your bank records or ask the branch.",
+        hi: "अपना अभी का पता लिखें। फॉर्म में यह नहीं लिखा कि पता किसी काग़ज़ से मिलना चाहिए; शक हो तो बैंक रिकॉर्ड वाला पता लिखें या ब्रांच से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the PIN code or district blank"],
+        hi: ["पिन कोड या ज़िला खाली छोड़ना"]
+      }
+    },
+    {
+      label: { en: "Mobile number of account holder and E-mail Id**", hi: "खाताधारक का मोबाइल नंबर और ईमेल आईडी**" },
+      quick: { en: "Your mobile number and email, if you have one", hi: "अपना मोबाइल नंबर, और ईमेल हो तो" },
+      meaning: {
+        en: "Your contact details. The mobile box is in the Pin Code row; the e-mail box is next to Date of birth.",
+        hi: "आपसे संपर्क की जानकारी। मोबाइल का खाना पिन कोड वाली लाइन में है; ईमेल का खाना जन्म तिथि के बगल में है।"
+      },
+      write: {
+        en: "Write a mobile number you use, preferably the one registered with the bank. The form gives no rule on whether e-mail is compulsory; if you have none, ask the branch what to write.",
+        hi: "ऐसा मोबाइल नंबर लिखें जो आप चलाते हों, हो सके तो वही जो बैंक में दर्ज है। ईमेल ज़रूरी है या नहीं, फॉर्म में नहीं लिखा; ईमेल न हो तो ब्रांच से पूछें कि क्या लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing a parent's number without telling them"],
+        hi: ["बिना बताए माता-पिता का नंबर लिख देना"]
+      }
+    },
+    {
+      label: { en: "Bank / Post office Account No.** and IFSC Code of Bank Branch**", hi: "बैंक / डाकघर खाता नंबर** और ब्रांच का IFSC कोड**" },
+      quick: { en: "The one account the premium will be debited from", hi: "वही एक खाता जिससे प्रीमियम कटेगा" },
+      meaning: {
+        en: "The savings account from which the premium is auto-debited every year, and the IFSC of that branch.",
+        hi: "वह बचत खाता जिससे हर साल प्रीमियम ऑटो-डेबिट होगा, और उस ब्रांच का IFSC।"
+      },
+      write: {
+        en: "Copy the account number and IFSC from your passbook or cheque book. The DFS FAQ says institutional accounts are not eligible; NRIs with an eligible account at a branch in India can join, and any claim is paid only in Indian rupees.",
+        hi: "खाता नंबर और IFSC पासबुक या चेक बुक से देखकर लिखें। DFS के FAQ के अनुसार संस्थाओं के खाते योग्य नहीं हैं; भारत की ब्रांच में योग्य खाते वाले NRI जुड़ सकते हैं, और दावे का पैसा सिर्फ़ भारतीय रुपये में मिलता है।"
+      },
+      documents: { en: ["Passbook or cheque book (to copy the account number and IFSC)"], hi: ["पासबुक या चेक बुक (खाता नंबर और IFSC देखने के लिए)"] },
+      mistakes: {
+        en: ["One wrong digit in the account number", "Giving an account that will be closed soon (cover stops when the account closes)"],
+        hi: ["खाता नंबर का एक अंक भी ग़लत लिखना", "ऐसा खाता देना जो जल्दी बंद होने वाला है (खाता बंद होते ही बीमा रुक जाता है)"]
+      }
+    },
+    {
+      label: { en: "Name of the KYC document submitted and KYC Id number (and \"I hereby enclose a copy of my ...\")", hi: "जमा किए गए KYC काग़ज़ का नाम और KYC आईडी नंबर (और \"मैं ... की कॉपी लगा रहा/रही हूँ\")" },
+      quick: { en: "e.g. Aadhaar, Voter ID, PAN; its number; attach copy", hi: "जैसे आधार, वोटर आईडी, पैन; उसका नंबर; कॉपी लगाएँ" },
+      meaning: {
+        en: "The identity document you give as KYC, and its number. Below the table you write the same document's name in \"I hereby enclose a copy of my ...\".",
+        hi: "पहचान के लिए जो KYC काग़ज़ दे रहे हैं, उसका नाम और नंबर। तालिका के नीचे \"I hereby enclose a copy of my ...\" में उसी काग़ज़ का नाम लिखते हैं।"
+      },
+      write: {
+        en: "The form accepts any one of: Aadhaar card, Electoral Photo Identity Card (EPIC / Voter ID), MGNREGA card, Driving Licence, PAN card or Passport. Write its name and number in both places and attach a copy. The bank official checks your details from bank records, or from this KYC document if the bank does not have them.",
+        hi: "फॉर्म के अनुसार इनमें से कोई एक चलेगा: आधार कार्ड, वोटर आईडी (EPIC), मनरेगा कार्ड, ड्राइविंग लाइसेंस, पैन कार्ड या पासपोर्ट। दोनों जगह उसका नाम और नंबर लिखें और कॉपी लगाएँ। बैंक अधिकारी आपकी जानकारी बैंक रिकॉर्ड से मिलाते हैं, या बैंक के पास न हो तो इसी KYC काग़ज़ से।"
+      },
+      documents: {
+        en: ["Copy of one KYC document: Aadhaar, Voter ID (EPIC), MGNREGA card, Driving Licence, PAN card or Passport"],
+        hi: ["एक KYC काग़ज़ की कॉपी: आधार, वोटर आईडी (EPIC), मनरेगा कार्ड, ड्राइविंग लाइसेंस, पैन कार्ड या पासपोर्ट"]
+      },
+      mistakes: {
+        en: ["Naming one document in the table and a different one in the \"enclose\" line", "Forgetting to attach the copy"],
+        hi: ["तालिका में एक काग़ज़ और \"enclose\" वाली लाइन में दूसरा काग़ज़ लिखना", "कॉपी लगाना भूल जाना"]
+      }
+    },
+    {
+      label: { en: "PAN Number, if available** and AADHAAR Number, if available**", hi: "पैन नंबर, अगर हो** और आधार नंबर, अगर हो**" },
+      quick: { en: "PAN and Aadhaar numbers, if you have them", hi: "पैन और आधार नंबर, अगर हों" },
+      meaning: {
+        en: "Your PAN and Aadhaar numbers. The form says \"if available\" for both.",
+        hi: "आपका पैन और आधार नंबर। फॉर्म पर दोनों के साथ \"अगर हो\" लिखा है।"
+      },
+      write: {
+        en: "Copy the numbers carefully from your cards. If you do not have one, leave it blank or ask the branch.",
+        hi: "नंबर कार्ड से ध्यान से देखकर लिखें। कोई कार्ड न हो तो खाली छोड़ें या ब्रांच से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Mixing up digits of the 12-digit Aadhaar number"],
+        hi: ["12 अंकों के आधार नंबर के अंक आगे-पीछे कर देना"]
+      }
+    },
+    {
+      label: { en: "Date of birth**", hi: "जन्म तिथि**" },
+      quick: { en: "Your date of birth; you must be 18 to 50", hi: "आपकी जन्म तिथि; उम्र 18 से 50 होनी चाहिए" },
+      meaning: {
+        en: "Your date of birth. It decides whether you can join: the DFS FAQ allows joining only from 18 to 50 years.",
+        hi: "आपकी जन्म तिथि। इसी से तय होता है कि आप जुड़ सकते हैं या नहीं: DFS के FAQ के अनुसार 18 से 50 साल की उम्र में ही जुड़ सकते हैं।"
+      },
+      write: {
+        en: "Write the date as on your KYC document or bank records. If you join by 50 and keep renewing, the cover continues till age 55 (age nearest birthday), then ends.",
+        hi: "जन्म तिथि वैसी ही लिखें जैसी KYC काग़ज़ या बैंक रिकॉर्ड में है। 50 साल तक जुड़कर हर साल रिन्यू करते रहें, तो बीमा 55 साल (नज़दीकी जन्मदिन के हिसाब से) तक चलता है, फिर ख़त्म हो जाता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Applying before your 18th birthday", "Date of birth different from your KYC document"],
+        hi: ["18वें जन्मदिन से पहले आवेदन करना", "जन्म तिथि KYC काग़ज़ से अलग लिखना"]
+      }
+    },
+    {
+      label: { en: "Nominee: Name and address, Date of Birth, Relationship, Mobile number, Email id", hi: "नॉमिनी: नाम और पता, जन्म तिथि, रिश्ता, मोबाइल नंबर, ईमेल" },
+      quick: { en: "Who gets Rs 2 lakh: name, address, DOB, relation, contact", hi: "2 लाख किसे मिलें: नाम, पता, जन्म तिथि, रिश्ता, संपर्क" },
+      meaning: {
+        en: "The person who will receive the Rs 2 lakh if you die. The DFS FAQ says the benefit is paid only to the nominee.",
+        hi: "वह व्यक्ति जिसे आपकी मृत्यु पर 2 लाख रुपये मिलेंगे। DFS के FAQ के अनुसार पैसा सिर्फ़ नॉमिनी को मिलता है।"
+      },
+      write: {
+        en: "Write the nominee's full name and address, date of birth, relationship to you (for example mother, father), and their mobile number and email. These are in three places in the table: the nominee row, and the left boxes of the last two rows.",
+        hi: "नॉमिनी का पूरा नाम और पता, जन्म तिथि, आपसे रिश्ता (जैसे माँ, पिता), और उनका मोबाइल नंबर और ईमेल लिखें। ये तालिका में तीन जगह हैं: नॉमिनी वाली लाइन, और आख़िरी दो लाइनों के बाएँ खाने।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the nominee blank", "Not telling the nominee that they are your nominee"],
+        hi: ["नॉमिनी खाली छोड़ देना", "नॉमिनी को यह न बताना कि वे आपके नॉमिनी हैं"]
+      }
+    },
+    {
+      label: { en: "Guardian / appointee (if nominee is minor): Name and address, Relationship with nominee, Mobile, Email", hi: "अभिभावक / अपॉइंटी (अगर नॉमिनी नाबालिग हो): नाम और पता, नॉमिनी से रिश्ता, मोबाइल, ईमेल" },
+      quick: { en: "Only if nominee is under 18; else leave blank", hi: "सिर्फ़ तब जब नॉमिनी 18 से कम हो; वरना खाली" },
+      meaning: {
+        en: "If your nominee is a minor, an adult guardian (appointee) who will receive the money on the nominee's behalf.",
+        hi: "अगर नॉमिनी नाबालिग है, तो एक बालिग अभिभावक (अपॉइंटी), जो नॉमिनी की ओर से पैसा लेगा।"
+      },
+      write: {
+        en: "Fill this only if the nominee is a minor: the guardian's name and address, their relationship with the nominee, mobile and email (right boxes of the last two rows). The line below the table says \"Nominee being minor, his / her guardian is appointed as above\".",
+        hi: "यह सिर्फ़ तब भरें जब नॉमिनी नाबालिग हो: अभिभावक का नाम और पता, नॉमिनी से उनका रिश्ता, मोबाइल और ईमेल (आख़िरी दो लाइनों के दाएँ खाने)। तालिका के नीचे लिखा है कि नॉमिनी नाबालिग होने पर ऊपर लिखे अभिभावक नियुक्त किए जाते हैं।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Naming a minor brother or sister as nominee and leaving the guardian blank"],
+        hi: ["नाबालिग भाई-बहन को नॉमिनी बनाकर अभिभावक खाली छोड़ देना"]
+      }
+    },
+    {
+      label: { en: "Declaration, Date and Signature", hi: "घोषणा, तारीख़ और हस्ताक्षर" },
+      quick: { en: "Read, then write the date and sign", hi: "पढ़कर तारीख़ लिखें और हस्ताक्षर करें" },
+      meaning: {
+        en: "You declare that everything is true, that it is the basis for your admission to the scheme, and that if anything is found untrue your membership will be treated as cancelled.",
+        hi: "आप घोषणा करते हैं कि सारी जानकारी सही है, इसी के आधार पर आपको योजना में लिया जाएगा, और कुछ भी झूठ निकला तो आपकी सदस्यता रद्द मानी जाएगी।"
+      },
+      write: {
+        en: "Write the date and sign as you sign for your bank account. The form does not say whether a thumb impression is accepted; ask the branch.",
+        hi: "तारीख़ लिखें और वैसे ही हस्ताक्षर करें जैसे बैंक खाते में करते हैं। अंगूठे का निशान चलेगा या नहीं, फॉर्म में नहीं लिखा; ब्रांच से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Signature different from the one in bank records", "Forgetting the date"],
+        hi: ["बैंक रिकॉर्ड से अलग हस्ताक्षर करना", "तारीख़ लिखना भूल जाना"]
+      }
+    },
+    {
+      label: { en: "Bank / Post Office official's check, and For Office Use (Agent / BC details)", hi: "बैंक / डाकघर अधिकारी की जाँच, और ऑफ़िस के लिए (एजेंट / BC की जानकारी)" },
+      quick: { en: "Bank fills this; do not write here", hi: "यह बैंक भरेगा; यहाँ कुछ न लिखें" },
+      meaning: {
+        en: "The official confirms that your ** details and signature were checked with bank records (or your KYC document), then signs, dates and stamps it with the branch name and code. On page 3, \"For Office Use\" is for the name, code, bank account and signature of the agent or Banking Correspondent (BC) who enrolled you, if any.",
+        hi: "अधिकारी पुष्टि करते हैं कि आपकी ** वाली जानकारी और हस्ताक्षर बैंक रिकॉर्ड (या KYC काग़ज़) से मिलाए गए, फिर हस्ताक्षर, तारीख़ और ब्रांच के नाम-कोड वाली मुहर लगाते हैं। पेज 3 पर \"For Office Use\" में उस एजेंट या बैंकिंग कॉरेस्पॉन्डेंट (BC) का नाम, कोड, बैंक खाता और हस्ताक्षर होते हैं जिसने आपको जोड़ा, अगर कोई हो।"
+      },
+      write: {
+        en: "Leave it blank. If you join through a Banking Correspondent, they fill the office-use boxes.",
+        hi: "खाली छोड़ें। अगर आप बैंकिंग कॉरेस्पॉन्डेंट के ज़रिए जुड़ रहे हैं, तो ऑफ़िस वाले खाने वे भरेंगे।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Filling the agent / BC boxes yourself"],
+        hi: ["एजेंट / BC वाले खाने ख़ुद भर देना"]
+      }
+    },
+    {
+      label: { en: "Acknowledgement Slip cum Certificate of Insurance (tear-off)", hi: "पावती पर्ची सह बीमा प्रमाणपत्र (फाड़कर मिलने वाला हिस्सा)" },
+      quick: { en: "Bank fills, signs and seals it; you keep it", hi: "बैंक भरकर मुहर लगाएगा; यह आप रखें" },
+      meaning: {
+        en: "The bottom part of page 3. The bank or post office acknowledges your form, with your name, account number, the insurer's name and the Master Policy No., and signs, dates and seals it. It works as your certificate of insurance.",
+        hi: "पेज 3 का नीचे का हिस्सा। बैंक या डाकघर इसमें आपका नाम, खाता नंबर, बीमा कंपनी का नाम और मास्टर पॉलिसी नंबर लिखकर आपका फॉर्म मिलने की पावती देता है, और हस्ताक्षर, तारीख़ और मुहर लगाता है। यही आपका बीमा प्रमाणपत्र है।"
+      },
+      write: {
+        en: "Do not fill it yourself. Ask the branch to complete, sign and seal it and give it to you. Keep it safely and tell your nominee where it is.",
+        hi: "इसे ख़ुद न भरें। ब्रांच से इसे भरवाकर, हस्ताक्षर और मुहर लगवाकर ले लें। इसे संभालकर रखें और नॉमिनी को बताएँ कि यह कहाँ रखा है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the branch without the signed and sealed slip"],
+        hi: ["हस्ताक्षर और मुहर वाली पर्ची लिए बिना ब्रांच से लौट आना"]
+      }
+    }
+  ]
+});
+window.FORMS.push({
+  id: "sbi-account-closure",
+  verified: true,
+  source: {
+    title: "SBI Customer Request Form (English), item 17 account closure (sbi.bank.in, uploaded 14-11-2025), with SBI Policy on Depositors' Rights v7.0 (01.04.2026) and Service Charges updated as on 30.09.2025",
+    url: "https://sbi.bank.in/documents/53471/263971/Customer+Request+Form-English.pdf/073e1162-e578-b106-eba6-d8145997ece3?t=1763105099808"
+  },
+  caution: {
+    en: "SBI does not publish a separate savings account closure form. Closure is item 17 of SBI's general Customer Request Form, made in 2019 and still listed on sbi.bank.in. Your branch may give you a different slip or ask for a letter; fill what they ask. SBI's policy says the request must state the REASON for closure, but this form has no box for it, so ask the branch where to write it. The charge shown is from SBI's list \"updated as on 30.09.2025\"; check it at the branch.",
+    hi: "SBI बचत खाता बंद करने का कोई अलग फॉर्म नहीं देता। खाता बंद करना SBI के सामान्य कस्टमर रिक्वेस्ट फॉर्म का आइटम 17 है, जो 2019 में बना था और अब भी sbi.bank.in पर है। आपकी ब्रांच कोई दूसरी पर्ची या चिट्ठी माँग सकती है; वे जो कहें वही भरें। SBI की नीति के अनुसार खाता बंद करने का कारण लिखना ज़रूरी है, पर इस फॉर्म में उसका खाना नहीं है, इसलिए ब्रांच से पूछें कि कारण कहाँ लिखें। यहाँ दिया चार्ज SBI की \"30.09.2025 तक अपडेट\" सूची से है; ब्रांच से पक्का कर लें।"
+  },
+  lastChecked: "2026-12-03",
+
+  category: { en: "Bank", hi: "बैंक" },
+  name: { en: "SBI Savings Account Closure Request", hi: "एसबीआई बचत खाता बंद करने का आवेदन" },
+  about: {
+    en: "How to ask State Bank of India to close your savings account. You fill SBI's Customer Request Form, tick only item 17 (\"I/we request to close above account and pay the balance by: Cash/ Credit to account no.\"), sign it and hand it in at the branch. SBI's Policy on Depositors' Rights (April 2026) says: the request must be in writing and give the reason for closure; you must return the passbook, unused cheque leaves and your ATM-cum-debit card cut into two pieces across the chip/magnetic strip; and a joint account can be closed only at the request of all joint holders. Charge (as on 30.09.2025, regular savings accounts): free within 14 days of opening, Rs 500 + GST if closed after 14 days and up to 1 year, free after 1 year. Before closing, move any auto-debits (EMI, SIP, insurance) to another account: for example, PMJJBY life cover ends when the account is closed.",
+    hi: "भारतीय स्टेट बैंक (SBI) में अपना बचत खाता बंद करवाने का तरीक़ा। आप SBI का कस्टमर रिक्वेस्ट फॉर्म भरते हैं, सिर्फ़ आइटम 17 पर टिक करते हैं (\"ऊपर लिखा खाता बंद करें और बैलेंस नकद / इस खाते में जमा करके दें\"), हस्ताक्षर करते हैं और ब्रांच में जमा करते हैं। SBI की जमाकर्ता अधिकार नीति (अप्रैल 2026) के अनुसार: आवेदन लिखित में हो और उसमें खाता बंद करने का कारण हो; पासबुक, बचे हुए चेक और एटीएम-सह-डेबिट कार्ड (चिप/मैग्नेटिक पट्टी के आर-पार दो टुकड़े करके) लौटाने होंगे; और संयुक्त खाता तभी बंद होगा जब सभी खाताधारक आवेदन करें। चार्ज (30.09.2025 तक, सामान्य बचत खाता): खुलने के 14 दिन के अंदर मुफ़्त, 14 दिन के बाद 1 साल तक बंद करने पर 500 रुपये + GST, 1 साल के बाद मुफ़्त। बंद करने से पहले सारे ऑटो-डेबिट (EMI, SIP, बीमा) दूसरे खाते में बदलवा लें: जैसे खाता बंद होते ही PMJJBY जीवन बीमा ख़त्म हो जाता है।"
+  },
+
+  fields: [
+    {
+      label: { en: "Bank, Branch and Date*", hi: "बैंक, ब्रांच और तारीख़*" },
+      quick: { en: "State Bank of India, your home branch, today's date", hi: "भारतीय स्टेट बैंक, अपनी होम ब्रांच, आज की तारीख़" },
+      meaning: {
+        en: "The first line of the form: the bank, the branch where you are giving the form, and the date. Date is marked * (mandatory).",
+        hi: "फॉर्म की पहली लाइन: बैंक, वह ब्रांच जहाँ फॉर्म दे रहे हैं, और तारीख़। तारीख़ * (ज़रूरी) वाली है।"
+      },
+      write: {
+        en: "Write \"State Bank of India\", the branch name, and today's date. The documents read do not say whether closure can be done at any branch or only the branch where the account is kept; ask your home branch first.",
+        hi: "\"State Bank of India\", ब्रांच का नाम और आज की तारीख़ लिखें। पढ़े गए काग़ज़ों में यह नहीं लिखा कि खाता किसी भी ब्रांच में बंद हो सकता है या सिर्फ़ उसी ब्रांच में जहाँ खाता है; पहले अपनी होम ब्रांच से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the date blank (it is marked *)"],
+        hi: ["तारीख़ खाली छोड़ना (यह * वाली है)"]
+      }
+    },
+    {
+      label: { en: "1st Applicant's Name* and 2nd Applicant's Name*", hi: "पहले आवेदक का नाम* और दूसरे आवेदक का नाम*" },
+      quick: { en: "Account holder's name; joint holder's name if joint account", hi: "खाताधारक का नाम; संयुक्त खाता हो तो दूसरे का नाम" },
+      meaning: {
+        en: "The name of the account holder, and of the second holder if it is a joint account.",
+        hi: "खाताधारक का नाम, और संयुक्त खाता हो तो दूसरे खाताधारक का नाम।"
+      },
+      write: {
+        en: "Write your name exactly as in the account. For a joint account write the second holder's name too: SBI's rules say a joint account can be closed only at the request of ALL joint holders, and the balance is paid as per the mandate signed by all of them. For a single account, ask the branch whether to leave the second line blank.",
+        hi: "अपना नाम बिल्कुल वैसा लिखें जैसा खाते में है। संयुक्त खाता हो तो दूसरे खाताधारक का नाम भी लिखें: SBI के नियमों के अनुसार संयुक्त खाता सभी खाताधारकों के आवेदन पर ही बंद होता है, और बैलेंस उसी निर्देश के अनुसार मिलता है जिस पर सबके हस्ताक्षर हों। अकेले का खाता हो तो ब्रांच से पूछें कि दूसरी लाइन खाली छोड़नी है या नहीं।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Trying to close a joint account without the other holder"],
+        hi: ["दूसरे खाताधारक के बिना संयुक्त खाता बंद करवाने की कोशिश करना"]
+      }
+    },
+    {
+      label: { en: "Account number and Mobile Number", hi: "खाता नंबर और मोबाइल नंबर" },
+      quick: { en: "Number of the account to close; your mobile", hi: "बंद होने वाले खाते का नंबर; अपना मोबाइल" },
+      meaning: {
+        en: "The account you want to close (item 17 says \"close above account\", meaning this number), and your mobile number.",
+        hi: "वह खाता जिसे बंद करना है (आइटम 17 में \"ऊपर लिखा खाता\" का मतलब यही नंबर है), और आपका मोबाइल नंबर।"
+      },
+      write: {
+        en: "Copy the account number from your passbook and check every digit. Write a mobile number you use.",
+        hi: "खाता नंबर पासबुक से देखकर लिखें और हर अंक जाँच लें। ऐसा मोबाइल नंबर लिखें जो आप चलाते हों।"
+      },
+      documents: { en: ["Passbook (to copy the account number; you hand it over anyway)"], hi: ["पासबुक (खाता नंबर देखने के लिए; वैसे भी इसे लौटाना है)"] },
+      mistakes: {
+        en: ["Writing the number of the account where you want the money, instead of the one being closed"],
+        hi: ["बंद होने वाले खाते की जगह उस खाते का नंबर लिख देना जिसमें पैसा चाहिए"]
+      }
+    },
+    {
+      label: { en: "Item 17: \"I/we request to close above account\" (tick the box)", hi: "आइटम 17: \"मैं/हम ऊपर लिखा खाता बंद करने का अनुरोध करते हैं\" (बॉक्स पर टिक)" },
+      quick: { en: "Tick item 17 only; give the reason for closing", hi: "सिर्फ़ आइटम 17 पर टिक; बंद करने का कारण बताएँ" },
+      meaning: {
+        en: "This is the actual closure request, at the top of page 2. The form says to tick only the boxes for the requests you want, and to always ask for the acknowledgement.",
+        hi: "यही असली आवेदन है, पेज 2 पर सबसे ऊपर। फॉर्म में लिखा है कि सिर्फ़ उन्हीं सेवाओं पर टिक करें जो चाहिए, और जमा करते समय पावती ज़रूर माँगें।"
+      },
+      write: {
+        en: "Tick the box before 17. SBI's Savings Bank Rules and Depositors' Rights policy say the request \"should state the reason for closure\"; the form has no box for it, so ask the branch where to write it (for example, \"opened account in another bank\"). With the form, hand over the passbook, all unused cheque leaves and your ATM-cum-debit card cut into two across the chip/magnetic strip. Charge as on 30.09.2025 for regular savings accounts: free up to 14 days from opening; Rs 500 + GST after 14 days and up to 1 year; free beyond 1 year; also free when a BSBD account holder closes a regular SB account. For Basic Savings (BSBD), Jan Dhan and small accounts, this list gives no closure charge row; ask the branch.",
+        hi: "17 से पहले वाले बॉक्स पर टिक करें। SBI के बचत खाता नियमों और जमाकर्ता अधिकार नीति के अनुसार आवेदन में खाता बंद करने का कारण होना चाहिए; फॉर्म में इसका खाना नहीं है, इसलिए ब्रांच से पूछें कि कहाँ लिखें (जैसे \"दूसरे बैंक में खाता खोल लिया\")। फॉर्म के साथ पासबुक, सारे बचे हुए चेक, और चिप/मैग्नेटिक पट्टी के आर-पार दो टुकड़े किया हुआ एटीएम-सह-डेबिट कार्ड दें। 30.09.2025 तक सामान्य बचत खाते का चार्ज: खुलने के 14 दिन तक मुफ़्त; 14 दिन के बाद 1 साल तक 500 रुपये + GST; 1 साल के बाद मुफ़्त; BSBD खाताधारक अपना सामान्य बचत खाता बंद करे तो भी मुफ़्त। बेसिक सेविंग्स (BSBD), जन धन और छोटे खातों के बंद करने का चार्ज इस सूची में नहीं है; ब्रांच से पूछें।"
+      },
+      documents: {
+        en: ["Passbook", "All unused cheque leaves", "ATM-cum-debit card, cut into two pieces across the chip/magnetic strip"],
+        hi: ["पासबुक", "सारे बचे हुए (बिना इस्तेमाल) चेक", "एटीएम-सह-डेबिट कार्ड, चिप/मैग्नेटिक पट्टी के आर-पार दो टुकड़े करके"]
+      },
+      mistakes: {
+        en: ["Ticking other items by mistake", "Not giving any reason for closure", "Closing between 14 days and 1 year of opening without knowing about the Rs 500 + GST charge", "Keeping the debit card or cheques instead of returning them"],
+        hi: ["ग़लती से दूसरे आइटम पर भी टिक कर देना", "खाता बंद करने का कोई कारण न देना", "खुलने के 14 दिन से 1 साल के बीच, 500 रुपये + GST चार्ज जाने बिना खाता बंद करना", "डेबिट कार्ड या चेक लौटाने की जगह अपने पास रख लेना"]
+      }
+    },
+    {
+      label: { en: "\"Pay the balance by: Cash/ Credit to account no.___\"", hi: "\"बैलेंस का भुगतान: नकद / इस खाते में जमा ___\"" },
+      quick: { en: "Strike one; for credit, write the other account number", hi: "एक विकल्प काटें; जमा चुनें तो दूसरा खाता नंबर लिखें" },
+      meaning: {
+        en: "How you want the money left in the account: in cash, or credited to another account whose number you write.",
+        hi: "खाते में बचा पैसा कैसे चाहिए: नकद, या किसी दूसरे खाते में जमा, जिसका नंबर आप लिखते हैं।"
+      },
+      write: {
+        en: "Keep the option you want and strike off the other. For \"Credit to account no.\" write the full account number. The documents read do not say whether that account may be in another bank, or the cash limit; ask the branch. SBI's policy says the balance is paid as per the mandate given at closure, signed by all account holders.",
+        hi: "जो विकल्प चाहिए उसे रखें और दूसरे को काट दें। \"Credit to account no.\" चुनें तो पूरा खाता नंबर लिखें। पढ़े गए काग़ज़ों में यह नहीं लिखा कि वह खाता दूसरे बैंक का हो सकता है या नहीं, या नकद की कोई सीमा है; ब्रांच से पूछें। SBI की नीति के अनुसार बैलेंस उसी निर्देश के अनुसार मिलता है जो खाता बंद करते समय सभी खाताधारकों के हस्ताक्षर से दिया गया हो।"
+      },
+      documents: { en: ["Passbook or cheque of the account you want the money credited to (to copy its number)"], hi: ["जिस खाते में पैसा चाहिए उसकी पासबुक या चेक (नंबर देखने के लिए)"] },
+      mistakes: {
+        en: ["Not striking off either option", "A wrong digit in the account number for the credit"],
+        hi: ["किसी भी विकल्प को न काटना", "जिस खाते में पैसा जाना है उसके नंबर में ग़लत अंक"]
+      }
+    },
+    {
+      label: { en: "Item 13: inoperative / dormant account (only if your account is inoperative)", hi: "आइटम 13: निष्क्रिय / डॉर्मेंट खाता (सिर्फ़ अगर खाता निष्क्रिय है)" },
+      quick: { en: "Usually leave blank; ask branch if account is inoperative", hi: "आमतौर पर खाली; खाता निष्क्रिय हो तो ब्रांच से पूछें" },
+      meaning: {
+        en: "Item 13 asks SBI to activate an inoperative (dormant) account, with the reason for dormancy. SBI's public notice calls a regular savings account inoperative when there has been no transaction for two years.",
+        hi: "आइटम 13 में SBI से निष्क्रिय (डॉर्मेंट) खाता फिर से चालू करने को कहा जाता है, और निष्क्रिय होने का कारण लिखा जाता है। SBI के सार्वजनिक नोटिस के अनुसार दो साल तक कोई लेन-देन न हो तो सामान्य बचत खाता निष्क्रिय हो जाता है।"
+      },
+      write: {
+        en: "If your account is active, leave this blank. If it is inoperative or frozen, ask the branch whether you must tick 13 first. SBI's policy says that even when an account is frozen for KYC, a customer who chooses to close it is allowed to, after establishing identity.",
+        hi: "खाता चालू है तो इसे खाली छोड़ें। खाता निष्क्रिय या फ़्रीज़ है, तो ब्रांच से पूछें कि क्या पहले 13 पर टिक करना होगा। SBI की नीति के अनुसार KYC की वजह से फ़्रीज़ खाते को भी ग्राहक बंद करवा सकता है, पहचान साबित करने के बाद।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Ticking 13 for an account that is already active"],
+        hi: ["चालू खाते के लिए भी 13 पर टिक कर देना"]
+      },
+      changed: {
+        en: "SBI's public notice of 08.10.2026: inoperative regular savings accounts with nil balance for more than one year will be closed by SBI after one month without further intimation, if KYC is not updated within that month.",
+        hi: "SBI का 08.10.2026 का सार्वजनिक नोटिस: जो निष्क्रिय सामान्य बचत खाते एक साल से ज़्यादा समय से शून्य बैलेंस में हैं, उनकी KYC एक महीने में अपडेट न हुई तो SBI उन्हें एक महीने बाद बिना और सूचना के बंद कर देगा।"
+      }
+    },
+    {
+      label: { en: "All other items (1–12, 14–16, 18–46): leave unticked", hi: "बाक़ी सारे आइटम (1–12, 14–16, 18–46): टिक न करें" },
+      quick: { en: "Leave blank; this form is shared by many requests", hi: "खाली छोड़ें; यह फॉर्म कई कामों के लिए है" },
+      meaning: {
+        en: "The same form is used for KYC update, address change, nomination, cheque books, debit cards, internet banking, pension and lockers. The form says to fill only the boxes for the requests you want.",
+        hi: "यही फॉर्म KYC अपडेट, पता बदलने, नॉमिनेशन, चेक बुक, डेबिट कार्ड, इंटरनेट बैंकिंग, पेंशन और लॉकर के लिए भी है। फॉर्म में लिखा है कि सिर्फ़ उन्हीं कामों के खाने भरें जो चाहिए।"
+      },
+      write: {
+        en: "Leave these blank. If you have a locker or a fixed deposit linked to this account, ask the branch what to do with it before closing; the documents read do not say.",
+        hi: "इन्हें खाली छोड़ें। इस खाते से जुड़ा लॉकर या फ़िक्स्ड डिपॉज़िट हो, तो बंद करने से पहले ब्रांच से पूछें कि उसका क्या करना है; पढ़े गए काग़ज़ों में यह नहीं लिखा।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Filling personal details in items 1–10 that are not being changed"],
+        hi: ["जो जानकारी बदलनी नहीं है, उसे भी आइटम 1–10 में भर देना"]
+      }
+    },
+    {
+      label: { en: "Declaration and \"number of Requests submitted\"* box", hi: "घोषणा और \"जमा किए गए अनुरोधों की संख्या\"* वाला बॉक्स" },
+      quick: { en: "Read; write 1 in the box if only item 17 ticked", hi: "पढ़ें; सिर्फ़ 17 पर टिक है तो बॉक्स में 1 लिखें" },
+      meaning: {
+        en: "You agree to SBI's terms and conditions, and that the bank may debit service charges plus taxes to your account whenever applicable. In the small box (marked *) you write how many boxes you ticked.",
+        hi: "आप SBI की शर्तें मानते हैं, और यह भी कि लागू होने पर बैंक आपके खाते से सर्विस चार्ज और टैक्स काट सकता है। छोटे बॉक्स (* वाला) में लिखते हैं कि आपने कितने बॉक्स पर टिक किया।"
+      },
+      write: {
+        en: "Count your ticks. If you ticked only item 17, write 1. The same paragraph also contains a line about seeding the account with the NPCI mapper for Direct Benefit Transfer; if you receive DBT or a subsidy in this account, ask the branch how closing it affects that.",
+        hi: "अपने टिक गिनें। सिर्फ़ आइटम 17 पर टिक है तो 1 लिखें। इसी पैराग्राफ़ में डायरेक्ट बेनिफ़िट ट्रांसफ़र (DBT) के लिए खाते को NPCI मैपर से जोड़ने की बात भी है; अगर इस खाते में DBT या सब्सिडी आती है, तो ब्रांच से पूछें कि खाता बंद करने पर उसका क्या होगा।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the count box empty (it is marked *)"],
+        hi: ["गिनती वाला बॉक्स खाली छोड़ना (यह * वाला है)"]
+      }
+    },
+    {
+      label: { en: "First account holder's signature and Second account holder's signature", hi: "पहले खाताधारक के हस्ताक्षर और दूसरे खाताधारक के हस्ताक्षर" },
+      quick: { en: "Sign as in bank records; joint holder signs too", hi: "बैंक रिकॉर्ड जैसे हस्ताक्षर; संयुक्त खाताधारक भी करें" },
+      meaning: {
+        en: "The account holders' signatures at the bottom of page 3.",
+        hi: "पेज 3 पर नीचे खाताधारकों के हस्ताक्षर।"
+      },
+      write: {
+        en: "Sign in the box the same way as your specimen signature with the bank; SBI's rules ask account holders to keep a uniform signature. In a joint account, the second holder must sign too, since all joint holders must request the closure.",
+        hi: "बॉक्स में वैसे ही हस्ताक्षर करें जैसे बैंक में दर्ज हैं; SBI के नियम एक जैसे हस्ताक्षर रखने को कहते हैं। संयुक्त खाते में दूसरे खाताधारक को भी हस्ताक्षर करने होंगे, क्योंकि खाता बंद करने का आवेदन सभी खाताधारकों को करना होता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Signature different from the one in bank records", "Only one holder signing a joint account closure"],
+        hi: ["बैंक रिकॉर्ड से अलग हस्ताक्षर", "संयुक्त खाता बंद करने में सिर्फ़ एक खाताधारक का हस्ताक्षर"]
+      }
+    },
+    {
+      label: { en: "Signature of Branch Official with SS No.", hi: "ब्रांच अधिकारी के हस्ताक्षर, SS नंबर के साथ" },
+      quick: { en: "Branch official signs here; leave blank", hi: "यहाँ ब्रांच अधिकारी हस्ताक्षर करेंगे; खाली छोड़ें" },
+      meaning: {
+        en: "The box on the right is for the bank official who accepts your request, with their staff (SS) number.",
+        hi: "दाईं ओर का बॉक्स उस बैंक अधिकारी के लिए है जो आपका आवेदन लेते हैं, उनके स्टाफ़ (SS) नंबर के साथ।"
+      },
+      write: {
+        en: "Leave it blank.",
+        hi: "इसे खाली छोड़ें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Signing in the branch official's box"],
+        hi: ["ब्रांच अधिकारी वाले बॉक्स में ख़ुद हस्ताक्षर कर देना"]
+      }
+    },
+    {
+      label: { en: "ACKNOWLEDGEMENT (tear-off at the bottom)", hi: "पावती (नीचे से फाड़कर मिलने वाला हिस्सा)" },
+      quick: { en: "Branch fills and signs it; keep it safely", hi: "ब्रांच भरकर हस्ताक्षर करेगी; इसे संभालकर रखें" },
+      meaning: {
+        en: "Below the dashed line: date of request received, customer name, employee number, name and signature of the branch official. It is your proof that you asked for closure.",
+        hi: "कटी हुई लाइन के नीचे: आवेदन मिलने की तारीख़, ग्राहक का नाम, कर्मचारी नंबर, ब्रांच अधिकारी का नाम और हस्ताक्षर। यह आपका सबूत है कि आपने खाता बंद करने को कहा।"
+      },
+      write: {
+        en: "The branch fills this part. The form says to always ask for the acknowledgement, and that requests are processed within 2 working days. Keep it until the account shows as closed and you have received the balance.",
+        hi: "यह हिस्सा ब्रांच भरेगी। फॉर्म में लिखा है कि पावती ज़रूर माँगें, और अनुरोध 2 कामकाजी दिनों में पूरा होता है। खाता बंद होने और बैलेंस मिलने तक इसे संभालकर रखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving without the signed acknowledgement"],
+        hi: ["हस्ताक्षर वाली पावती लिए बिना ब्रांच से लौट आना"]
+      }
+    }
+  ]
+});
