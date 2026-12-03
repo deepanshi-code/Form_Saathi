@@ -35,6 +35,7 @@ const UI = {
     lifeEyebrow: "Start here",
     lifeTitle: "What’s happening in your life?",
     lifeSub: "Pick what is going on, and see every form you will need for it.",
+    lifeCount: n => n === 1 ? "1 form" : `${n} forms`,
     allForms: "All forms",
     showAll: n => `Show all ${n} forms`,
     showLess: "Show fewer",
@@ -147,6 +148,7 @@ const UI = {
     lifeEyebrow: "यहाँ से शुरू करें",
     lifeTitle: "आपकी ज़िंदगी में अभी क्या हो रहा है?",
     lifeSub: "जो चल रहा है वह चुनें, और उसके लिए ज़रूरी सारे फॉर्म देखें।",
+    lifeCount: n => `${n} फॉर्म`,
     allForms: "सभी फॉर्म",
     showAll: n => `सभी ${n} फॉर्म देखें`,
     showLess: "कम दिखाएँ",
@@ -431,7 +433,9 @@ function renderLife() {
     btn.setAttribute("aria-pressed", i === lifeIndex);
     const blob = el("span", "life-icon");
     blob.append(icon(ev.icon));
-    btn.append(blob, el("span", "life-name", ev.title[lang]));
+    const text = el("span", "life-text");
+    text.append(el("span", "life-name", ev.title[lang]), el("span", "life-count", UI[lang].lifeCount(ev.list.length)));
+    btn.append(blob, text);
     btn.addEventListener("click", () => {
       lifeIndex = i;
       renderLife();

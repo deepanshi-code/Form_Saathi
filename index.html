@@ -16,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Noto Sans for English and Hindi: plain, highly readable, standard on official sites -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261203-5">
+  <!-- Merriweather (serif) for headings, Noto Sans for text; Noto Serif/Sans Devanagari for Hindi -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261203-9">
 </head>
 <body>
   <a class="skip-link" href="#main" id="skip-link" data-text="skip"></a>
@@ -50,22 +50,22 @@
         <span class="brand-mark" aria-hidden="true">स</span>
         <span class="brand-text"><strong>Form Saathi</strong><span class="brand-sub" data-text="brandSub"></span></span>
       </a>
+      <!-- Main menu, inside the header; it scrolls sideways on small screens -->
+      <nav class="main-nav" aria-label="Main">
+        <div class="nav-row">
+          <a href="#" id="nav-home" data-text="navHome"></a>
+          <a href="#forms" data-text="navForms"></a>
+          <a href="#life" data-text="navLife"></a>
+          <a href="#changes" data-text="navChanges"></a>
+          <a href="#how" data-text="navHow"></a>
+        </div>
+      </nav>
       <div class="header-right">
         <a href="#find" class="btn-glow" id="header-cta" data-text="cta"></a>
       </div>
     </div>
   </header>
 
-  <!-- Main menu bar (stays at the top while scrolling), with a thin tricolour line under it -->
-  <nav class="main-nav" aria-label="Main">
-    <div class="wrap nav-row">
-      <a href="#" id="nav-home" data-text="navHome"></a>
-      <a href="#forms" data-text="navForms"></a>
-      <a href="#life" data-text="navLife"></a>
-      <a href="#changes" data-text="navChanges"></a>
-      <a href="#how" data-text="navHow"></a>
-    </div>
-  </nav>
 
   <!-- "What's new": recent rule changes, each linking to its guide -->
   <div class="whats-new" id="whats-new">
@@ -123,9 +123,9 @@
       <!-- Start from a life situation instead of a form name -->
       <section class="band band-white" id="life">
         <div class="wrap">
-          <p class="eyebrow"><span class="eyebrow-dot"></span><span data-text="lifeEyebrow"></span></p>
-          <h2 class="band-title" data-text="lifeTitle"></h2>
-          <p class="band-sub" data-text="lifeSub"></p>
+          <p class="eyebrow center"><span class="eyebrow-dot"></span><span data-text="lifeEyebrow"></span></p>
+          <h2 class="band-title center" data-text="lifeTitle"></h2>
+          <p class="band-sub center" data-text="lifeSub"></p>
           <div class="life-box">
             <div id="life-picker" class="life-picker" role="group"></div>
             <div id="life-panel" class="life-panel" aria-live="polite"></div>
@@ -247,13 +247,13 @@
   </footer>
 
   <!-- All form guides in one file (built by tools/build-data.mjs from forms/*.js), then the catalog and the app -->
-  <script src="forms/bundle.js?v=20261203-5"></script>
-  <script src="forms/catalog.js?v=20261203-5"></script>
-  <script src="forms/layout.js?v=20261203-5"></script>
-  <script src="app.js?v=20261203-5"></script>
+  <script src="forms/bundle.js?v=20261203-9"></script>
+  <script src="forms/catalog.js?v=20261203-9"></script>
+  <script src="forms/layout.js?v=20261203-9"></script>
+  <script src="app.js?v=20261203-9"></script>
   <!-- config.js switches on the optional AI answers (see worker/README.md) -->
-  <script src="config.js?v=20261203-5"></script>
-  <script src="search.js?v=20261203-5"></script>
-  <script src="assistant.js?v=20261203-5"></script>
+  <script src="config.js?v=20261203-9"></script>
+  <script src="search.js?v=20261203-9"></script>
+  <script src="assistant.js?v=20261203-9"></script>
 </body>
 </html>
