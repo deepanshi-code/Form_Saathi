@@ -16,37 +16,64 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Inter for text, Plus Jakarta Sans for headlines, Noto Sans Devanagari for Hindi,
-       Caveat (English) and Kalam (Hindi) for the handwritten accent line -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261203-2">
+  <!-- Noto Sans for English and Hindi: plain, highly readable, standard on official sites -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261203-5">
 </head>
 <body>
   <a class="skip-link" href="#main" id="skip-link" data-text="skip"></a>
-  <!-- Floating glass header: brand · pill navigation · language + main action -->
+
+  <!-- Top strip, as on official sites: a clear note that this is NOT a government website,
+       then accessibility tools (skip link, text size) and language -->
+  <div class="top-strip">
+    <div class="wrap top-strip-row">
+      <span class="strip-note" data-text="topbar"></span>
+      <div class="strip-tools">
+        <a href="#main" class="strip-link" id="skip-link-2" data-text="skipShort"></a>
+        <div class="size-group" role="group" id="size-group">
+          <button type="button" class="size-btn" data-size="0">A</button>
+          <button type="button" class="size-btn" data-size="1">A+</button>
+          <button type="button" class="size-btn" data-size="2">A++</button>
+        </div>
+        <!-- Language toggle: the app re-renders all text when this changes -->
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en">English</button>
+          <button type="button" data-lang="hi">हिंदी</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="wrap header-row">
       <a href="#" class="brand" id="home-link">
         <span class="brand-mark" aria-hidden="true">स</span>
-        <span class="brand-text"><strong>Form Saathi</strong></span>
+        <span class="brand-text"><strong>Form Saathi</strong><span class="brand-sub" data-text="brandSub"></span></span>
       </a>
-      <nav class="main-nav" aria-label="Main">
-        <a href="#forms" data-text="navForms"></a>
-        <a href="#changes" data-text="navChanges"></a>
-        <a href="#how" data-text="navHow"></a>
-      </nav>
       <div class="header-right">
-        <!-- Language toggle: the app re-renders all text when this changes -->
-        <!-- Text size: cycles normal, larger, largest (for older eyes) -->
-        <button type="button" class="size-btn" id="size-btn"><span aria-hidden="true">Aa</span></button>
-        <div class="lang-toggle" role="group" aria-label="Language">
-          <button type="button" data-lang="en">EN</button>
-          <button type="button" data-lang="hi">हिं</button>
-        </div>
         <a href="#find" class="btn-glow" id="header-cta" data-text="cta"></a>
       </div>
     </div>
   </header>
+
+  <!-- Main menu bar (stays at the top while scrolling), with a thin tricolour line under it -->
+  <nav class="main-nav" aria-label="Main">
+    <div class="wrap nav-row">
+      <a href="#" id="nav-home" data-text="navHome"></a>
+      <a href="#forms" data-text="navForms"></a>
+      <a href="#life" data-text="navLife"></a>
+      <a href="#changes" data-text="navChanges"></a>
+      <a href="#how" data-text="navHow"></a>
+    </div>
+  </nav>
+
+  <!-- "What's new": recent rule changes, each linking to its guide -->
+  <div class="whats-new" id="whats-new">
+    <div class="wrap wn-row">
+      <span class="wn-label" data-text="whatsNew"></span>
+      <div class="wn-track"><div class="wn-items" id="wn-items"></div></div>
+    </div>
+  </div>
 
   <main id="main" tabindex="-1">
     <!-- View 1: home -->
@@ -80,7 +107,6 @@
           </div>
           <!-- The real PAN form with one box spotlighted, as in the guide -->
           <div class="hero-visual" id="preview">
-            <span class="stamp" data-text="stamp" aria-hidden="true"></span>
             <a class="mock" href="#form/pan-application" id="mock">
               <span class="mock-bar"><i></i><i></i><i></i><b id="mock-title"></b></span>
               <span class="mock-sheet"><span class="mock-inner" id="mock-inner">
@@ -221,13 +247,13 @@
   </footer>
 
   <!-- All form guides in one file (built by tools/build-data.mjs from forms/*.js), then the catalog and the app -->
-  <script src="forms/bundle.js?v=20261203-2"></script>
-  <script src="forms/catalog.js?v=20261203-2"></script>
-  <script src="forms/layout.js?v=20261203-2"></script>
-  <script src="app.js?v=20261203-2"></script>
+  <script src="forms/bundle.js?v=20261203-5"></script>
+  <script src="forms/catalog.js?v=20261203-5"></script>
+  <script src="forms/layout.js?v=20261203-5"></script>
+  <script src="app.js?v=20261203-5"></script>
   <!-- config.js switches on the optional AI answers (see worker/README.md) -->
-  <script src="config.js?v=20261203-2"></script>
-  <script src="search.js?v=20261203-2"></script>
-  <script src="assistant.js?v=20261203-2"></script>
+  <script src="config.js?v=20261203-5"></script>
+  <script src="search.js?v=20261203-5"></script>
+  <script src="assistant.js?v=20261203-5"></script>
 </body>
 </html>

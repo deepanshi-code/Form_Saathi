@@ -5,6 +5,12 @@ const UI = {
     navForms: "Forms",
     navChanges: "What changed",
     navHow: "How it works",
+    navHome: "Home",
+    navLife: "Life situations",
+    brandSub: "Help with bank, government and college forms",
+    whatsNew: "What's new",
+    skipShort: "Skip to main content",
+    sizeLabel: "Text size",
     skip: "Skip to content",
     recent: "Recently opened:",
     textSize: n => `Text size: ${["normal", "larger", "largest"][n]}. Tap to change.`,
@@ -111,6 +117,12 @@ const UI = {
     navForms: "फॉर्म",
     navChanges: "क्या बदला",
     navHow: "कैसे काम करता है",
+    navHome: "मुख्य पृष्ठ",
+    navLife: "जीवन की स्थितियाँ",
+    brandSub: "बैंक, सरकारी और कॉलेज फॉर्म भरने में मदद",
+    whatsNew: "नया क्या है",
+    skipShort: "मुख्य सामग्री पर जाएँ",
+    sizeLabel: "अक्षरों का आकार",
     skip: "सीधे सामग्री पर जाएँ",
     recent: "हाल में खोले:",
     textSize: n => `अक्षरों का आकार: ${["सामान्य", "बड़ा", "सबसे बड़ा"][n]}। बदलने के लिए दबाएँ।`,
@@ -328,6 +340,7 @@ function renderStaticText() {
     btn.classList.toggle("active", btn.dataset.lang === lang);
   });
   renderFooter();
+  renderWhatsNew();
 }
 
 // ---------- Home page ----------
@@ -661,6 +674,26 @@ function renderChangesList() {
   const more = $("changes-more");
   more.hidden = sorted.length <= 6;
   more.textContent = changesAll ? UI[lang].showLess : UI[lang].changesAll(sorted.length);
+}
+
+function renderWhatsNew() {
+  const items = [];
+  window.FORMS.forEach(form => changedFields(form).forEach(f => {
+    const text = f.changed[lang].replace(/^(Changed|बदलाव)[^:]*:\s*/, "");
+    items.push({ form, text: text.length > 110 ? text.slice(0, 108).replace(/\s+\S*$/, "") + "…" : text });
+  }));
+  const list = items.slice(0, 14).map(({ form, text }) => {
+    const a = el("a", "wn-item");
+    a.href = "#form/" + form.id;
+    a.append(el("strong", null, meta(form).short[lang] + ": "), document.createTextNode(text));
+    return a;
+  });
+  // The list is shown twice so the scrolling strip loops without a gap; the copy is hidden from screen readers.
+  const copy = el("span", "wn-copy");
+  copy.setAttribute("aria-hidden", "true");
+  list.forEach(a => { const c = a.cloneNode(true); c.tabIndex = -1; copy.append(c); });
+  $("wn-items").replaceChildren(...list, copy);
+  $("whats-new").hidden = !list.length;
 }
 
 function renderFooter() {
@@ -1363,7 +1396,8 @@ $("search").addEventListener("focus", renderSearchResults);
 $("home-link").addEventListener("click", e => { e.preventDefault(); location.hash = ""; });
 // The skip link moves keyboard focus to the content without changing the page (the address
 // after # decides which view is shown, so it must not change).
-$("skip-link").addEventListener("click", e => { e.preventDefault(); $("main").focus(); });
+["skip-link", "skip-link-2"].forEach(id => $(id).addEventListener("click", e => { e.preventDefault(); $("main").focus(); }));
+$("nav-home").addEventListener("click", e => { e.preventDefault(); location.hash = ""; window.scrollTo(0, 0); });
 
 $("forms-more").addEventListener("click", () => {
   showAllForms = !showAllForms;
@@ -1396,14 +1430,16 @@ function applyTextSize() {
   const n = store.get("fs:size", 0);
   document.documentElement.style.zoom = SIZES[n] || 1;
   document.documentElement.toggleAttribute("data-large-text", n > 0);
-  $("size-btn").setAttribute("aria-label", UI[lang].textSize(n));
-  $("size-btn").title = UI[lang].textSize(n);
-  $("size-btn").dataset.size = n;
+  $("size-group").setAttribute("aria-label", UI[lang].sizeLabel);
+  document.querySelectorAll(".size-btn").forEach(b => {
+    b.setAttribute("aria-pressed", String(Number(b.dataset.size) === n));
+    b.title = UI[lang].textSize(Number(b.dataset.size));
+  });
 }
-$("size-btn").addEventListener("click", () => {
-  store.set("fs:size", (store.get("fs:size", 0) + 1) % SIZES.length);
+document.querySelectorAll(".size-btn").forEach(b => b.addEventListener("click", () => {
+  store.set("fs:size", Number(b.dataset.size));
   applyTextSize();
-});
+}));
 document.querySelectorAll(".lang-toggle button").forEach(b => b.addEventListener("click", applyTextSize));
 applyTextSize();
 
