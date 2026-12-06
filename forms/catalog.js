@@ -57,7 +57,8 @@ window.CATALOG = {
   "scss-account":             { icon: "post",        short: { en: "Senior Citizens' Savings", hi: "वरिष्ठ नागरिक बचत योजना" } },
   "kisan-credit-card":        { icon: "card",        short: { en: "Kisan Credit Card",     hi: "किसान क्रेडिट कार्ड" } },
   "railway-student-concession": { icon: "cap",       short: { en: "Rail student concession", hi: "रेल छात्र रियायत" } },
-  "nps-registration":         { icon: "rupee",       short: { en: "NPS pension account",   hi: "एनपीएस पेंशन खाता" } }
+  "nps-registration":         { icon: "rupee",       short: { en: "NPS pension account",   hi: "एनपीएस पेंशन खाता" } },
+  "rti-application":          { icon: "certificate", short: { en: "RTI application",       hi: "आरटीआई आवेदन" } }
 };
 
 // Filter chips on the home page. A chip can cover more than one form category.
