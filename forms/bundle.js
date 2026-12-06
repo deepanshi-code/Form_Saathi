@@ -15324,3 +15324,887 @@ window.FORMS.push({
     }
   ]
 });
+window.FORMS.push({
+  id: "us-visa-ds160",
+  verified: false,
+  source: {
+    title: "Online Nonimmigrant Visa Application (DS-160), U.S. Department of State, Consular Electronic Application Center (OMB 1405-0182)",
+    url: "https://ceac.state.gov/genniv/"
+  },
+  caution: {
+    en: "Not fully verified. The DS-160 is an online form, and the official sites travel.state.gov and ceac.state.gov blocked our checks, so this guide follows the State Department's official screen-by-screen copy of the DS-160 (2018) and the U.S. Embassy in India pages read on 6 December 2026. The live form may have new or reworded questions; always follow what the live screen and its help text say. Fees and the visa integrity fee are not given here because we could not read the official fee page: check the fee shown on the official appointment website before you pay, and do not trust amounts from news sites or agents. The Embassy says the information on its website and on travel.state.gov is free and is the only accurate source.",
+    hi: "पूरी तरह जाँचा नहीं गया। DS-160 एक ऑनलाइन फॉर्म है, और आधिकारिक साइटें travel.state.gov और ceac.state.gov हमारी जाँच के लिए नहीं खुलीं। इसलिए यह गाइड अमेरिकी विदेश विभाग की DS-160 की आधिकारिक स्क्रीन-दर-स्क्रीन कॉपी (2018) और 6 दिसंबर 2026 को पढ़े गए भारत में अमेरिकी दूतावास के पेजों पर आधारित है। लाइव फॉर्म में नए या बदले हुए सवाल हो सकते हैं; हमेशा वही मानें जो लाइव स्क्रीन और उसका help टेक्स्ट कहता है। फ़ीस और visa integrity fee यहाँ नहीं दी गई, क्योंकि आधिकारिक फ़ीस पेज हम नहीं पढ़ पाए: पैसे देने से पहले आधिकारिक अपॉइंटमेंट वेबसाइट पर दिखी फ़ीस देखें, और न्यूज़ साइट या एजेंट की बताई रक़म पर भरोसा न करें। दूतावास कहता है कि उसकी वेबसाइट और travel.state.gov की जानकारी मुफ़्त है और वही एकमात्र सही स्रोत है।"
+  },
+  lastChecked: "2026-12-06",
+
+  category: { en: "International", hi: "विदेश" },
+  name: { en: "US Visa Application DS-160 (B1/B2 visitor, F-1 student)", hi: "अमेरिकी वीज़ा आवेदन DS-160 (B1/B2 विज़िटर, F-1 स्टूडेंट)" },
+  about: {
+    en: "The DS-160 is the U.S. Department of State's online application for a nonimmigrant (temporary) visa, filled at ceac.state.gov. Indian applicants use it for a B1/B2 visa (business or tourism, for example visiting family or a holiday) and for an F-1 student visa. The form itself says that submitting the DS-160 is only the FIRST step: after it you follow your Embassy's steps: pay the non-refundable visa application fee and book your appointment on the Embassy's official online appointment system (the Embassy does not take appointment requests by email). The U.S. Embassy in India says applicants should book their interview at the Embassy or Consulate in their country of residence or nationality, and that visa fees cannot be refunded or transferred. In India there are visa sections in New Delhi, Mumbai, Chennai, Hyderabad and Kolkata. The State Department estimates about 90 minutes to fill the form. You must sign it electronically yourself, even if someone else typed it for you. F-1 students also need the Form I-20 from their U.S. school, because the form asks for the SEVIS ID printed on it. Embassy help desk: support-india@usvisascheduling.com, phone +91 20 69020000.",
+    hi: "DS-160 अमेरिकी विदेश विभाग का ऑनलाइन फॉर्म है, जो नॉन-इमिग्रेंट (अस्थायी) वीज़ा के लिए ceac.state.gov पर भरा जाता है। भारतीय आवेदक इसे B1/B2 वीज़ा (बिज़नेस या घूमना, जैसे परिवार से मिलना या छुट्टी) और F-1 स्टूडेंट वीज़ा के लिए भरते हैं। फॉर्म ख़ुद कहता है कि DS-160 जमा करना सिर्फ़ पहला क़दम है: इसके बाद वीज़ा फ़ीस भरनी है और दूतावास के आधिकारिक ऑनलाइन अपॉइंटमेंट सिस्टम पर अपॉइंटमेंट लेना है (दूतावास ईमेल से अपॉइंटमेंट नहीं देता)। भारत में अमेरिकी दूतावास कहता है कि इंटरव्यू उसी देश के दूतावास/कॉन्सुलेट में बुक करें जहाँ आप रहते हैं या जिसके नागरिक हैं, और वीज़ा फ़ीस न लौटती है, न किसी और को दी जा सकती है। भारत में वीज़ा सेक्शन नई दिल्ली, मुंबई, चेन्नई, हैदराबाद और कोलकाता में हैं। विदेश विभाग के अनुसार फॉर्म भरने में लगभग 90 मिनट लगते हैं। फॉर्म पर इलेक्ट्रॉनिक साइन आपको ख़ुद करना है, चाहे किसी और ने टाइप किया हो। F-1 स्टूडेंट को अपने अमेरिकी कॉलेज/यूनिवर्सिटी का Form I-20 भी चाहिए, क्योंकि फॉर्म उस पर छपा SEVIS ID माँगता है। दूतावास हेल्प डेस्क: support-india@usvisascheduling.com, फ़ोन +91 20 69020000।"
+  },
+
+  fields: [
+    {
+      label: { en: "1. Getting started: location, Application ID, security question", hi: "1. शुरुआत: लोकेशन, Application ID, सुरक्षा सवाल" },
+      quick: { en: "Pick your Indian consulate city; note the Application ID safely", hi: "भारत में अपना कॉन्सुलेट शहर चुनें; Application ID सँभालकर लिखें" },
+      meaning: {
+        en: "On the first page you choose the location where you will apply, then start a new application, upload a saved one, or retrieve one. The site gives you an Application ID (it looks like AA00...) and asks you to pick a security question and answer it. You need both the ID and the exact answer to come back later or to get your confirmation page again.",
+        hi: "पहले पेज पर वह लोकेशन चुनते हैं जहाँ आवेदन करेंगे, फिर नया आवेदन शुरू करें, सेव किया हुआ अपलोड करें, या पुराना वापस खोलें। साइट एक Application ID देती है (AA00... जैसा दिखता है) और एक सुरक्षा सवाल चुनकर उसका जवाब लिखने को कहती है। बाद में लौटने या कन्फ़र्मेशन पेज फिर से निकालने के लिए ID और बिल्कुल वही जवाब, दोनों चाहिए।"
+      },
+      write: {
+        en: "Select the U.S. Embassy or Consulate in India where you will have your appointment. Write down the Application ID (or use 'Print Application ID') and the security answer exactly as you typed it. Use the Save button often. The form says that if you will not finish within 30 days, you should save the application to your computer and later use 'Upload an Application', and warns not to save it on a shared or cyber-cafe computer.",
+        hi: "भारत में वह अमेरिकी दूतावास या कॉन्सुलेट चुनें जहाँ आपका अपॉइंटमेंट होगा। Application ID लिख लें (या 'Print Application ID' दबाएँ) और सुरक्षा सवाल का जवाब बिल्कुल वैसा ही लिखकर रखें जैसा टाइप किया। बार-बार Save दबाते रहें। फॉर्म कहता है कि अगर 30 दिन में पूरा नहीं करेंगे तो आवेदन अपने कंप्यूटर पर सेव करें और बाद में 'Upload an Application' से खोलें; साझा या साइबर कैफ़े के कंप्यूटर पर सेव न करें।"
+      },
+      documents: { en: ["Your passport (keep it next to you for the whole form)"], hi: ["आपका पासपोर्ट (पूरे फॉर्म के दौरान पास रखें)"] },
+      mistakes: {
+        en: ["Losing the Application ID or forgetting the exact security answer", "Choosing a location outside India when you live in India", "Filling it on a cyber-cafe computer and leaving the file there"],
+        hi: ["Application ID खो देना या सुरक्षा सवाल का सही जवाब भूल जाना", "भारत में रहते हुए भारत के बाहर की लोकेशन चुन लेना", "साइबर कैफ़े में भरकर फ़ाइल वहीं छोड़ देना"]
+      },
+      changed: {
+        en: "Changed: the U.S. Embassy in India's visa page (read 6 December 2026) says nonimmigrant visa applicants should schedule their interview at the Embassy or Consulate in their country of residence or nationality. If you live in India, apply in India.",
+        hi: "बदलाव: भारत में अमेरिकी दूतावास का वीज़ा पेज (6 दिसंबर 2026 को पढ़ा) कहता है कि नॉन-इमिग्रेंट वीज़ा आवेदक इंटरव्यू उसी देश के दूतावास/कॉन्सुलेट में बुक करें जहाँ वे रहते हैं या जिसके नागरिक हैं। भारत में रहते हैं तो भारत में ही आवेदन करें।"
+      }
+    },
+    {
+      label: { en: "2. Personal Information 1: name, sex, marital status, birth", hi: "2. पर्सनल जानकारी 1: नाम, लिंग, वैवाहिक स्थिति, जन्म" },
+      quick: { en: "Surname and given names exactly as in passport; birth details", hi: "सरनेम और नाम बिल्कुल पासपोर्ट जैसा; जन्म की जानकारी" },
+      meaning: {
+        en: "Surnames, Given Names, Full Name in Native Alphabet, other names you have used (maiden, religious, professional, alias), telecode (only for some non-Roman scripts), sex, marital status, and date and place of birth (city, state/province, country). The page itself says the data must match your passport.",
+        hi: "सरनेम, दिया गया नाम (Given Names), अपनी लिपि में पूरा नाम (Native Alphabet), पहले इस्तेमाल किए दूसरे नाम (शादी से पहले का, धार्मिक, पेशेवर, उपनाम), टेलीकोड (सिर्फ़ कुछ ग़ैर-रोमन लिपियों के लिए), लिंग, वैवाहिक स्थिति, और जन्म तिथि व जन्म स्थान (शहर, राज्य, देश)। पेज पर ही लिखा है कि जानकारी पासपोर्ट से मेल खानी चाहिए।"
+      },
+      write: {
+        en: "Copy surname and given name exactly as printed in your passport. The help text says: if only one name is listed in your passport, enter it as the Surname; if your passport has no given name, enter FNU in Given Names. Full Name in Native Alphabet can be your name in Hindi or another Indian script, or tick 'Does Not Apply/Technology Not Available'. Answer Yes to 'other names' if you were ever known by another name (for example before marriage or a name change by gazette). Date format is DD-MMM-YYYY, as in your passport; if the passport shows a different birthplace spelling, use the passport's.",
+        hi: "सरनेम और नाम ठीक वैसे लिखें जैसे पासपोर्ट में छपे हैं। help टेक्स्ट कहता है: पासपोर्ट में सिर्फ़ एक नाम हो तो उसे Surname में लिखें; पासपोर्ट में Given Name न हो तो Given Names में FNU लिखें। Native Alphabet में अपना नाम हिंदी या किसी और भारतीय लिपि में लिख सकते हैं, या 'Does Not Apply/Technology Not Available' पर टिक करें। अगर कभी किसी और नाम से जाने जाते थे (जैसे शादी से पहले या गज़ट से नाम बदलने से पहले), तो 'other names' में Yes चुनें। तारीख़ DD-MMM-YYYY में, पासपोर्ट जैसी; जन्म स्थान की स्पेलिंग भी पासपोर्ट वाली रखें।"
+      },
+      documents: { en: ["Passport", "Old passport or name-change gazette, if you had another name"], hi: ["पासपोर्ट", "पुराना पासपोर्ट या नाम बदलने का गज़ट, अगर पहले दूसरा नाम था"] },
+      mistakes: {
+        en: ["Putting the full name in one box instead of splitting surname and given name as in the passport", "Answering No to other names when your name changed", "Typing the date as month-day-year"],
+        hi: ["पासपोर्ट की तरह सरनेम और नाम अलग करने की बजाय पूरा नाम एक खाने में लिखना", "नाम बदला होने पर भी other names में No चुनना", "तारीख़ महीना-दिन-साल के क्रम में लिखना"]
+      }
+    },
+    {
+      label: { en: "3. Personal Information 2: nationality and ID numbers", hi: "3. पर्सनल जानकारी 2: नागरिकता और ID नंबर" },
+      quick: { en: "Nationality India; other nationality or PR only if true", hi: "नागरिकता India; दूसरी नागरिकता या PR तभी, जब सच में हो" },
+      meaning: {
+        en: "Country/Region of Origin (Nationality); whether you hold or held any other nationality (and that passport number); whether you are a permanent resident of another country; National Identification Number; U.S. Social Security Number; U.S. Taxpayer ID Number. Each ID box has a 'Does Not Apply' tick.",
+        hi: "देश (नागरिकता); क्या आपके पास कोई दूसरी नागरिकता है या कभी थी (और उस पासपोर्ट का नंबर); क्या आप किसी दूसरे देश के स्थायी निवासी (permanent resident) हैं; राष्ट्रीय पहचान नंबर (National Identification Number); अमेरिकी Social Security Number; अमेरिकी Taxpayer ID। हर ID खाने के साथ 'Does Not Apply' का टिक है।"
+      },
+      write: {
+        en: "Select India if you are an Indian citizen. The help text says to list all nationalities you hold now and any you held in the past. Answer the permanent resident question Yes only if another country has given you the right to live and work there without time limit. The help text describes the National Identification Number as a unique number your government gives you; the official pages we read do not say which Indian number to use, so read the live help text or ask the Embassy help desk, or tick 'Does Not Apply' if you have none. Most first-time Indian applicants have no U.S. SSN or Taxpayer ID: tick 'Does Not Apply'.",
+        hi: "भारतीय नागरिक हैं तो India चुनें। help टेक्स्ट कहता है कि अभी की और पहले की सभी नागरिकताएँ लिखें। permanent resident वाले सवाल में Yes तभी चुनें जब किसी दूसरे देश ने आपको बिना समय सीमा वहाँ रहने और काम करने का हक़ दिया हो। help टेक्स्ट National Identification Number को सरकार का दिया अनोखा नंबर बताता है; हमने जो आधिकारिक पेज पढ़े, उनमें यह नहीं लिखा कि भारत का कौन-सा नंबर डालें, इसलिए लाइव help टेक्स्ट पढ़ें या दूतावास हेल्प डेस्क से पूछें, और कोई न हो तो 'Does Not Apply' चुनें। ज़्यादातर पहली बार वाले भारतीय आवेदकों के पास अमेरिकी SSN या Taxpayer ID नहीं होता: 'Does Not Apply' पर टिक करें।"
+      },
+      documents: { en: ["Passport", "Any other passport or residence card you hold"], hi: ["पासपोर्ट", "अगर कोई दूसरा पासपोर्ट या रेज़िडेंस कार्ड है"] },
+      mistakes: {
+        en: ["Hiding a past nationality or a foreign residence card", "Typing a random number in the SSN box instead of ticking 'Does Not Apply'"],
+        hi: ["पुरानी नागरिकता या विदेशी रेज़िडेंस कार्ड छिपाना", "'Does Not Apply' की जगह SSN खाने में कोई भी नंबर डाल देना"]
+      }
+    },
+    {
+      label: { en: "4. Address, phone and email (with the last 5 years)", hi: "4. पता, फ़ोन और ईमेल (पिछले 5 साल समेत)" },
+      quick: { en: "Home address, phone numbers and emails used in last 5 years", hi: "घर का पता, पिछले 5 साल के फ़ोन नंबर और ईमेल" },
+      meaning: {
+        en: "Home address, mailing address (if different), primary, secondary and work phone, then any other phone numbers you used in the last five years; your email address and any other email addresses you used in the last five years.",
+        hi: "घर का पता, डाक का पता (अगर अलग हो), मुख्य, दूसरा और ऑफ़िस का फ़ोन, फिर पिछले पाँच साल में इस्तेमाल किए दूसरे फ़ोन नंबर; आपका ईमेल और पिछले पाँच साल में इस्तेमाल किए दूसरे ईमेल पते।"
+      },
+      write: {
+        en: "Write your current home address in India with PIN code in Postal Zone/ZIP Code. The help text says the primary phone should be the number where you are most likely to be reached, and the email address must be one you can access securely because it will be used for correspondence. Answer Yes and add every other mobile number and email you used in the last five years (old SIMs, college email, and so on). Tick 'Does Not Apply' only where a box truly does not apply (for example no work phone).",
+        hi: "भारत का अभी का घर का पता लिखें, PIN कोड Postal Zone/ZIP Code में। help टेक्स्ट कहता है कि मुख्य फ़ोन वह हो जिस पर आप सबसे आसानी से मिलें, और ईमेल ऐसा हो जिसे आप सुरक्षित रूप से खोल सकें, क्योंकि उसी पर पत्राचार होगा। Yes चुनकर पिछले पाँच साल में इस्तेमाल हर दूसरा मोबाइल नंबर और ईमेल जोड़ें (पुराने सिम, कॉलेज ईमेल वग़ैरह)। 'Does Not Apply' तभी चुनें जब सच में लागू न हो (जैसे ऑफ़िस फ़ोन नहीं है)।"
+      },
+      documents: { en: ["Address proof is not uploaded here, but keep the address the same as in your other papers"], hi: ["यहाँ पते का सबूत अपलोड नहीं होता, पर पता बाक़ी काग़ज़ों जैसा ही रखें"] },
+      mistakes: {
+        en: ["Listing only today's number and forgetting old numbers and emails from the last 5 years", "Using an agent's email instead of your own"],
+        hi: ["सिर्फ़ आज का नंबर लिखना और पिछले 5 साल के पुराने नंबर व ईमेल भूल जाना", "अपने ईमेल की जगह एजेंट का ईमेल डालना"]
+      }
+    },
+    {
+      label: { en: "5. Social media (last 5 years)", hi: "5. सोशल मीडिया (पिछले 5 साल)" },
+      quick: { en: "Every platform and username used in the last 5 years", hi: "पिछले 5 साल में इस्तेमाल हर प्लैटफ़ॉर्म और यूज़रनेम" },
+      meaning: {
+        en: "Social Media Provider/Platform and Social Media Identifier (your username or handle). The form asks you to select each listed platform you have used within the last five years and add each one separately; if you used none, select NONE. A further question asks if you wish to list your presence on other websites or apps used to create or share content.",
+        hi: "सोशल मीडिया प्लैटफ़ॉर्म और Social Media Identifier (आपका यूज़रनेम या हैंडल)। फॉर्म कहता है कि सूची में से हर वह प्लैटफ़ॉर्म चुनें जो पिछले पाँच साल में इस्तेमाल किया, और हर एक अलग से जोड़ें; कोई इस्तेमाल नहीं किया तो NONE चुनें। एक और सवाल पूछता है कि क्या आप कंटेंट बनाने या शेयर करने वाली दूसरी वेबसाइट/ऐप पर अपनी मौजूदगी भी लिखना चाहते हैं।"
+      },
+      write: {
+        en: "Choose the platform from the list and type your exact username or handle (not your password, never a password). If you have more than one account on the same platform, add each one with 'Add Another'. Include accounts you no longer use if you used them in the last five years. If you used none of the listed platforms, select NONE.",
+        hi: "सूची से प्लैटफ़ॉर्म चुनें और अपना सही यूज़रनेम या हैंडल लिखें (पासवर्ड कभी नहीं)। एक ही प्लैटफ़ॉर्म पर एक से ज़्यादा अकाउंट हों तो हर एक 'Add Another' से जोड़ें। जो अकाउंट अब इस्तेमाल नहीं करते, पर पिछले पाँच साल में किए, वे भी लिखें। सूची का कोई प्लैटफ़ॉर्म इस्तेमाल नहीं किया तो NONE चुनें।"
+      },
+      documents: { en: ["A list of your social media usernames (make it before you start)"], hi: ["अपने सोशल मीडिया यूज़रनेम की सूची (शुरू करने से पहले बना लें)"] },
+      mistakes: {
+        en: ["Leaving out an old or second account", "Typing the display name instead of the username/handle", "Entering a password"],
+        hi: ["पुराना या दूसरा अकाउंट छोड़ देना", "यूज़रनेम/हैंडल की जगह दिखने वाला नाम लिखना", "पासवर्ड डाल देना"]
+      },
+      changed: {
+        en: "Changed: the U.S. Embassy in India's visa page (read 6 December 2026) tells applicants for F (student) visas, and several other categories, to set the privacy setting of ALL their social media accounts to 'public' so their identity and eligibility can be checked. The page does not list B1/B2 in that notice. The 'last five years' social media question itself is already in the State Department's DS-160 screens.",
+        hi: "बदलाव: भारत में अमेरिकी दूतावास का वीज़ा पेज (6 दिसंबर 2026 को पढ़ा) F (स्टूडेंट) वीज़ा और कुछ दूसरी कैटेगरी के आवेदकों से कहता है कि अपने सभी सोशल मीडिया अकाउंट की प्राइवेसी सेटिंग 'public' रखें, ताकि पहचान और पात्रता की जाँच हो सके। इस नोटिस में B1/B2 का नाम नहीं है। 'पिछले पाँच साल' वाला सोशल मीडिया सवाल विदेश विभाग की DS-160 स्क्रीन में पहले से है।"
+      }
+    },
+    {
+      label: { en: "6. Passport information", hi: "6. पासपोर्ट की जानकारी" },
+      quick: { en: "Passport type, number, book number, place, issue and expiry dates", hi: "पासपोर्ट का प्रकार, नंबर, बुक नंबर, जगह, जारी और समाप्ति तिथि" },
+      meaning: {
+        en: "Passport/Travel Document Type, Passport Number, Passport Book Number, issuing country, where it was issued (city, state, country), issuance date, expiration date, and whether you have ever lost a passport or had one stolen.",
+        hi: "पासपोर्ट का प्रकार, पासपोर्ट नंबर, पासपोर्ट बुक नंबर, जारी करने वाला देश, कहाँ जारी हुआ (शहर, राज्य, देश), जारी होने की तारीख़, समाप्ति की तारीख़, और क्या कभी पासपोर्ट खोया या चोरी हुआ।"
+      },
+      write: {
+        en: "Choose the type that matches your passport (an ordinary Indian passport is a regular passport). Copy the number and dates from the passport's photo page; place of issue is the city printed there (for example the passport office city). The help text says the Passport Book Number is often called the inventory control number and that some passports do not have one; if you cannot find it, ask the passport-issuing authority, or tick 'Does Not Apply' only if your passport truly has none. The help text also says that in most cases your passport must be valid for at least six months beyond the date of your visa application and/or arrival in the U.S. If you ever lost a passport, answer Yes and give its number if known and a short explanation.",
+        hi: "अपने पासपोर्ट से मेल खाता प्रकार चुनें (साधारण भारतीय पासपोर्ट regular पासपोर्ट है)। नंबर और तारीख़ें पासपोर्ट के फ़ोटो वाले पन्ने से लिखें; जारी होने की जगह वही शहर है जो वहाँ छपा है। help टेक्स्ट कहता है कि Passport Book Number को अक्सर inventory control number कहते हैं और कुछ पासपोर्ट में यह होता ही नहीं; न मिले तो पासपोर्ट जारी करने वाले दफ़्तर से पूछें, और 'Does Not Apply' तभी चुनें जब सच में न हो। help टेक्स्ट यह भी कहता है कि ज़्यादातर मामलों में पासपोर्ट वीज़ा आवेदन और/या अमेरिका पहुँचने की तारीख़ के बाद कम से कम छह महीने वैध होना चाहिए। कभी पासपोर्ट खोया हो तो Yes चुनें, नंबर (अगर पता हो) और छोटी सी वजह लिखें।"
+      },
+      documents: { en: ["Current passport", "Old passport or police report, if a passport was lost or stolen"], hi: ["मौजूदा पासपोर्ट", "पुराना पासपोर्ट या पुलिस रिपोर्ट, अगर पासपोर्ट खोया/चोरी हुआ"] },
+      mistakes: {
+        en: ["Mixing up the letter O and the number 0 in the passport number", "Applying with a passport that expires soon after the trip", "Hiding a lost passport"],
+        hi: ["पासपोर्ट नंबर में अक्षर O और अंक 0 में गड़बड़", "ऐसे पासपोर्ट से आवेदन जो यात्रा के तुरंत बाद ख़त्म हो रहा हो", "खोया हुआ पासपोर्ट छिपाना"]
+      }
+    },
+    {
+      label: { en: "7. Travel information and travel companions", hi: "7. यात्रा की जानकारी और साथ जाने वाले" },
+      quick: { en: "Visa type B1/B2 or F-1, arrival date, stay, U.S. address, payer", hi: "वीज़ा B1/B2 या F-1, पहुँचने की तारीख़, ठहराव, US पता, ख़र्च कौन देगा" },
+      meaning: {
+        en: "Purpose of Trip to the U.S. and Specify (the visa type), intended date of arrival, intended length of stay, the address where you will stay in the U.S., and the person or entity paying for your trip. The next page asks whether other people are travelling with you, or whether you travel as part of a group or organization, and their names and relationship.",
+        hi: "अमेरिका जाने का मक़सद और Specify (वीज़ा का प्रकार), पहुँचने की अनुमानित तारीख़, कितने दिन रुकेंगे, अमेरिका में ठहरने का पता, और यात्रा का ख़र्च देने वाला व्यक्ति या संस्था। अगला पेज पूछता है कि क्या कोई और आपके साथ जा रहा है, या आप किसी ग्रुप/संस्था के साथ जा रहे हैं, और उनके नाम व रिश्ता।"
+      },
+      write: {
+        en: "For a visit choose TEMP. BUSINESS PLEASURE VISITOR (B), then BUSINESS & TOURISM (TEMPORARY VISITOR) (B1/B2). For study choose the student option (F) and then the F-1 student entry. The help text says that if you are unsure of your travel plans, give an estimate. For the U.S. address, write where you will stay (relative's home, hotel, or the school address or housing for students). In 'Person/Entity Paying' choose Self, or another person or company, and give their details. On the companions page answer Yes if you travel with family or as part of a tour, school or sports group; the help text says you need not list people travelling with you only because you work for the same employer.",
+        hi: "घूमने/मिलने के लिए TEMP. BUSINESS PLEASURE VISITOR (B) चुनें, फिर BUSINESS & TOURISM (TEMPORARY VISITOR) (B1/B2)। पढ़ाई के लिए स्टूडेंट (F) विकल्प और फिर F-1 स्टूडेंट वाला विकल्प चुनें। help टेक्स्ट कहता है कि यात्रा पक्की न हो तो अंदाज़ा लिखें। अमेरिका का पता वह लिखें जहाँ रुकेंगे (रिश्तेदार का घर, होटल, या स्टूडेंट के लिए कॉलेज/हॉस्टल का पता)। 'Person/Entity Paying' में Self चुनें, या किसी दूसरे व्यक्ति/कंपनी को चुनकर उनकी जानकारी दें। साथ जाने वालों के पेज पर Yes तब चुनें जब परिवार के साथ या किसी टूर, स्कूल या खेल ग्रुप के साथ जा रहे हों; help टेक्स्ट के अनुसार सिर्फ़ एक ही कंपनी में काम करने की वजह से साथ जा रहे लोगों को लिखने की ज़रूरत नहीं।"
+      },
+      documents: { en: ["Invitation or host's U.S. address (visitors)", "Form I-20 from your U.S. school (F-1 students)", "Details of who is paying (bank papers, sponsor's details)"], hi: ["न्योता या मेज़बान का अमेरिकी पता (विज़िटर)", "अमेरिकी कॉलेज/यूनिवर्सिटी का Form I-20 (F-1 स्टूडेंट)", "ख़र्च कौन देगा उसकी जानकारी (बैंक काग़ज़, स्पॉन्सर की जानकारी)"] },
+      mistakes: {
+        en: ["Choosing B1/B2 when you are going to study full-time", "Leaving the U.S. address blank instead of giving the planned address", "Saying 'Self' when a parent or sponsor is actually paying"],
+        hi: ["फुल-टाइम पढ़ाई के लिए जाते हुए B1/B2 चुन लेना", "अमेरिका का पता ख़ाली छोड़ना, जबकि योजना वाला पता देना था", "माता-पिता या स्पॉन्सर ख़र्च दे रहे हों फिर भी 'Self' लिखना"]
+      }
+    },
+    {
+      label: { en: "8. Previous U.S. travel", hi: "8. पहले की अमेरिका यात्राएँ" },
+      quick: { en: "Past U.S. visits, visas, refusals: answer truthfully", hi: "पहले अमेरिका जाना, वीज़ा, रिजेक्शन: सच-सच बताएँ" },
+      meaning: {
+        en: "Have you ever been in the U.S.? Have you ever been issued a U.S. visa? Have you ever been refused a U.S. visa, or refused admission, or withdrawn your application for admission at the port of entry? Are you or have you ever been a U.S. legal permanent resident? Has anyone ever filed an immigrant petition for you with USCIS? A Yes opens more boxes (dates, visa number, explanation).",
+        hi: "क्या आप कभी अमेरिका गए हैं? क्या कभी अमेरिकी वीज़ा मिला? क्या कभी अमेरिकी वीज़ा रिजेक्ट हुआ, या एयरपोर्ट/बॉर्डर पर प्रवेश से मना किया गया, या आपने वहाँ आवेदन वापस लिया? क्या आप कभी अमेरिका के स्थायी निवासी (green card) रहे? क्या किसी ने कभी USCIS में आपके लिए इमिग्रेंट पिटीशन डाली? Yes चुनने पर और खाने खुलते हैं (तारीख़ें, वीज़ा नंबर, कारण)।"
+      },
+      write: {
+        en: "The page note says to give complete and accurate information to all questions that need an explanation. If you were refused a U.S. visa before, answer Yes and explain briefly, even if you later got a visa. If a relative once filed a petition for you, answer Yes. If you held an earlier U.S. visa, copy its details from the old passport.",
+        hi: "पेज पर लिखा है कि जिन सवालों में कारण माँगा है, वहाँ पूरी और सही जानकारी दें। अगर पहले अमेरिकी वीज़ा रिजेक्ट हुआ था, तो Yes चुनें और छोटा सा कारण लिखें, भले ही बाद में वीज़ा मिल गया हो। किसी रिश्तेदार ने कभी आपके लिए पिटीशन डाली थी तो Yes चुनें। पहले अमेरिकी वीज़ा था तो उसकी जानकारी पुराने पासपोर्ट से लिखें।"
+      },
+      documents: { en: ["Old passports with earlier U.S. visas or stamps", "Any old refusal letter"], hi: ["पुराने पासपोर्ट जिनमें पहले के अमेरिकी वीज़ा या मोहर हैं", "पुराना रिजेक्शन लेटर, अगर हो"] },
+      mistakes: {
+        en: ["Answering No to 'ever refused' after an earlier refusal", "Forgetting a visit made as a child"],
+        hi: ["पहले रिजेक्शन होने पर भी 'ever refused' में No लिखना", "बचपन में की गई यात्रा भूल जाना"]
+      }
+    },
+    {
+      label: { en: "9. U.S. point of contact", hi: "9. अमेरिका में संपर्क व्यक्ति" },
+      quick: { en: "A person or organization in the U.S. who knows you", hi: "अमेरिका में कोई व्यक्ति या संस्था जो आपको जानती हो" },
+      meaning: {
+        en: "Contact person or organization in the United States, their relationship to you, and their U.S. address, phone and email.",
+        hi: "अमेरिका में संपर्क व्यक्ति या संस्था, आपसे उनका रिश्ता, और उनका अमेरिकी पता, फ़ोन और ईमेल।"
+      },
+      write: {
+        en: "The help text says the contact can be any person in the U.S. who knows you and can verify your identity if needed; if you do not personally know anyone there, you may give the name of the store, company or organization you plan to visit. Visitors often give the relative or friend they will stay with, or the hotel. Students can give the school (the screen shows 'School Official' as a relationship). Tick 'Do Not Know' for the person's name only when you give an organization instead.",
+        hi: "help टेक्स्ट कहता है कि संपर्क अमेरिका में कोई भी ऐसा व्यक्ति हो सकता है जो आपको जानता हो और ज़रूरत पड़ने पर पहचान की पुष्टि कर सके; अगर वहाँ किसी को निजी तौर पर नहीं जानते, तो जिस दुकान, कंपनी या संस्था में जाना है उसका नाम दे सकते हैं। विज़िटर अक्सर वह रिश्तेदार/दोस्त या होटल लिखते हैं जहाँ रुकेंगे। स्टूडेंट अपना कॉलेज लिख सकते हैं (स्क्रीन पर रिश्ते में 'School Official' विकल्प दिखता है)। व्यक्ति के नाम में 'Do Not Know' तभी चुनें जब उसकी जगह संस्था का नाम दे रहे हों।"
+      },
+      documents: { en: ["Host's full U.S. address and phone, or the school's international office details"], hi: ["मेज़बान का पूरा अमेरिकी पता और फ़ोन, या कॉलेज के इंटरनेशनल ऑफ़िस की जानकारी"] },
+      mistakes: {
+        en: ["Giving a contact who does not know you or your trip", "Writing an Indian address in a U.S. address box"],
+        hi: ["ऐसा संपर्क देना जो आपको या आपकी यात्रा को नहीं जानता", "अमेरिकी पते वाले खाने में भारत का पता लिखना"]
+      }
+    },
+    {
+      label: { en: "10. Family information", hi: "10. परिवार की जानकारी" },
+      quick: { en: "Father's and mother's names, birth dates; relatives in U.S.", hi: "पिता और माता का नाम, जन्म तिथि; अमेरिका में रिश्तेदार" },
+      meaning: {
+        en: "Father's and mother's surnames, given names and dates of birth, whether each is in the U.S., whether you have immediate relatives in the U.S. (the help text says this means fiance/fiancee, spouse, child or sibling) and any other relatives there. If you are married, divorced or widowed, extra pages ask about your spouse or former spouse.",
+        hi: "पिता और माता का सरनेम, नाम और जन्म तिथि, क्या वे अमेरिका में हैं, क्या अमेरिका में आपके नज़दीकी रिश्तेदार हैं (help टेक्स्ट के अनुसार मंगेतर, पति/पत्नी, बच्चा या भाई-बहन) और कोई दूसरे रिश्तेदार। शादीशुदा, तलाक़शुदा या विधवा/विधुर हों तो पति/पत्नी या पूर्व पति/पत्नी के लिए अलग पेज आते हैं।"
+      },
+      write: {
+        en: "The page note says to give details of your biological parents, or your adoptive parents if you are adopted. Write names as they appear in their documents. If you do not know a detail, tick 'Do Not Know' instead of guessing. If a brother, sister or other relative lives in the U.S., answer Yes and give their status there.",
+        hi: "पेज पर लिखा है कि अपने जैविक माता-पिता की जानकारी दें, और गोद लिए गए हों तो गोद लेने वाले माता-पिता की। नाम वैसे लिखें जैसे उनके काग़ज़ों में हैं। कोई जानकारी पता न हो तो अंदाज़ा लगाने की बजाय 'Do Not Know' पर टिक करें। भाई, बहन या कोई रिश्तेदार अमेरिका में रहता हो तो Yes चुनें और वहाँ उनका स्टेटस लिखें।"
+      },
+      documents: { en: ["Parents' date of birth (from their Aadhaar, PAN or passport)", "Spouse's details, if married"], hi: ["माता-पिता की जन्म तिथि (उनके Aadhaar, PAN या पासपोर्ट से)", "पति/पत्नी की जानकारी, अगर शादीशुदा हैं"] },
+      mistakes: {
+        en: ["Hiding a sibling or relative who lives in the U.S.", "Guessing a parent's birth date instead of ticking 'Do Not Know'"],
+        hi: ["अमेरिका में रहने वाले भाई-बहन या रिश्तेदार को छिपाना", "'Do Not Know' की जगह माता-पिता की जन्म तिथि का अंदाज़ा लिखना"]
+      }
+    },
+    {
+      label: { en: "11. Work, education and training (present, previous, additional)", hi: "11. काम, पढ़ाई और ट्रेनिंग (अभी, पहले, अतिरिक्त)" },
+      quick: { en: "Current job or college, past 5 years' jobs, all schools", hi: "अभी की नौकरी या कॉलेज, पिछले 5 साल की नौकरियाँ, सभी स्कूल" },
+      meaning: {
+        en: "Present: primary occupation, employer or school name and address, start date, monthly income in local currency if employed, and duties. Previous: jobs in the last five years, and all educational institutions attended at secondary level or above. Additional: clan or tribe, languages you speak, countries visited in the last five years, organizations you belong to, specialized skills (firearms, explosives, nuclear, biological, chemical), military service, and paramilitary or similar groups.",
+        hi: "अभी: मुख्य पेशा, कंपनी या कॉलेज का नाम और पता, शुरू करने की तारीख़, नौकरी हो तो रुपयों में मासिक आय, और काम का ब्योरा। पहले: पिछले पाँच साल की नौकरियाँ, और सेकेंडरी (10वीं) स्तर या उससे ऊपर के सभी शिक्षण संस्थान। अतिरिक्त: कुल या जनजाति, आप कौन-सी भाषाएँ बोलते हैं, पिछले पाँच साल में गए देश, जिन संस्थाओं से जुड़े हैं, ख़ास कौशल (हथियार, विस्फोटक, परमाणु, जैविक, रासायनिक), सेना में सेवा, और पैरामिलिट्री जैसे समूह।"
+      },
+      write: {
+        en: "Choose the matching option in the Primary Occupation list (a full-time school or college student picks the student option if the list shows one, otherwise the closest fit) and give your present school or college. Monthly income is in rupees and only if employed; otherwise tick 'Does Not Apply'. The help text says to answer Yes to 'attended educational institutions at a secondary level or above' if you attended any high school, college, university or vocational programme; list each school (10th/12th school, college) with dates. For course of study, school students write 'Academic' or 'Vocational', others write their major. List all languages you speak (for example Hindi, English) and every country you visited in the last five years.",
+        hi: "Primary Occupation की सूची से सही विकल्प चुनें (फुल-टाइम स्कूल/कॉलेज स्टूडेंट, सूची में स्टूडेंट वाला विकल्प हो तो वही, नहीं तो सबसे नज़दीकी) और अभी का स्कूल/कॉलेज लिखें। मासिक आय रुपयों में और सिर्फ़ नौकरी हो तो; नहीं तो 'Does Not Apply'। help टेक्स्ट कहता है कि अगर किसी हाई स्कूल, कॉलेज, यूनिवर्सिटी या वोकेशनल कोर्स में पढ़े हैं तो 'secondary level or above' वाले सवाल में Yes चुनें; हर संस्थान (10वीं/12वीं का स्कूल, कॉलेज) तारीख़ों के साथ लिखें। Course of study में स्कूल के बच्चे 'Academic' या 'Vocational' लिखें, बाक़ी अपना मुख्य विषय। जो भी भाषाएँ बोलते हैं (जैसे Hindi, English) और पिछले पाँच साल में गए हर देश को लिखें।"
+      },
+      documents: { en: ["Marksheets or certificates (for school names and dates)", "Employment letter or salary slip, if working"], hi: ["मार्कशीट या सर्टिफ़िकेट (स्कूल के नाम और तारीख़ों के लिए)", "नौकरी हो तो नौकरी का पत्र या सैलरी स्लिप"] },
+      mistakes: {
+        en: ["Listing only the latest college and leaving out the school", "Writing yearly income in the monthly income box", "Forgetting countries visited in the last 5 years"],
+        hi: ["सिर्फ़ आख़िरी कॉलेज लिखना और स्कूल छोड़ देना", "मासिक आय वाले खाने में सालाना आय लिखना", "पिछले 5 साल में गए देश भूल जाना"]
+      }
+    },
+    {
+      label: { en: "12. Security and background (Parts 1 to 5)", hi: "12. सुरक्षा और पृष्ठभूमि (भाग 1 से 5)" },
+      quick: { en: "Read each Yes/No question carefully; explain any Yes", hi: "हर हाँ/ना सवाल ध्यान से पढ़ें; Yes हो तो कारण लिखें" },
+      meaning: {
+        en: "Five pages of Yes/No questions. Part 1 asks about health (communicable diseases of public health significance, mental or physical disorders that may threaten safety, drug abuse or addiction); the later parts ask about other background matters that can make a person ineligible for a visa under U.S. law. Every Yes opens an Explain box.",
+        hi: "पाँच पेज के हाँ/ना सवाल। भाग 1 स्वास्थ्य के बारे में पूछता है (सार्वजनिक स्वास्थ्य के लिए अहम संक्रामक बीमारी, सुरक्षा के लिए ख़तरा बन सकने वाला मानसिक या शारीरिक विकार, नशे की लत); बाद के भाग पृष्ठभूमि की दूसरी बातों के बारे में पूछते हैं, जिनसे अमेरिकी क़ानून के तहत कोई वीज़ा के लिए अयोग्य हो सकता है। हर Yes पर Explain (कारण) का खाना खुलता है।"
+      },
+      write: {
+        en: "Read every question fully before clicking. The page note says a Yes answer does not automatically mean you cannot get a visa, but you may need to appear in person before a consular officer. If a question applies to you, answer Yes and write a short, honest explanation. Do not let anyone else click 'No' for you without reading.",
+        hi: "क्लिक करने से पहले हर सवाल पूरा पढ़ें। पेज पर लिखा है कि Yes जवाब का मतलब अपने-आप यह नहीं कि वीज़ा नहीं मिलेगा, पर आपको कॉन्सुलर अफ़सर के सामने ख़ुद आना पड़ सकता है। सवाल आप पर लागू हो तो Yes चुनें और छोटा, सच्चा कारण लिखें। किसी और को बिना पढ़े आपकी जगह 'No' न दबाने दें।"
+      },
+      documents: { en: ["Court or police papers, if any question applies to you"], hi: ["कोर्ट या पुलिस के काग़ज़, अगर कोई सवाल आप पर लागू हो"] },
+      mistakes: {
+        en: ["Clicking No on every question without reading", "Hiding an old case or arrest, which the form warns can lead to permanent refusal"],
+        hi: ["बिना पढ़े हर सवाल पर No दबाना", "पुराना केस या गिरफ़्तारी छिपाना, जिससे फॉर्म के अनुसार हमेशा के लिए रिजेक्शन हो सकता है"]
+      }
+    },
+    {
+      label: { en: "13. F-1 only: additional contacts and SEVIS information", hi: "13. सिर्फ़ F-1: अतिरिक्त संपर्क और SEVIS जानकारी" },
+      quick: { en: "Two contacts in India (not relatives); SEVIS ID from I-20", hi: "भारत में दो संपर्क (रिश्तेदार नहीं); I-20 से SEVIS ID" },
+      meaning: {
+        en: "These pages appear only for students (F, M, J). Additional Point of Contact: at least two people in your country of residence who can verify what you wrote. SEVIS Information: your SEVIS ID, name of school, course of study and the school's U.S. address.",
+        hi: "ये पेज सिर्फ़ स्टूडेंट (F, M, J) के लिए आते हैं। Additional Point of Contact: आपके देश (जहाँ रहते हैं) में कम से कम दो लोग जो आपकी लिखी जानकारी की पुष्टि कर सकें। SEVIS Information: आपका SEVIS ID, कॉलेज/यूनिवर्सिटी का नाम, कोर्स और उसका अमेरिकी पता।"
+      },
+      write: {
+        en: "The page note says: list at least two contacts in your country of residence who can verify your information; do not list immediate family members or other relatives; post office box numbers are not accepted. A teacher, principal, employer or family friend in India can fit. Copy the SEVIS ID (it starts with N, for example N0123456789) and the school name and address exactly from your Form I-20. For course of study, give your major.",
+        hi: "पेज पर लिखा है: अपने देश (जहाँ रहते हैं) में कम से कम दो संपर्क दें जो आपकी जानकारी की पुष्टि कर सकें; नज़दीकी परिवार या दूसरे रिश्तेदार न लिखें; पोस्ट ऑफ़िस बॉक्स नंबर नहीं चलता। भारत में कोई टीचर, प्रिंसिपल, नौकरी देने वाले या पारिवारिक दोस्त हो सकते हैं। SEVIS ID (N से शुरू, जैसे N0123456789) और कॉलेज का नाम व पता बिल्कुल Form I-20 से लिखें। Course of study में अपना मुख्य विषय लिखें।"
+      },
+      documents: { en: ["Form I-20 issued by your U.S. school", "Names, addresses, phones and emails of two non-relative contacts in India"], hi: ["अमेरिकी कॉलेज/यूनिवर्सिटी का दिया Form I-20", "भारत में दो ग़ैर-रिश्तेदार संपर्कों के नाम, पते, फ़ोन और ईमेल"] },
+      mistakes: {
+        en: ["Listing parents or cousins as the additional contacts", "A typo in the SEVIS ID", "Giving a P.O. box as a contact's address"],
+        hi: ["अतिरिक्त संपर्क में माता-पिता या चचेरे भाई-बहन लिखना", "SEVIS ID में टाइपिंग की ग़लती", "संपर्क के पते में P.O. box लिखना"]
+      },
+      changed: {
+        en: "Changed after the visa: a DHS final rule (Federal Register, 17 July 2026), effective 15 September 2026, ends 'duration of status' for F-1 students. They are admitted up to the program end date on the Form I-20, not more than 4 years, plus a short departure period, and must apply to USCIS to extend their stay if they need more time. This does not change the DS-160 boxes, but it is why the I-20 dates you copy matter.",
+        hi: "वीज़ा के बाद का बदलाव: DHS का अंतिम नियम (Federal Register, 17 जुलाई 2026), 15 सितंबर 2026 से लागू, F-1 स्टूडेंट के लिए 'duration of status' ख़त्म करता है। उन्हें Form I-20 पर लिखी प्रोग्राम ख़त्म होने की तारीख़ तक, ज़्यादा से ज़्यादा 4 साल, और जाने के लिए थोड़े दिन, का प्रवेश मिलता है; ज़्यादा समय चाहिए तो USCIS में ठहराव बढ़ाने की अर्ज़ी देनी होगी। इससे DS-160 के खाने नहीं बदलते, पर इसीलिए I-20 की तारीख़ें सही लिखना ज़रूरी है।"
+      }
+    },
+    {
+      label: { en: "14. Photo, review, sign and submit, confirmation page", hi: "14. फ़ोटो, जाँच, साइन और सबमिट, कन्फ़र्मेशन पेज" },
+      quick: { en: "Upload photo, check every page, sign yourself, print confirmation", hi: "फ़ोटो अपलोड, हर पेज जाँचें, ख़ुद साइन करें, कन्फ़र्मेशन छापें" },
+      meaning: {
+        en: "Upload Photo checks your digital photo. Review shows all your answers. Sign and Submit is your electronic signature. After submitting you get the Confirmation page with a barcode and your Application ID; it says 'THIS IS NOT A VISA'.",
+        hi: "Upload Photo आपकी डिजिटल फ़ोटो जाँचता है। Review में आपके सारे जवाब दिखते हैं। Sign and Submit आपका इलेक्ट्रॉनिक साइन है। सबमिट करने के बाद बारकोड और Application ID वाला Confirmation पेज मिलता है; उस पर लिखा होता है 'THIS IS NOT A VISA'।"
+      },
+      write: {
+        en: "Upload a recent photo; the photo screen says eyeglasses are no longer allowed in new visa photos (since 1 November 2016). The Embassy says if the photo upload fails, bring one printed photo in the required format. Check every page on the Review screen, because after you click 'Sign and Submit Application' you cannot make changes. The signing page says you must sign the application yourself, even if someone else prepared it, that your answers must be true, and that false or misleading statements may lead to permanent refusal. Print the confirmation page (or email it to yourself): the form says you must bring it, with a clear barcode, along with your passport, and that you do not need to bring the full application.",
+        hi: "हाल की फ़ोटो अपलोड करें; फ़ोटो स्क्रीन कहती है कि नई वीज़ा फ़ोटो में चश्मा नहीं चलता (1 नवंबर 2016 से)। दूतावास कहता है कि फ़ोटो अपलोड न हो तो तय फ़ॉर्मेट की एक छपी फ़ोटो साथ लाएँ। Review स्क्रीन पर हर पेज जाँचें, क्योंकि 'Sign and Submit Application' दबाने के बाद बदलाव नहीं होगा। साइन वाला पेज कहता है कि आवेदन पर आपको ख़ुद साइन करना है, चाहे किसी और ने भरा हो, जवाब सच होने चाहिए, और ग़लत या भ्रामक जानकारी से हमेशा के लिए रिजेक्शन हो सकता है। कन्फ़र्मेशन पेज छापें (या ख़ुद को ईमेल करें): फॉर्म के अनुसार इसे साफ़ बारकोड के साथ पासपोर्ट के साथ लाना ज़रूरी है, पूरा आवेदन लाने की ज़रूरत नहीं।"
+      },
+      documents: { en: ["Digital photo meeting the U.S. visa photo rules (no glasses)", "Printed DS-160 confirmation page with barcode", "Passport"], hi: ["अमेरिकी वीज़ा फ़ोटो नियमों वाली डिजिटल फ़ोटो (बिना चश्मे)", "बारकोड वाला छपा DS-160 कन्फ़र्मेशन पेज", "पासपोर्ट"] },
+      mistakes: {
+        en: ["Submitting without reviewing and finding a mistake later", "Letting an agent sign and submit for you", "Booking the appointment with one DS-160 and then making a new one without following the Embassy's correction rule"],
+        hi: ["बिना जाँचे सबमिट करना और बाद में ग़लती मिलना", "एजेंट से अपनी जगह साइन और सबमिट करवाना", "एक DS-160 से अपॉइंटमेंट लेकर फिर नया बनाना और दूतावास का सुधार वाला नियम न मानना"]
+      },
+      changed: {
+        en: "Correcting a mistake: you cannot edit a submitted DS-160, so you fill a corrected one. The U.S. Embassy in India says that if your appointment was booked on or after 15 November 2023, you must bring BOTH the original DS-160 confirmation page used to book the appointment AND the corrected one; if you cannot bring both, cancel and rebook the appointment with the corrected DS-160 number. Also, the Embassy's page (read 6 December 2026) says a previous B1/B2 visa holder applying again for B1/B2 should check the interview-waiver criteria on the official appointment website; we could not read the State Department's 2025 interview-waiver notices, so do not assume you qualify.",
+        hi: "ग़लती सुधारना: सबमिट हुआ DS-160 बदला नहीं जा सकता, इसलिए नया सही DS-160 भरें। भारत में अमेरिकी दूतावास कहता है कि अगर अपॉइंटमेंट 15 नवंबर 2023 को या उसके बाद बुक हुआ था, तो अपॉइंटमेंट वाला पुराना DS-160 कन्फ़र्मेशन पेज और नया सुधरा हुआ, दोनों लाने होंगे; दोनों न ला सकें तो अपॉइंटमेंट रद्द करके नए DS-160 नंबर से फिर बुक करें। दूतावास का पेज (6 दिसंबर 2026 को पढ़ा) यह भी कहता है कि पहले B1/B2 वीज़ा वाले जो फिर B1/B2 के लिए आवेदन कर रहे हैं, वे इंटरव्यू छूट (waiver) की शर्तें आधिकारिक अपॉइंटमेंट वेबसाइट पर देखें; विदेश विभाग के 2025 के interview-waiver नोटिस हम नहीं पढ़ पाए, इसलिए यह न मानें कि आपको छूट मिलेगी।"
+      }
+    }
+  ]
+});
+window.FORMS.push({
+  id: "form-124",
+  verified: true,
+  source: {
+    title: "Form No. 124 (Rule 205, Income-tax Rules, 2026): Statement showing particulars of claims by an employee for deduction of tax under section 392(5)(b), earlier Form No. 12BB (incometaxindia.gov.in, PDF dated 16-03-2026)",
+    url: "https://www.incometaxindia.gov.in/documents/d/guest/form-no-124"
+  },
+  caution: {
+    en: "From 1 April 2026 this form is Form No. 124 under the Income-tax Rules, 2026 (Rule 205). It replaced the old Form 12BB. The new tax regime (section 202 of the Income-tax Act, 2025) is the default: under it, house rent allowance, leave travel, interest on a loan for the house you live in, and almost all Chapter VIII deductions (sections 123, 129, 130, 131, 133 and the rest) are NOT allowed. Only your employer's own NPS contribution under section 124(1)/(2) still counts. So fill Part B only if you plan to choose the old regime. The department's FAQ file on this form could not be opened, so for your employer's deadline, its proof rules and how to tell it your regime, ask your employer (HR / payroll).",
+    hi: "1 अप्रैल 2026 से यह आयकर नियम, 2026 (नियम 205) का फॉर्म नंबर 124 है। इसने पुराने फॉर्म 12BB की जगह ली है। नई टैक्स व्यवस्था (आयकर अधिनियम, 2025 की धारा 202) अपने-आप लागू होती है: इसमें मकान किराया भत्ता (HRA), छुट्टी यात्रा (LTC), जिस घर में आप रहते हैं उसके लोन का ब्याज, और चैप्टर VIII की लगभग सारी कटौतियाँ (धारा 123, 129, 130, 131, 133 वगैरह) नहीं मिलतीं। सिर्फ़ नियोक्ता का अपना NPS योगदान, धारा 124(1)/(2), गिना जाता है। इसलिए भाग B तभी भरें जब आप पुरानी व्यवस्था चुनने वाले हों। विभाग की इस फॉर्म वाली FAQ फ़ाइल खुल नहीं पाई, इसलिए आख़िरी तारीख़, सबूत के नियम और अपनी व्यवस्था बताने का तरीका अपने नियोक्ता (HR / पेरोल) से पूछें।"
+  },
+  lastChecked: "2026-12-06",
+
+  category: { en: "Government", hi: "सरकारी" },
+  name: { en: "Form 124: investment declaration to employer (earlier Form 12BB)", hi: "फॉर्म 124: नियोक्ता को निवेश और दावों की घोषणा (पहले फॉर्म 12BB)" },
+  about: {
+    en: "A salaried employee gives this statement to the employer, so that the employer can count your claims (house rent allowance, leave travel, home loan interest, investments and other deductions) while working out how much tax to cut (TDS) from your salary. Rule 205 says you give it to the person who pays your salary, with the evidence it lists. You fill Part A (your details), Part B (your claims) and sign the Declaration, and attach the proofs as Annexures A-1 to A-4. You do not send it to the Income Tax Department. Under the new tax regime, which applies unless you choose the old one, most of Part B gives you no benefit; see each box. The form only affects the tax cut from salary during the year; your final tax is settled in your income tax return.",
+    hi: "नौकरी करने वाला व्यक्ति यह विवरण अपने नियोक्ता (employer) को देता है, ताकि नियोक्ता सैलरी से टैक्स (TDS) काटते समय आपके दावे गिन सके: मकान किराया भत्ता, छुट्टी यात्रा, होम लोन का ब्याज, निवेश और दूसरी कटौतियाँ। नियम 205 के अनुसार यह उसी को देना है जो आपको सैलरी देता है, साथ में बताए गए सबूत। आप भाग A (अपनी जानकारी), भाग B (अपने दावे) भरते हैं, घोषणा पर साइन करते हैं, और सबूत अनुलग्नक (Annexure) A-1 से A-4 के रूप में लगाते हैं। इसे आयकर विभाग को नहीं भेजना होता। नई टैक्स व्यवस्था में, जो तब तक लागू है जब तक आप पुरानी न चुनें, भाग B के ज़्यादातर खानों से कोई फ़ायदा नहीं; हर खाने में देखें। यह फॉर्म सिर्फ़ साल के दौरान सैलरी से कटने वाले टैक्स पर असर डालता है; आख़िरी टैक्स आपकी आयकर रिटर्न (ITR) में तय होता है।"
+  },
+
+  fields: [
+    {
+      label: { en: "Part A 1. Name of the employee", hi: "भाग A 1. कर्मचारी का नाम" },
+      quick: { en: "Full first, middle and last name, no short forms", hi: "पहला, बीच का और आख़िरी नाम पूरा, छोटा रूप नहीं" },
+      meaning: { en: "Your own name, as the employee making the claims.", hi: "आपका अपना नाम, यानी दावा करने वाले कर्मचारी का नाम।" },
+      write: {
+        en: "Note 1 says: for an individual, give the first, middle and last name in full, without any abbreviations (short forms). Write it the same way as on your PAN and in your employer's records, so the employer can match it.",
+        hi: "नोट 1 के अनुसार: व्यक्ति के लिए पहला, बीच का और आख़िरी नाम पूरा लिखें, बिना किसी छोटे रूप के। नाम वैसा ही लिखें जैसा आपके PAN और नियोक्ता के रिकॉर्ड में है, ताकि नियोक्ता मिला सके।"
+      },
+      documents: { en: ["Your PAN card (to match the name)"], hi: ["आपका PAN कार्ड (नाम मिलाने के लिए)"] },
+      mistakes: {
+        en: ["Writing initials like \"R. K. Sharma\" instead of the full name", "Using a nickname that is not on your PAN"],
+        hi: ["पूरे नाम की जगह \"आर. के. शर्मा\" जैसे शुरुआती अक्षर लिखना", "ऐसा घरेलू नाम लिखना जो PAN पर नहीं है"]
+      },
+      changed: {
+        en: "Changed: this form was earlier called Form 12BB (Income-tax Rules, 1962). From 1 April 2026 it is Form No. 124 under Rule 205 of the Income-tax Rules, 2026, for claims under section 392(5)(b) of the Income-tax Act, 2025. If your employer still gives you a \"Form 12BB\", ask whether it is for an old year.",
+        hi: "बदलाव: यह फॉर्म पहले फॉर्म 12BB (आयकर नियम, 1962) कहलाता था। 1 अप्रैल 2026 से यह आयकर नियम, 2026 के नियम 205 के तहत फॉर्म नंबर 124 है, जो आयकर अधिनियम, 2025 की धारा 392(5)(b) के दावों के लिए है। अगर नियोक्ता अब भी \"फॉर्म 12BB\" दे, तो पूछें कि क्या वह किसी पुराने साल के लिए है।"
+      }
+    },
+    {
+      label: { en: "Part A 2. Address", hi: "भाग A 2. पता" },
+      quick: { en: "Full address in the eight parts listed in Note 2", hi: "नोट 2 के आठों हिस्सों के साथ पूरा पता" },
+      meaning: { en: "Your address.", hi: "आपका पता।" },
+      write: {
+        en: "Note 2 says the address must contain: (i) Country/Region, (ii) Flat/Door/Block number, (iii) Road/Street/Block/Sector, (iv) PIN/ZIP Code, (v) Post Office, (vi) Area/locality, (vii) District, (viii) State. The form does not say whether this is your current or permanent address; ask your employer which one they want.",
+        hi: "नोट 2 के अनुसार पते में ये होने चाहिए: (i) देश/क्षेत्र, (ii) फ़्लैट/मकान/ब्लॉक नंबर, (iii) सड़क/गली/ब्लॉक/सेक्टर, (iv) पिन कोड, (v) डाकघर, (vi) इलाका/मोहल्ला, (vii) ज़िला, (viii) राज्य। फॉर्म में यह नहीं लिखा कि मौजूदा पता देना है या स्थायी; अपने नियोक्ता से पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving out the PIN code, post office or district", "Writing only the city name"],
+        hi: ["पिन कोड, डाकघर या ज़िला छोड़ देना", "सिर्फ़ शहर का नाम लिखना"]
+      }
+    },
+    {
+      label: { en: "Part A 3. Permanent Account Number (PAN)", hi: "भाग A 3. स्थायी खाता संख्या (PAN)" },
+      quick: { en: "Your 10-character PAN, exactly as on the card", hi: "PAN कार्ड जैसा ही 10 अक्षरों वाला PAN" },
+      meaning: { en: "Your own PAN.", hi: "आपका अपना PAN।" },
+      write: {
+        en: "Write your 10-character PAN (5 letters, 4 digits, 1 letter) carefully. You write the same PAN again in the Declaration at the end.",
+        hi: "अपना 10 अक्षरों वाला PAN (5 अक्षर, 4 अंक, 1 अक्षर) ध्यान से लिखें। यही PAN आख़िर में घोषणा में भी दोबारा लिखना है।"
+      },
+      documents: { en: ["Your PAN card"], hi: ["आपका PAN कार्ड"] },
+      mistakes: {
+        en: ["Mixing up O and 0, or I and 1", "Writing a parent's PAN"],
+        hi: ["O और 0, या I और 1 में गड़बड़ करना", "माता-पिता का PAN लिख देना"]
+      }
+    },
+    {
+      label: { en: "Part A 4. Email id and 5. Contact number (Country Code, Number)", hi: "भाग A 4. ईमेल आईडी और 5. संपर्क नंबर (देश कोड, नंबर)" },
+      quick: { en: "Your email; country code (91 for India) and mobile", hi: "अपना ईमेल; देश कोड (भारत के लिए 91) और मोबाइल" },
+      meaning: { en: "Your email address and phone number. The contact number has two boxes: Country Code and Number.", hi: "आपका ईमेल पता और फ़ोन नंबर। संपर्क नंबर के दो खाने हैं: देश कोड और नंबर।" },
+      write: {
+        en: "Write an email you check. In \"Country Code\" write the code of your phone's country (91 for an Indian number) and in \"Number\" the phone number without that code.",
+        hi: "वह ईमेल लिखें जो आप देखते हैं। \"Country Code\" में अपने फ़ोन के देश का कोड (भारतीय नंबर के लिए 91) और \"Number\" में बिना कोड के फ़ोन नंबर लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing +91 again inside the Number box", "Giving an old or office email you cannot open later"],
+        hi: ["\"Number\" वाले खाने में फिर से +91 लिख देना", "पुराना या ऐसा ईमेल देना जो बाद में न खुल सके"]
+      }
+    },
+    {
+      label: { en: "Part A 6. Tax Year", hi: "भाग A 6. कर वर्ष (Tax Year)" },
+      quick: { en: "Year (1 April to 31 March) your claims are for", hi: "वह साल (1 अप्रैल से 31 मार्च) जिसके दावे हैं" },
+      meaning: {
+        en: "Under the Income-tax Act, 2025 the year is called the \"tax year\". It is the year (1 April to 31 March) for which you want the employer to count these claims.",
+        hi: "आयकर अधिनियम, 2025 में साल को \"कर वर्ष\" (tax year) कहा गया है। यह वह साल (1 अप्रैल से 31 मार्च) है जिसके लिए आप चाहते हैं कि नियोक्ता ये दावे गिने।"
+      },
+      write: {
+        en: "Write the tax year for which you are giving the claims. For the year 1 April 2026 to 31 March 2027, ask your employer how they want it written (for example 2026-27). The form does not give a format.",
+        hi: "वह कर वर्ष लिखें जिसके लिए दावे दे रहे हैं। 1 अप्रैल 2026 से 31 मार्च 2027 वाले साल को कैसे लिखना है (जैसे 2026-27), यह नियोक्ता से पूछें। फॉर्म में कोई तरीका नहीं दिया है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing the previous year by habit", "Writing an \"assessment year\"; the new Act uses tax year"],
+        hi: ["आदत से पिछला साल लिख देना", "\"assessment year\" लिखना; नया अधिनियम कर वर्ष (tax year) इस्तेमाल करता है"]
+      }
+    },
+    {
+      label: { en: "Part B 1. House Rent Allowance: (i) landlord's name, (ii) address, (iii) PAN, (iv) Aadhaar, (v) relationship", hi: "भाग B 1. मकान किराया भत्ता (HRA): (i) मकान मालिक का नाम, (ii) पता, (iii) PAN, (iv) आधार, (v) रिश्ता" },
+      quick: { en: "Landlord's details; PAN needed if yearly rent above Rs 1 lakh", hi: "मकान मालिक की जानकारी; साल का किराया 1 लाख से ज़्यादा हो तो PAN" },
+      meaning: {
+        en: "Details of the person you pay rent to, so the employer can count your house rent allowance (HRA). Under the Act, HRA is a special allowance given for rent of the home you live in, which you do not own and for which you actually pay rent (Schedule III, Sl. No. 11).",
+        hi: "जिस व्यक्ति को आप किराया देते हैं उसकी जानकारी, ताकि नियोक्ता आपका मकान किराया भत्ता (HRA) गिन सके। अधिनियम के अनुसार HRA उस घर के किराए के लिए मिलने वाला ख़ास भत्ता है जिसमें आप रहते हैं, जो आपका अपना नहीं है और जिसका किराया आप सच में देते हैं (अनुसूची III, क्रम 11)।"
+      },
+      write: {
+        en: "Write the landlord's full name and address, Aadhaar number and your relationship with the landlord, if any (for example \"None\" or \"Father\"). Note 3 and Rule 205 say the landlord's PAN must be given if the total rent you pay in the tax year is more than Rs 1,00,000. If you pay rent to more than one landlord, the form says repeat these rows. Under the new tax regime the HRA exemption is not allowed (section 202(2), Schedule III Sl. No. 11), so these rows only help if you choose the old regime. The form does not say whether Aadhaar is compulsory if your landlord will not share it; ask your employer.",
+        hi: "मकान मालिक का पूरा नाम और पता, आधार नंबर, और उनसे आपका रिश्ता, अगर कोई हो (जैसे \"कोई नहीं\" या \"पिता\") लिखें। नोट 3 और नियम 205 के अनुसार अगर कर वर्ष में कुल किराया 1,00,000 रुपये से ज़्यादा है, तो मकान मालिक का PAN देना ज़रूरी है। एक से ज़्यादा मकान मालिक हों तो फॉर्म के अनुसार ये पंक्तियाँ दोहराएँ। नई टैक्स व्यवस्था में HRA की छूट नहीं मिलती (धारा 202(2), अनुसूची III क्रम 11), इसलिए ये पंक्तियाँ तभी काम की हैं जब आप पुरानी व्यवस्था चुनें। मकान मालिक आधार न दे तो क्या करें, यह फॉर्म में नहीं लिखा; नियोक्ता से पूछें।"
+      },
+      documents: {
+        en: ["House rent agreement (Annexure A-1)", "Landlord's PAN, if total rent in the year is above Rs 1,00,000"],
+        hi: ["मकान किराया समझौता (अनुलग्नक A-1)", "मकान मालिक का PAN, अगर साल का कुल किराया 1,00,000 रुपये से ज़्यादा है"]
+      },
+      mistakes: {
+        en: ["Leaving the relationship row empty when the landlord is a parent or relative", "Not giving the landlord's PAN when yearly rent crosses Rs 1 lakh", "Claiming HRA for a house you own"],
+        hi: ["मकान मालिक माता-पिता या रिश्तेदार हों फिर भी रिश्ते वाली पंक्ति ख़ाली छोड़ना", "साल का किराया 1 लाख पार होने पर भी मकान मालिक का PAN न देना", "अपने ही मकान के लिए HRA माँगना"]
+      }
+    },
+    {
+      label: { en: "Part B 1. (vi) Rent paid to the landlord (and repeat rows)", hi: "भाग B 1. (vi) मकान मालिक को दिया गया किराया (और दोहराई पंक्तियाँ)" },
+      quick: { en: "Rent paid to this landlord in the tax year, in rupees", hi: "इस मकान मालिक को कर वर्ष में दिया किराया, रुपये में" },
+      meaning: { en: "The amount of rent you pay to this landlord.", hi: "इस मकान मालिक को आप जितना किराया देते हैं, वह रकम।" },
+      write: {
+        en: "Write the rent paid to this landlord, in rupees (Note 5 says amounts are in Rs unless stated otherwise). The form does not say whether to write the monthly or yearly figure, or the rent paid so far or expected for the whole year; ask your employer. For a second landlord, fill the \"repeat details of Row No. 1\" row.",
+        hi: "इस मकान मालिक को दिया गया किराया रुपये में लिखें (नोट 5: रकम रुपये में, जब तक कुछ और न लिखा हो)। फॉर्म में यह नहीं लिखा कि महीने का लिखें या साल का, या अब तक का या पूरे साल का अनुमान; नियोक्ता से पूछें। दूसरे मकान मालिक के लिए \"repeat details of Row No. 1\" वाली पंक्ति भरें।"
+      },
+      documents: { en: ["Rent agreement (Annexure A-1); ask your employer if they also want rent receipts"], hi: ["किराया समझौता (अनुलग्नक A-1); किराए की रसीदें भी चाहिए या नहीं, नियोक्ता से पूछें"] },
+      mistakes: {
+        en: ["Adding two landlords' rent in one row", "Writing a figure that does not match the rent agreement"],
+        hi: ["दो मकान मालिकों का किराया एक ही पंक्ति में जोड़ देना", "किराया समझौते से अलग रकम लिखना"]
+      }
+    },
+    {
+      label: { en: "Part B 2. Leave travel concessions or assistance (LTC / LTA)", hi: "भाग B 2. छुट्टी यात्रा रियायत या सहायता (LTC / LTA)" },
+      quick: { en: "Amount of travel on leave in India you claim", hi: "भारत में छुट्टी पर यात्रा की दावा की गई रकम" },
+      meaning: {
+        en: "Money from your employer for travel by you and your family when you go on leave to any place in India (Schedule III, Sl. No. 8). The exempt amount can never be more than what you actually spent on the travel, and other conditions (number of journeys, amount per head) are set by the rules.",
+        hi: "छुट्टी पर भारत में कहीं जाने के लिए आपकी और आपके परिवार की यात्रा का पैसा, जो नियोक्ता देता है (अनुसूची III, क्रम 8)। छूट वाली रकम असल यात्रा ख़र्च से कभी ज़्यादा नहीं हो सकती, और बाकी शर्तें (कितनी यात्राएँ, प्रति व्यक्ति कितनी रकम) नियमों में तय हैं।"
+      },
+      write: {
+        en: "Write the amount you claim for leave travel, and attach proof of what you spent (Rule 205 asks for \"evidence of expenditure\"; Annexure A-2). Under the new tax regime this exemption is not allowed (section 202(2), Schedule III Sl. No. 8). How many journeys count and which tickets your employer accepts were not in the documents read; ask your employer.",
+        hi: "छुट्टी यात्रा के लिए दावा की गई रकम लिखें, और ख़र्च का सबूत लगाएँ (नियम 205 में \"ख़र्च का सबूत\" माँगा है; अनुलग्नक A-2)। नई टैक्स व्यवस्था में यह छूट नहीं मिलती (धारा 202(2), अनुसूची III क्रम 8)। कितनी यात्राएँ गिनी जाती हैं और नियोक्ता कौन-से टिकट मानता है, यह पढ़े गए दस्तावेज़ों में नहीं था; नियोक्ता से पूछें।"
+      },
+      documents: { en: ["Tickets, boarding passes or bills of the journey (Annexure A-2)"], hi: ["यात्रा के टिकट, बोर्डिंग पास या बिल (अनुलग्नक A-2)"] },
+      mistakes: {
+        en: ["Claiming a foreign trip; the exemption is for travel within India", "Claiming more than you actually spent"],
+        hi: ["विदेश यात्रा का दावा करना; छूट भारत के अंदर यात्रा के लिए है", "असल ख़र्च से ज़्यादा रकम का दावा करना"]
+      }
+    },
+    {
+      label: { en: "Part B 3. Deduction of interest on borrowing: (i) lender's name, (ii) address, (iii) PAN of the lender", hi: "भाग B 3. उधार पर ब्याज की कटौती: (i) ऋणदाता का नाम, (ii) पता, (iii) ऋणदाता का PAN" },
+      quick: { en: "Bank/lender's name, address and PAN for your home loan", hi: "होम लोन देने वाले बैंक/ऋणदाता का नाम, पता और PAN" },
+      meaning: {
+        en: "Rule 205 says this row is for \"deduction of interest under the head 'Income from house property'\", that is, interest on a loan for a house. You give the details of whoever lent you the money.",
+        hi: "नियम 205 के अनुसार यह पंक्ति \"मकान से आय (Income from house property)\" के तहत ब्याज की कटौती के लिए है, यानी मकान के लोन का ब्याज। जिसने आपको पैसा उधार दिया, उसकी जानकारी देनी है।"
+      },
+      write: {
+        en: "Write the lender's name and address. For the PAN, the form gives three rows: (a) a financial institution such as a bank (if available), (b) your employer, if the employer gave the loan (if available), or (c) others. Fill the row that fits. Rule 205 asks for the name, address and PAN of the lender. Under the new tax regime, interest on a loan for a house you live in yourself is not allowed (section 202(2) refers to section 22(1)(b) for such houses). If the house is rented out, ask your employer how they treat it.",
+        hi: "ऋणदाता का नाम और पता लिखें। PAN के लिए फॉर्म में तीन पंक्तियाँ हैं: (a) बैंक जैसा वित्तीय संस्थान (अगर उपलब्ध हो), (b) आपका नियोक्ता, अगर लोन नियोक्ता ने दिया (अगर उपलब्ध हो), या (c) कोई और। जो लागू हो वह पंक्ति भरें। नियम 205 में ऋणदाता का नाम, पता और PAN माँगा है। नई टैक्स व्यवस्था में जिस घर में आप ख़ुद रहते हैं उसके लोन का ब्याज नहीं मिलता (धारा 202(2) ऐसे घरों के लिए धारा 22(1)(b) का ज़िक्र करती है)। घर किराए पर दिया हो तो नियोक्ता से पूछें कि वे इसे कैसे गिनते हैं।"
+      },
+      documents: { en: ["Loan agreement (Annexure A-3)", "Bank's interest certificate, if your employer asks for it"], hi: ["लोन समझौता (अनुलग्नक A-3)", "बैंक का ब्याज प्रमाणपत्र, अगर नियोक्ता माँगे"] },
+      mistakes: {
+        en: ["Leaving the lender's PAN blank when the bank's PAN is on the loan papers", "Filling this for a personal or car loan; it is for house property"],
+        hi: ["लोन के काग़ज़ों पर बैंक का PAN होते हुए भी ख़ाली छोड़ना", "पर्सनल या कार लोन के लिए यह भरना; यह मकान के लिए है"]
+      }
+    },
+    {
+      label: { en: "Part B 3. (iv) Interest payable/paid to the lender (and repeat rows)", hi: "भाग B 3. (iv) ऋणदाता को देय/दिया गया ब्याज (और दोहराई पंक्तियाँ)" },
+      quick: { en: "Home loan interest for the tax year, in rupees", hi: "कर वर्ष का होम लोन ब्याज, रुपये में" },
+      meaning: { en: "The interest (not the principal) you pay or have to pay on this loan.", hi: "इस लोन पर जो ब्याज आप देते हैं या देना है (मूलधन नहीं)।" },
+      write: {
+        en: "Write only the interest part, in rupees. Repayment of the principal is a different item; ask your employer whether it counts under section 123. For a second loan, fill the \"repeat details of Row No. 3\" row. For a house you live in yourself (section 21(6)), section 22(2) caps the interest at Rs 2,00,000 if the house was bought or built with the loan, finished within five years from the end of the tax year of borrowing, and you give a certificate from the lender; otherwise Rs 30,000. That cap applies only under the old regime, because under the new regime this interest is not allowed at all.",
+        hi: "सिर्फ़ ब्याज वाला हिस्सा रुपये में लिखें। मूलधन (principal) की वापसी अलग चीज़ है; वह धारा 123 में गिनी जाएगी या नहीं, नियोक्ता से पूछें। दूसरे लोन के लिए \"repeat details of Row No. 3\" वाली पंक्ति भरें। जिस घर में आप ख़ुद रहते हैं (धारा 21(6)), उसके लिए धारा 22(2) में ब्याज की सीमा 2,00,000 रुपये है, अगर घर लोन से ख़रीदा या बनाया गया, लोन वाले कर वर्ष के ख़त्म होने के पाँच साल के अंदर पूरा हुआ, और आप ऋणदाता का प्रमाणपत्र दें; नहीं तो 30,000 रुपये। यह सीमा सिर्फ़ पुरानी व्यवस्था में है, क्योंकि नई व्यवस्था में यह ब्याज बिल्कुल नहीं मिलता।"
+      },
+      documents: { en: ["Loan agreement (Annexure A-3)", "Interest certificate from the lender (needed for the Rs 2,00,000 limit under section 22(2))"], hi: ["लोन समझौता (अनुलग्नक A-3)", "ऋणदाता का ब्याज प्रमाणपत्र (धारा 22(2) की 2,00,000 रुपये वाली सीमा के लिए ज़रूरी)"] },
+      mistakes: {
+        en: ["Writing the full EMI instead of only the interest", "Claiming the same interest here and again under section 131"],
+        hi: ["सिर्फ़ ब्याज की जगह पूरी EMI लिख देना", "एक ही ब्याज यहाँ और फिर धारा 131 में भी दिखाना"]
+      }
+    },
+    {
+      label: { en: "Part B 4. (i)(a) Section 123 (A, B, C)", hi: "भाग B 4. (i)(a) धारा 123 (A, B, C)" },
+      quick: { en: "List PF, life insurance etc. with amounts; total limit Rs 1.5 lakh", hi: "PF, जीवन बीमा आदि रकम के साथ; कुल सीमा 1.5 लाख" },
+      meaning: {
+        en: "Section 123 of the Income-tax Act, 2025 gives a deduction for life insurance premium, deferred annuity, provident fund contributions and the other payments listed in Schedule XV. The whole total allowed is at most Rs 1,50,000 in a tax year.",
+        hi: "आयकर अधिनियम, 2025 की धारा 123 जीवन बीमा प्रीमियम, डेफ़र्ड एन्युटी, प्रोविडेंट फ़ंड योगदान और अनुसूची XV में लिखे दूसरे भुगतानों पर कटौती देती है। एक कर वर्ष में कुल मिलाकर ज़्यादा से ज़्यादा 1,50,000 रुपये।"
+      },
+      write: {
+        en: "On lines A, B, C write each payment (for example \"Life insurance premium\") and its amount in the Particulars column. Add more lines on a separate sheet if your employer allows. Attach proof of payment (Annexure A-4; Rule 205 asks for \"evidence of investment or expenditure\"). Under the new tax regime, section 123 is not allowed (section 202(2)(a)(xii)). Which items are in Schedule XV was not checked line by line here; ask your employer if you are unsure whether something counts.",
+        hi: "A, B, C पंक्तियों पर हर भुगतान (जैसे \"जीवन बीमा प्रीमियम\") और उसकी रकम Particulars वाले कॉलम में लिखें। नियोक्ता माने तो ज़्यादा पंक्तियाँ अलग पन्ने पर जोड़ें। भुगतान का सबूत लगाएँ (अनुलग्नक A-4; नियम 205 में \"निवेश या ख़र्च का सबूत\" माँगा है)। नई टैक्स व्यवस्था में धारा 123 नहीं मिलती (धारा 202(2)(a)(xii))। अनुसूची XV की हर चीज़ यहाँ एक-एक करके नहीं जाँची गई; कोई चीज़ गिनी जाएगी या नहीं, नियोक्ता से पूछें।"
+      },
+      documents: { en: ["Premium receipts, PF / investment statements (Annexure A-4)"], hi: ["प्रीमियम की रसीदें, PF / निवेश के स्टेटमेंट (अनुलग्नक A-4)"] },
+      mistakes: {
+        en: ["Listing items whose total is above Rs 1.5 lakh and expecting all of it", "Filling this when you will stay in the new regime"],
+        hi: ["1.5 लाख से ज़्यादा की चीज़ें लिखकर पूरी कटौती की उम्मीद करना", "नई व्यवस्था में ही रहना हो फिर भी यह भरना"]
+      }
+    },
+    {
+      label: { en: "Part B 4. (b) Section 124 (pension scheme / NPS)", hi: "भाग B 4. (b) धारा 124 (पेंशन योजना / NPS)" },
+      quick: { en: "Your own NPS deposit (up to Rs 50,000) and employer's share", hi: "आपका अपना NPS जमा (50,000 तक) और नियोक्ता का हिस्सा" },
+      meaning: {
+        en: "Section 124 covers contributions to the Central Government's notified pension scheme (NPS). Section 124(1): your employer's contribution, up to 14% of salary for a Central or State Government employer and 10% for other employers (14% under the new regime, section 124(2)). Section 124(3): what you yourself deposit, up to Rs 50,000.",
+        hi: "धारा 124 केंद्र सरकार की अधिसूचित पेंशन योजना (NPS) में योगदान के बारे में है। धारा 124(1): नियोक्ता का योगदान, केंद्र या राज्य सरकार नियोक्ता हो तो सैलरी का 14% तक, दूसरे नियोक्ताओं के लिए 10% तक (नई व्यवस्था में 14%, धारा 124(2))। धारा 124(3): आप ख़ुद जितना जमा करते हैं, 50,000 रुपये तक।"
+      },
+      write: {
+        en: "Write the amount you deposit yourself in NPS, and attach proof (Annexure A-4). Your employer already knows its own contribution; ask if you need to write it. Only the employer's contribution (section 124(1)/(2)) is allowed under the new tax regime; your own deposit under 124(3) is not. Section 124(10) says an amount deducted under 124(3) cannot be claimed again under section 123.",
+        hi: "NPS में ख़ुद जमा की गई रकम लिखें और सबूत लगाएँ (अनुलग्नक A-4)। नियोक्ता को अपना योगदान पहले से पता है; उसे लिखना है या नहीं, पूछ लें। नई टैक्स व्यवस्था में सिर्फ़ नियोक्ता का योगदान (धारा 124(1)/(2)) मिलता है; 124(3) वाला आपका अपना जमा नहीं। धारा 124(10) के अनुसार जो रकम 124(3) में कट गई, उसे धारा 123 में दोबारा नहीं दिखा सकते।"
+      },
+      documents: { en: ["NPS contribution statement or receipt (Annexure A-4)"], hi: ["NPS योगदान का स्टेटमेंट या रसीद (अनुलग्नक A-4)"] },
+      mistakes: {
+        en: ["Showing the same NPS deposit under both section 123 and section 124", "Claiming your own deposit above Rs 50,000"],
+        hi: ["एक ही NPS जमा को धारा 123 और 124 दोनों में दिखाना", "अपने जमा पर 50,000 से ज़्यादा का दावा करना"]
+      }
+    },
+    {
+      label: { en: "Part B 4. (c) Section 130 and (d) Section 131 (interest on loan for a residential house)", hi: "भाग B 4. (c) धारा 130 और (d) धारा 131 (रहने के मकान के लोन का ब्याज)" },
+      quick: { en: "Only if your home loan meets these sections' conditions", hi: "सिर्फ़ तब, जब आपका होम लोन इन धाराओं की शर्तें पूरी करे" },
+      meaning: {
+        en: "Two extra deductions in Chapter VIII for interest on a loan for a residential house. Section 130 is titled \"Deduction in respect of interest on loan taken for residential house property\". Section 131: for an individual not eligible under section 130, interest on a loan from a financial institution to buy a residential house, up to Rs 1,50,000 a year, only if the loan was sanctioned between 1 April 2019 and 31 March 2022, the house's stamp duty value is not more than Rs 45 lakh, and you owned no residential house on the date of sanction.",
+        hi: "चैप्टर VIII में रहने के मकान के लोन के ब्याज पर दो अलग कटौतियाँ। धारा 130 का शीर्षक है \"रहने के मकान के लिए लिए गए लोन के ब्याज पर कटौती\"। धारा 131: जो व्यक्ति धारा 130 में योग्य नहीं, उसे वित्तीय संस्थान से रहने का मकान ख़रीदने के लोन के ब्याज पर साल में 1,50,000 रुपये तक, सिर्फ़ तब जब लोन 1 अप्रैल 2019 से 31 मार्च 2022 के बीच मंज़ूर हुआ हो, मकान की स्टांप ड्यूटी वैल्यू 45 लाख रुपये से ज़्यादा न हो, और लोन मंज़ूरी की तारीख़ पर आपके नाम कोई रहने का मकान न हो।"
+      },
+      write: {
+        en: "Most first-time employees leave these empty. Fill only if your loan meets the section's conditions; write the interest amount and attach the loan papers. Section 131(3) says interest allowed under it cannot be claimed again under any other provision, so do not repeat it in row 3. The full conditions of section 130 were not read here; ask your employer. Neither is allowed under the new tax regime.",
+        hi: "पहली नौकरी वाले ज़्यादातर लोग इन्हें ख़ाली छोड़ते हैं। सिर्फ़ तब भरें जब आपका लोन धारा की शर्तें पूरी करे; ब्याज की रकम लिखें और लोन के काग़ज़ लगाएँ। धारा 131(3) के अनुसार इसमें मिला ब्याज किसी और प्रावधान में दोबारा नहीं माँग सकते, इसलिए पंक्ति 3 में न दोहराएँ। धारा 130 की पूरी शर्तें यहाँ नहीं पढ़ी गईं; नियोक्ता से पूछें। नई टैक्स व्यवस्था में दोनों नहीं मिलतीं।"
+      },
+      documents: { en: ["Loan sanction letter and agreement, interest certificate (Annexures A-3 / A-4)"], hi: ["लोन मंज़ूरी पत्र और समझौता, ब्याज प्रमाणपत्र (अनुलग्नक A-3 / A-4)"] },
+      mistakes: {
+        en: ["Claiming section 131 for a loan sanctioned after 31 March 2022", "Claiming the same interest in row 3 and here"],
+        hi: ["31 मार्च 2022 के बाद मंज़ूर लोन पर धारा 131 माँगना", "एक ही ब्याज पंक्ति 3 में और यहाँ दोनों जगह दिखाना"]
+      }
+    },
+    {
+      label: { en: "Part B 4. (e) Other sections (e.g. 129, 133, 137, 153) under Chapter VIII-A & B", hi: "भाग B 4. (e) चैप्टर VIII-A और B की दूसरी धाराएँ (जैसे 129, 133, 137, 153)" },
+      quick: { en: "Write section number and amount, e.g. education loan interest", hi: "धारा नंबर और रकम लिखें, जैसे पढ़ाई के लोन का ब्याज" },
+      meaning: {
+        en: "Any other Chapter VIII deduction you want counted. Examples printed on the form: section 129 (interest on a loan taken for higher education) and section 133 (donations to certain funds and charitable institutions). Sections 137 and 153 are also printed as examples; their text was not read here.",
+        hi: "चैप्टर VIII की कोई और कटौती जो आप गिनवाना चाहें। फॉर्म पर छपे उदाहरण: धारा 129 (उच्च शिक्षा के लिए लिए गए लोन का ब्याज) और धारा 133 (कुछ फ़ंड और धर्मार्थ संस्थाओं को दान)। धारा 137 और 153 भी उदाहरण में छपी हैं; उनका पाठ यहाँ नहीं पढ़ा गया।"
+      },
+      write: {
+        en: "On lines (a), (b), (c) write \"Section ...\" with the number, what it is for, and the amount. For section 133, the deduction is only for donations of money (133(4)), and a donation above Rs 2,000 counts only if paid by a mode other than cash (133(5)). None of these is allowed under the new tax regime (section 202(2)(a)(xii)). If you are not sure which section applies, ask your employer.",
+        hi: "(a), (b), (c) पंक्तियों पर \"Section ...\" नंबर के साथ, वह किसलिए है, और रकम लिखें। धारा 133 में कटौती सिर्फ़ पैसे के दान पर है (133(4)), और 2,000 रुपये से ज़्यादा का दान तभी गिना जाता है जब नकद के अलावा किसी और तरीके से दिया हो (133(5))। नई टैक्स व्यवस्था में इनमें से कोई नहीं मिलती (धारा 202(2)(a)(xii))। कौन-सी धारा लागू है, पक्का न हो तो नियोक्ता से पूछें।"
+      },
+      documents: { en: ["Education loan interest certificate, donation receipts, etc. (Annexure A-4)"], hi: ["पढ़ाई के लोन का ब्याज प्रमाणपत्र, दान की रसीदें आदि (अनुलग्नक A-4)"] },
+      mistakes: {
+        en: ["Writing old section numbers like 80E or 80G; the form uses the 2025 Act's numbers", "Claiming a cash donation above Rs 2,000"],
+        hi: ["80E या 80G जैसे पुराने धारा नंबर लिखना; फॉर्म 2025 के अधिनियम के नंबर इस्तेमाल करता है", "2,000 रुपये से ज़्यादा के नकद दान का दावा करना"]
+      }
+    },
+    {
+      label: { en: "Part B 5. Other details to be attached as annexure (Annexures A-1 to A-4)", hi: "भाग B 5. अनुलग्नक के रूप में लगाई जाने वाली दूसरी जानकारी (अनुलग्नक A-1 से A-4)" },
+      quick: { en: "Attach rent agreement, LTC proofs, loan agreement, investment proofs", hi: "किराया समझौता, LTC सबूत, लोन समझौता, निवेश सबूत लगाएँ" },
+      meaning: {
+        en: "Note 4 lists the annexures: A-1 house rent agreement; A-2 documents for the leave travel claim; A-3 loan agreement; A-4 documents for Chapter VIII-A and B deductions.",
+        hi: "नोट 4 में अनुलग्नक दिए हैं: A-1 मकान किराया समझौता; A-2 छुट्टी यात्रा दावे के दस्तावेज़; A-3 लोन समझौता; A-4 चैप्टर VIII-A और B की कटौतियों के दस्तावेज़।"
+      },
+      write: {
+        en: "Attach only the annexures for the claims you made, and label each one (A-1, A-2 ...). Ask your employer whether they want paper copies or uploads on their payroll system.",
+        hi: "सिर्फ़ उन्हीं दावों के अनुलग्नक लगाएँ जो आपने किए, और हर एक पर नाम लिखें (A-1, A-2 ...)। काग़ज़ की कॉपी देनी है या पेरोल सिस्टम पर अपलोड करनी है, नियोक्ता से पूछें।"
+      },
+      documents: {
+        en: ["A-1 House rent agreement", "A-2 Leave travel proofs", "A-3 Loan agreement", "A-4 Proofs for Chapter VIII deductions"],
+        hi: ["A-1 मकान किराया समझौता", "A-2 छुट्टी यात्रा के सबूत", "A-3 लोन समझौता", "A-4 चैप्टर VIII कटौतियों के सबूत"]
+      },
+      mistakes: {
+        en: ["Filling a claim but not attaching its proof", "Giving original documents instead of copies"],
+        hi: ["दावा भरना पर उसका सबूत न लगाना", "कॉपी की जगह असली दस्तावेज़ दे देना"]
+      }
+    },
+    {
+      label: { en: "Declaration: name, PAN, Place, Date, Signature of the employee, Name", hi: "घोषणा: नाम, PAN, स्थान, तारीख़, कर्मचारी के हस्ताक्षर, नाम" },
+      quick: { en: "Your name and PAN, place, date; sign yourself", hi: "अपना नाम और PAN, स्थान, तारीख़; ख़ुद साइन करें" },
+      meaning: {
+        en: "You certify that the information given above is complete and correct.",
+        hi: "आप प्रमाणित करते हैं कि ऊपर दी गई जानकारी पूरी और सही है।"
+      },
+      write: {
+        en: "After \"I,\" write your name, and after \"having Permanent Account Number\" your PAN, the same as in Part A. Write the place and date, sign, and write your name below the signature.",
+        hi: "\"I,\" के बाद अपना नाम, और \"having Permanent Account Number\" के बाद अपना PAN लिखें, भाग A जैसा ही। स्थान और तारीख़ लिखें, साइन करें, और साइन के नीचे अपना नाम लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["A different PAN here than in Part A", "Signing without checking the amounts and annexures"],
+        hi: ["यहाँ भाग A से अलग PAN लिखना", "रकम और अनुलग्नक जाँचे बिना साइन कर देना"]
+      }
+    }
+  ]
+});
+window.FORMS.push({
+  id: "railway-reservation",
+  verified: true,
+  source: {
+    title: "Indian Railways Reservation / Cancellation Requisition Form (T.1106/T), North Central Railway copy uploaded 22-11-2022",
+    url: "https://oldncr.indianrailways.gov.in/uploads/files/1669102598572-ReservationandCancellationform.pdf"
+  },
+  caution: {
+    en: "The newest official copy found online is a 2019 printing that North Central Railway put on its website in November 2022. Forms printed by different zones can look a little different, so use the form given free at your counter. Some boxes are now out of date: the senior citizen fare concession was withdrawn from 20 March 2020 and, as of 11 March 2026, the Ministry lists concessions only for Divyangjan, patients and students. Tatkal booking at counters is moving to OTP on the mobile number you give (phased since July 2025).",
+    hi: "ऑनलाइन मिली सबसे नई आधिकारिक कॉपी 2019 में छपा फॉर्म है, जिसे उत्तर मध्य रेलवे ने नवंबर 2022 में अपनी वेबसाइट पर डाला। अलग-अलग ज़ोन के छपे फॉर्म थोड़े अलग दिख सकते हैं, इसलिए काउंटर पर मुफ़्त मिलने वाला फॉर्म ही भरें। कुछ खाने अब पुराने हो चुके हैं: वरिष्ठ नागरिक किराया रियायत 20 मार्च 2020 से बंद है, और 11 मार्च 2026 तक मंत्रालय सिर्फ़ दिव्यांगजन, मरीज़ों और छात्रों की रियायत बताता है। काउंटर पर तत्काल बुकिंग में अब आपके दिए मोबाइल नंबर पर OTP आता है (जुलाई 2025 से धीरे-धीरे लागू)।"
+  },
+  lastChecked: "2026-12-06",
+
+  category: { en: "Government", hi: "सरकारी" },
+  name: { en: "Railway Reservation / Cancellation Form", hi: "रेलवे आरक्षण / रद्दीकरण फॉर्म" },
+  about: {
+    en: "This is the slip you fill at a railway reservation (PRS) counter to book a reserved ticket, or to cancel a ticket you bought at a counter. The Commercial Manual says the form must be given free at every reservation office; if it is not available, you may write the same details on plain paper. One form takes up to 6 passengers (the form says Tatkal is an exception; ask the counter for the Tatkal limit) and one person can give only one form at a time, except for onward and return journeys of the same group. Since 1 November 2024 you can book up to 60 days in advance, not counting the day of the journey. Tickets booked online (e-tickets) are cancelled online, not with this form.",
+    hi: "यह वह पर्ची है जो रेलवे आरक्षण (PRS) काउंटर पर रिज़र्व टिकट बुक करने के लिए, या काउंटर से लिया टिकट रद्द कराने के लिए भरी जाती है। कमर्शियल मैनुअल के अनुसार यह फॉर्म हर आरक्षण दफ़्तर पर मुफ़्त मिलना चाहिए; न मिले तो यही जानकारी सादे कागज़ पर लिखकर दे सकते हैं। एक फॉर्म में ज़्यादा से ज़्यादा 6 यात्री आते हैं (फॉर्म के अनुसार तत्काल इसका अपवाद है; तत्काल की सीमा काउंटर पर पूछें), और एक व्यक्ति एक बार में एक ही फॉर्म दे सकता है, सिवाय उसी ग्रुप की जाने और लौटने की यात्रा के। 1 नवंबर 2024 से यात्रा के दिन को छोड़कर 60 दिन पहले तक टिकट बुक कर सकते हैं। ऑनलाइन बुक हुए ई-टिकट ऑनलाइन ही रद्द होते हैं, इस फॉर्म से नहीं।"
+  },
+
+  fields: [
+    {
+      label: { en: "Doctor / Pregnant woman tick boxes (rows 1-2)", hi: "डॉक्टर / गर्भवती महिला वाले टिक खाने (पंक्ति 1-2)" },
+      quick: { en: "Tick only if true; pregnant women attach doctor's certificate", hi: "सही हो तभी टिक करें; गर्भवती महिला डॉक्टर का सर्टिफ़िकेट लगाएँ" },
+      meaning: {
+        en: "Row 1 asks if you are a medical practitioner, so the railway can ask for your help in an emergency. Row 2 is for a pregnant woman who wants a berth from the quota.",
+        hi: "पहली पंक्ति पूछती है कि क्या आप डॉक्टर हैं, ताकि आपात स्थिति में रेलवे आपसे मदद माँग सके। दूसरी पंक्ति उस गर्भवती महिला के लिए है जो कोटे से बर्थ चाहती है।"
+      },
+      write: {
+        en: "If you are a doctor, tick the box marked \"Dr.\". If a pregnant woman wants a berth in the quota, tick row 2 and give a certificate from a registered doctor, as the form says. Note 7 on the form says a pregnant woman can get a lower berth for herself on a first-come-first-served basis against the senior citizen quota. PIB (5 December 2025) says the lower-berth quota per coach is shared by senior citizens, women aged 45 and above, and pregnant women. Otherwise leave both boxes empty.",
+        hi: "अगर आप डॉक्टर हैं तो \"Dr.\" वाले खाने में टिक करें। अगर गर्भवती महिला कोटे से बर्थ चाहती है तो दूसरी पंक्ति में टिक करें और फॉर्म के अनुसार रजिस्टर्ड डॉक्टर का सर्टिफ़िकेट दें। फॉर्म के नोट 7 में लिखा है कि गर्भवती महिला को वरिष्ठ नागरिक कोटे में पहले आओ-पहले पाओ के आधार पर अपने लिए नीचे की बर्थ मिल सकती है। PIB (5 दिसंबर 2025) के अनुसार हर कोच का नीचे वाली बर्थ का कोटा वरिष्ठ नागरिकों, 45 साल या ज़्यादा की महिलाओं और गर्भवती महिलाओं का साझा है। बाक़ी हालात में दोनों खाने ख़ाली छोड़ें।"
+      },
+      documents: {
+        en: ["Pregnant woman: certificate from a registered doctor"],
+        hi: ["गर्भवती महिला: रजिस्टर्ड डॉक्टर का सर्टिफ़िकेट"]
+      },
+      mistakes: {
+        en: ["Ticking row 2 but not bringing the doctor's certificate", "Ticking the Dr. box when you are not a medical practitioner"],
+        hi: ["दूसरी पंक्ति में टिक करना पर डॉक्टर का सर्टिफ़िकेट न लाना", "डॉक्टर न होते हुए भी Dr. वाले खाने में टिक कर देना"]
+      }
+    },
+    {
+      label: { en: "Senior citizen concession and \"give up\" rows (rows 3-4)", hi: "वरिष्ठ नागरिक रियायत और \"छोड़ने\" वाली पंक्तियाँ (पंक्ति 3-4)" },
+      quick: { en: "Concession withdrawn since 20 March 2020; write No", hi: "20 मार्च 2020 से रियायत बंद है; No लिखें" },
+      meaning: {
+        en: "Row 3 asks if you want the senior citizen fare concession (Yes/No). Row 4 lets a senior citizen give up 50% or 100% of the concession amount.",
+        hi: "तीसरी पंक्ति पूछती है कि क्या आप वरिष्ठ नागरिक किराया रियायत चाहते हैं (Yes/No)। चौथी पंक्ति में वरिष्ठ नागरिक रियायत का 50% या 100% हिस्सा छोड़ सकते थे।"
+      },
+      write: {
+        en: "PIB (19 March 2020) says there is no senior citizen concession on reserved and unreserved tickets from 20 March 2020. PIB (11 March 2026) lists concessions continuing only for 4 categories of Divyangjan, 11 categories of patients and 8 categories of students, so senior citizens are not in that list. Write \"No\" in row 3 and leave row 4 empty, unless the counter clerk tells you the rule has changed. The automatic lower berth for senior citizens is a separate facility and still applies (see the berth choice field).",
+        hi: "PIB (19 मार्च 2020) के अनुसार 20 मार्च 2020 से रिज़र्व और अनरिज़र्व टिकटों पर वरिष्ठ नागरिक रियायत नहीं है। PIB (11 मार्च 2026) में सिर्फ़ 4 तरह के दिव्यांगजन, 11 तरह के मरीज़ों और 8 तरह के छात्रों की रियायत जारी बताई गई है, यानी वरिष्ठ नागरिक इस सूची में नहीं हैं। तीसरी पंक्ति में \"No\" लिखें और चौथी ख़ाली छोड़ें, जब तक काउंटर क्लर्क नियम बदलने की बात न बताए। वरिष्ठ नागरिकों को अपने-आप नीचे की बर्थ मिलने वाली सुविधा अलग है और अब भी लागू है (बर्थ पसंद वाला खाना देखें)।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing \"Yes\" and expecting a discount on the fare", "Thinking that writing No here means you lose the lower-berth preference"],
+        hi: ["\"Yes\" लिखकर किराए में छूट की उम्मीद करना", "यह सोचना कि यहाँ No लिखने से नीचे की बर्थ वाली प्राथमिकता चली जाएगी"]
+      },
+      changed: {
+        en: "Changed: the senior citizen concession was withdrawn from 00:00 hrs on 20 March 2020 (PIB, 19 March 2020). The form printed in 2019 still has these rows.",
+        hi: "बदलाव: वरिष्ठ नागरिक रियायत 20 मार्च 2020 को रात 12 बजे से बंद है (PIB, 19 मार्च 2020)। 2019 में छपे फॉर्म में ये पंक्तियाँ अब भी हैं।"
+      }
+    },
+    {
+      label: { en: "Upgradation, VIKALP and bedroll options (rows 5-7)", hi: "अपग्रेड, विकल्प (VIKALP) और बेडरोल वाले विकल्प (पंक्ति 5-7)" },
+      quick: { en: "Write Yes or No in each of the three boxes", hi: "तीनों खानों में Yes या No लिखें" },
+      meaning: {
+        en: "Row 5: do you want to be upgraded to a higher class free if seats are empty? Row 6: if your ticket is on the waiting list, do you agree to be shifted to another train under the VIKALP scheme? Row 7: in 3AC of a Garib Rath or Sleeper class of a Duronto, do you want a bedroll?",
+        hi: "पंक्ति 5: क्या सीट ख़ाली होने पर आप बिना अतिरिक्त पैसे ऊँची क्लास में अपग्रेड होना चाहते हैं? पंक्ति 6: अगर टिकट वेटिंग में है, तो क्या आप VIKALP योजना में दूसरी ट्रेन में शिफ़्ट होने को तैयार हैं? पंक्ति 7: गरीब रथ के 3AC या दुरंतो के स्लीपर में क्या आपको बेडरोल चाहिए?"
+      },
+      write: {
+        en: "Write Yes or No in each box. The form says that if you leave the upgrade box empty, full-fare passengers may be upgraded automatically, and note 6 says passengers on one ticket may not get seats together after upgrade. VIKALP is only for waiting-list tickets. The form does not give the bedroll charge; ask at the counter.",
+        hi: "हर खाने में Yes या No लिखें। फॉर्म के अनुसार अपग्रेड वाला खाना ख़ाली छोड़ें तो पूरा किराया देने वाले यात्री अपने-आप अपग्रेड हो सकते हैं, और नोट 6 कहता है कि अपग्रेड के बाद एक टिकट के यात्रियों को साथ में सीट न मिले, ऐसा हो सकता है। VIKALP सिर्फ़ वेटिंग टिकट के लिए है। बेडरोल का चार्ज फॉर्म में नहीं है; काउंटर पर पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the upgrade box empty when the family must sit together", "Saying Yes to VIKALP without being ready to travel by a different train"],
+        hi: ["परिवार को साथ बैठना ज़रूरी हो फिर भी अपग्रेड वाला खाना ख़ाली छोड़ देना", "दूसरी ट्रेन से जाने को तैयार न होते हुए भी VIKALP में Yes लिख देना"]
+      }
+    },
+    {
+      label: { en: "Train No. and Name, Date of journey, Class, No. of Berths/Seats", hi: "ट्रेन नंबर और नाम, यात्रा की तारीख़, क्लास, बर्थ/सीटों की संख्या" },
+      quick: { en: "Train number and name, date, class code, number of berths", hi: "ट्रेन नंबर व नाम, तारीख़, क्लास, बर्थ की संख्या" },
+      meaning: {
+        en: "The train you want, the date it leaves your boarding station, the class (for example Sleeper, 3AC, 2AC, Chair Car) and how many berths or seats you need.",
+        hi: "जिस ट्रेन से जाना है, बोर्डिंग स्टेशन से उसके चलने की तारीख़, क्लास (जैसे स्लीपर, 3AC, 2AC, चेयर कार) और कितनी बर्थ या सीट चाहिए।"
+      },
+      write: {
+        en: "Write the train number and its name, the journey date, the class and the number of berths. Advance booking opens 60 days before the journey, not counting the journey date (from 1 November 2024). The PIB release says some daytime trains such as the Taj Express and Gomti Express keep shorter limits. For cancellation, copy these details exactly from your ticket.",
+        hi: "ट्रेन नंबर और नाम, यात्रा की तारीख़, क्लास और बर्थ की संख्या लिखें। अग्रिम बुकिंग यात्रा की तारीख़ छोड़कर 60 दिन पहले खुलती है (1 नवंबर 2024 से)। PIB के अनुसार ताज एक्सप्रेस और गोमती एक्सप्रेस जैसी कुछ दिन की ट्रेनों में यह सीमा कम है। टिकट रद्द कराने के लिए ये जानकारी टिकट से हूबहू उतारें।"
+      },
+      documents: { en: ["For cancellation: the original counter ticket"], hi: ["रद्द कराने के लिए: काउंटर से मिला असली टिकट"] },
+      mistakes: {
+        en: ["Writing the date the train starts from its first station instead of the date it reaches your boarding station", "Trying to book more than 60 days ahead"],
+        hi: ["अपने बोर्डिंग स्टेशन की तारीख़ की जगह ट्रेन के पहले स्टेशन से चलने की तारीख़ लिखना", "60 दिन से ज़्यादा पहले बुक करने की कोशिश करना"]
+      },
+      changed: {
+        en: "Changed: the advance reservation period was cut from 120 days to 60 days (excluding the journey date) from 1 November 2024 (PIB, 17 October 2024). Tickets booked before that under the 120-day rule stayed valid.",
+        hi: "बदलाव: 1 नवंबर 2024 से अग्रिम आरक्षण अवधि 120 दिन से घटाकर 60 दिन (यात्रा का दिन छोड़कर) कर दी गई (PIB, 17 अक्टूबर 2024)। उससे पहले 120 दिन वाले नियम से बुक हुए टिकट मान्य रहे।"
+      }
+    },
+    {
+      label: { en: "Station from, to, Boarding at, Reservation upto", hi: "स्टेशन से, तक, बोर्डिंग स्टेशन, आरक्षण कहाँ तक" },
+      quick: { en: "Journey start and end stations, boarding station, reservation end", hi: "कहाँ से कहाँ, कहाँ से चढ़ेंगे, आरक्षण कहाँ तक" },
+      meaning: {
+        en: "\"Station from\" and \"to\" are the start and end of your ticket. \"Boarding at\" is where you will actually get on, if it is different. \"Reservation upto\" is the station up to which you want the berth.",
+        hi: "\"स्टेशन से\" और \"तक\" आपके टिकट की शुरुआत और अंत हैं। \"बोर्डिंग\" वह स्टेशन है जहाँ आप सच में चढ़ेंगे, अगर वह अलग हो। \"आरक्षण कहाँ तक\" वह स्टेशन है जहाँ तक आपको बर्थ चाहिए।"
+      },
+      write: {
+        en: "Write the full station names. If you board at the starting station and need the berth till the end, write the same names again in \"Boarding at\" and \"Reservation upto\".",
+        hi: "स्टेशनों के पूरे नाम लिखें। अगर आप शुरुआती स्टेशन से ही चढ़ रहे हैं और आख़िर तक बर्थ चाहिए, तो \"बोर्डिंग\" और \"आरक्षण कहाँ तक\" में वही नाम दोबारा लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving \"Boarding at\" empty when you will board at a later station", "Mixing up two stations with similar names in the same city"],
+        hi: ["आगे के किसी स्टेशन से चढ़ना हो फिर भी \"बोर्डिंग\" ख़ाली छोड़ना", "एक ही शहर के मिलते-जुलते नाम वाले दो स्टेशनों में गड़बड़ करना"]
+      }
+    },
+    {
+      label: { en: "Mobile No. of passenger travelling", hi: "यात्रा करने वाले यात्री का मोबाइल नंबर" },
+      quick: { en: "A working mobile number of one passenger", hi: "किसी एक यात्री का चालू मोबाइल नंबर" },
+      meaning: {
+        en: "The form says this number is used to send PNR status updates by SMS. For Tatkal at counters, the OTP is also sent to the mobile number you give.",
+        hi: "फॉर्म के अनुसार इस नंबर पर SMS से PNR की स्थिति भेजी जाती है। काउंटर पर तत्काल बुकिंग में OTP भी आपके दिए मोबाइल नंबर पर आता है।"
+      },
+      write: {
+        en: "Write the 10-digit mobile number of a passenger who is travelling, and keep that phone with you at the counter. PIB (11 June 2025) said Tatkal tickets booked at PRS counters need an OTP sent to the mobile number given at booking, from 15 July 2025. PIB (11 December 2025) says this counter OTP is being introduced in phases and was in 211 trains as on 4 December 2025.",
+        hi: "यात्रा करने वाले किसी यात्री का 10 अंकों का मोबाइल नंबर लिखें, और वह फ़ोन काउंटर पर साथ रखें। PIB (11 जून 2025) के अनुसार 15 जुलाई 2025 से PRS काउंटर पर तत्काल टिकट के लिए बुकिंग के समय दिए मोबाइल नंबर पर OTP ज़रूरी है। PIB (11 दिसंबर 2025) के अनुसार काउंटर वाला OTP धीरे-धीरे लागू हो रहा है और 4 दिसंबर 2025 तक 211 ट्रेनों में था।"
+      },
+      documents: { en: ["Your mobile phone (for Tatkal OTP)"], hi: ["आपका मोबाइल फ़ोन (तत्काल OTP के लिए)"] },
+      mistakes: {
+        en: ["Giving a number whose phone is not with you at the counter", "Giving a wrong or switched-off number and missing the OTP"],
+        hi: ["ऐसा नंबर देना जिसका फ़ोन काउंटर पर साथ न हो", "ग़लत या बंद नंबर देकर OTP न मिल पाना"]
+      },
+      changed: {
+        en: "Changed: OTP on the mobile number is required for Tatkal bookings at PRS counters, announced from 15 July 2025 (PIB, 11 June 2025) and rolled out in phases (211 trains as on 4 December 2025).",
+        hi: "बदलाव: PRS काउंटर पर तत्काल बुकिंग के लिए मोबाइल नंबर पर OTP ज़रूरी है; इसकी घोषणा 15 जुलाई 2025 से हुई (PIB, 11 जून 2025) और यह चरणों में लागू हुआ (4 दिसंबर 2025 तक 211 ट्रेनें)।"
+      }
+    },
+    {
+      label: { en: "Passenger table: Name, Nationality, Gender, Age", hi: "यात्री तालिका: नाम, राष्ट्रीयता, लिंग, उम्र" },
+      quick: { en: "Each passenger's name in CAPITALS, nationality, M/F/T, age", hi: "हर यात्री का नाम बड़े अक्षरों में, राष्ट्रीयता, M/F/T, उम्र" },
+      meaning: {
+        en: "One row per passenger, up to 6 rows. Name in block letters, not more than 15 letters. Gender is M (male), F (female) or T (transgender).",
+        hi: "हर यात्री के लिए एक पंक्ति, ज़्यादा से ज़्यादा 6। नाम बड़े अक्षरों में, 15 अक्षरों से ज़्यादा नहीं। लिंग M (पुरुष), F (महिला) या T (ट्रांसजेंडर)।"
+      },
+      write: {
+        en: "Write each name as on the identity proof that passenger will carry, shortened to 15 letters if needed (for example initials for the middle name). Write nationality (for example Indian), gender and age in years. During the journey one of the passengers must show one of the prescribed identity proofs in original (note 8). For a cancellation, write only the passengers whose berths you want to cancel.",
+        hi: "हर नाम वैसा लिखें जैसा उस यात्री के साथ रहने वाले पहचान पत्र पर है, ज़रूरत हो तो 15 अक्षरों में छोटा करें (जैसे बीच के नाम का पहला अक्षर)। राष्ट्रीयता (जैसे Indian), लिंग और उम्र सालों में लिखें। यात्रा में किसी एक यात्री को तय पहचान पत्रों में से एक असली दिखाना होता है (नोट 8)। टिकट रद्द कराते समय सिर्फ़ उन्हीं यात्रियों के नाम लिखें जिनकी बर्थ रद्द करनी है।"
+      },
+      documents: {
+        en: ["During travel: one original identity proof (Eastern Railway lists examples such as Aadhaar, PAN card, Voter ID, Driving Licence, Passport)"],
+        hi: ["यात्रा में: एक असली पहचान पत्र (पूर्व रेलवे जैसे उदाहरण देता है: आधार, पैन कार्ड, वोटर आईडी, ड्राइविंग लाइसेंस, पासपोर्ट)"]
+      },
+      mistakes: {
+        en: ["Names longer than 15 letters, which get cut off", "Writing a nickname that does not match any ID", "More than 6 passengers on one form"],
+        hi: ["15 से ज़्यादा अक्षरों वाले नाम, जो कट जाते हैं", "ऐसा घरेलू नाम लिखना जो किसी पहचान पत्र से न मिले", "एक फॉर्म में 6 से ज़्यादा यात्री"]
+      }
+    },
+    {
+      label: { en: "Concessional Travel Authority No.", hi: "रियायत यात्रा प्राधिकार संख्या" },
+      quick: { en: "Concession certificate/card number, only if claiming a concession", hi: "रियायत ले रहे हों तभी सर्टिफ़िकेट/कार्ड नंबर" },
+      meaning: {
+        en: "If a passenger is travelling on a concession (for example a Divyangjan, patient or student concession), the number of the concession certificate, card or authority goes here.",
+        hi: "अगर कोई यात्री रियायत पर जा रहा है (जैसे दिव्यांगजन, मरीज़ या छात्र रियायत), तो उसके रियायत सर्टिफ़िकेट, कार्ड या प्राधिकार का नंबर यहाँ लिखें।"
+      },
+      write: {
+        en: "Leave it empty if no concession is claimed. The General Rules for Concession say a concession is given only on production of the required certificate, only one concession is allowed at a time, and concessions are given only across the counter. Which certificate is needed depends on the category, so ask at the counter.",
+        hi: "रियायत न लेनी हो तो ख़ाली छोड़ें। रियायत के सामान्य नियमों के अनुसार रियायत सिर्फ़ ज़रूरी सर्टिफ़िकेट दिखाने पर मिलती है, एक समय में एक ही रियायत मिलती है, और रियायत सिर्फ़ काउंटर पर दी जाती है। कौन-सा सर्टिफ़िकेट चाहिए, यह श्रेणी पर निर्भर है, इसलिए काउंटर पर पूछें।"
+      },
+      documents: {
+        en: ["Original concession certificate or card for that passenger"],
+        hi: ["उस यात्री का असली रियायत सर्टिफ़िकेट या कार्ड"]
+      },
+      mistakes: {
+        en: ["Writing a number but not bringing the certificate", "Claiming two concessions for one passenger"],
+        hi: ["नंबर लिख देना पर सर्टिफ़िकेट साथ न लाना", "एक यात्री के लिए दो रियायतें माँगना"]
+      }
+    },
+    {
+      label: { en: "Choice of berth (LB/UB) and NOSB for children", hi: "बर्थ की पसंद (LB/UB) और बच्चों के लिए NOSB" },
+      quick: { en: "LB or UB if wanted; NOSB if child 5-11 needs no berth", hi: "चाहें तो LB या UB; 5-11 साल के बच्चे को बर्थ न चाहिए तो NOSB" },
+      meaning: {
+        en: "Your preferred berth, for example LB (lower), UB (upper). For a child aged 5 years and under 12 who does not need a separate berth, write NOSB (no seat/berth).",
+        hi: "आपकी पसंद की बर्थ, जैसे LB (नीचे), UB (ऊपर)। 5 साल या उससे बड़े और 12 साल से छोटे बच्चे को अलग बर्थ न चाहिए तो NOSB (सीट/बर्थ नहीं) लिखें।"
+      },
+      write: {
+        en: "Write your choice, if any. Note 5 says the choice of berth depends on availability. PIB (5 December 2025 and 11 March 2026) says senior citizens and women aged 45 and above get a lower berth automatically, even if no choice is given, subject to availability. If you want a full berth for a child of 5 to 11, leave NOSB out; ask the counter about the fare difference.",
+        hi: "कोई पसंद हो तो लिखें। नोट 5 के अनुसार बर्थ मिलना उपलब्धता पर निर्भर है। PIB (5 दिसंबर 2025 और 11 मार्च 2026) के अनुसार वरिष्ठ नागरिकों और 45 साल या ज़्यादा उम्र की महिलाओं को, पसंद न लिखने पर भी, उपलब्ध हो तो अपने-आप नीचे की बर्थ मिलती है। 5 से 11 साल के बच्चे के लिए पूरी बर्थ चाहिए तो NOSB न लिखें; किराए का फ़र्क़ काउंटर पर पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing NOSB for a child who is 12 or older", "Expecting the chosen berth to be guaranteed"],
+        hi: ["12 साल या बड़े बच्चे के लिए NOSB लिख देना", "यह मान लेना कि पसंद की बर्थ पक्की मिलेगी"]
+      }
+    },
+    {
+      label: { en: "Meal option (Rajdhani / Shatabdi / Duronto)", hi: "खाने का विकल्प (राजधानी / शताब्दी / दुरंतो)" },
+      quick: { en: "Only these trains: tick Yes/No, then Veg or Non-Veg", hi: "सिर्फ़ इन ट्रेनों में: Yes/No, फिर वेज या नॉन-वेज" },
+      meaning: {
+        en: "In Rajdhani, Shatabdi and Duronto trains you can say whether you want to take the meal, and if yes, veg or non-veg.",
+        hi: "राजधानी, शताब्दी और दुरंतो ट्रेनों में आप बता सकते हैं कि खाना लेना है या नहीं, और लेना है तो वेज या नॉन-वेज।"
+      },
+      write: {
+        en: "For each passenger, tick Yes or No; if Yes, mark Veg or Non-Veg. Leave it empty for other trains. The form does not say how the fare changes if you say No; ask at the counter.",
+        hi: "हर यात्री के लिए Yes या No टिक करें; Yes हो तो Veg या Non-Veg चुनें। बाक़ी ट्रेनों में ख़ाली छोड़ें। No कहने पर किराया कितना बदलेगा, यह फॉर्म में नहीं है; काउंटर पर पूछें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Filling it for an ordinary Mail/Express train", "Ticking Yes but not choosing Veg or Non-Veg"],
+        hi: ["साधारण मेल/एक्सप्रेस ट्रेन के लिए भर देना", "Yes टिक करना पर वेज या नॉन-वेज न चुनना"]
+      }
+    },
+    {
+      label: { en: "Children below 5 years (no ticket issued)", hi: "5 साल से छोटे बच्चे (जिनका टिकट नहीं बनता)" },
+      quick: { en: "Name, gender and age of children under 5", hi: "5 साल से छोटे बच्चों का नाम, लिंग, उम्र" },
+      meaning: {
+        en: "A separate small table for children below 5 years travelling with you, for whom a ticket is not issued.",
+        hi: "आपके साथ जाने वाले 5 साल से छोटे बच्चों के लिए अलग छोटी तालिका, जिनका टिकट नहीं बनता।"
+      },
+      write: {
+        en: "Write each child's name in block letters (up to 15 letters), gender (M/F/T) and age. Do not put these children in the main passenger table.",
+        hi: "हर बच्चे का नाम बड़े अक्षरों में (15 अक्षरों तक), लिंग (M/F/T) और उम्र लिखें। इन बच्चों को ऊपर वाली यात्री तालिका में न लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing a child under 5 in the main table, which counts them as a passenger", "Not mentioning small children at all"],
+        hi: ["5 साल से छोटे बच्चे को ऊपर वाली तालिका में लिखना, जिससे वह यात्री गिना जाता है", "छोटे बच्चों का ज़िक्र ही न करना"]
+      }
+    },
+    {
+      label: { en: "Onward/Return journey details", hi: "आगे की / वापसी यात्रा का ब्योरा" },
+      quick: { en: "Only if booking a return trip for the same group", hi: "उसी ग्रुप की वापसी यात्रा भी बुक करनी हो तभी" },
+      meaning: {
+        en: "Train number and name, date, class and stations for a second (onward or return) journey of the same passengers.",
+        hi: "उन्हीं यात्रियों की दूसरी (आगे की या वापसी) यात्रा के लिए ट्रेन नंबर व नाम, तारीख़, क्लास और स्टेशन।"
+      },
+      write: {
+        en: "Fill it only if the same party wants the second journey on this form; note 2 allows this exception. The 60-day limit applies to this journey too. Otherwise leave it empty.",
+        hi: "तभी भरें जब उसी ग्रुप की दूसरी यात्रा भी इसी फॉर्म से बुक करनी हो; नोट 2 में यह छूट दी गई है। 60 दिन वाली सीमा इस यात्रा पर भी लागू है। वरना ख़ाली छोड़ें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Using it for different passengers", "Return date more than 60 days away"],
+        hi: ["दूसरे यात्रियों के लिए इसका इस्तेमाल करना", "वापसी की तारीख़ 60 दिन से आगे की होना"]
+      }
+    },
+    {
+      label: { en: "Name of the applicant and Full Address", hi: "आवेदक का नाम और पूरा पता" },
+      quick: { en: "Name and full address of the person filling the form", hi: "फॉर्म भरने वाले का नाम और पूरा पता" },
+      meaning: {
+        en: "The person who gives the form at the counter, who may be one of the passengers or someone booking for them.",
+        hi: "वह व्यक्ति जो काउंटर पर फॉर्म दे रहा है; वह कोई यात्री भी हो सकता है या उनके लिए बुक करने वाला कोई और।"
+      },
+      write: {
+        en: "Write your name and full postal address with PIN code.",
+        hi: "अपना नाम और पिन कोड के साथ पूरा डाक पता लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the address incomplete"],
+        hi: ["पता अधूरा छोड़ देना"]
+      }
+    },
+    {
+      label: { en: "Aadhaar No. (Optional) and Telephone/Mobile", hi: "आधार नंबर (वैकल्पिक) और टेलीफ़ोन/मोबाइल" },
+      quick: { en: "Aadhaar is optional; give your phone number", hi: "आधार वैकल्पिक है; अपना फ़ोन नंबर दें" },
+      meaning: {
+        en: "The form marks the Aadhaar number as optional. The telephone/mobile here is the applicant's, \"if any\".",
+        hi: "फॉर्म पर आधार नंबर वैकल्पिक लिखा है। यहाँ का टेलीफ़ोन/मोबाइल आवेदक का है, \"अगर हो\"।"
+      },
+      write: {
+        en: "You may leave Aadhaar empty. The 2025 Aadhaar rules announced by PIB are for online booking on the IRCTC website and app (Tatkal from 1 July 2025; the first 15 minutes of general reservation from 1 October 2025). PIB (15 September 2025) says there is no change in timings for general reserved tickets at PRS counters. Write your phone number.",
+        hi: "आधार ख़ाली छोड़ सकते हैं। PIB के बताए 2025 के आधार नियम IRCTC वेबसाइट और ऐप पर ऑनलाइन बुकिंग के लिए हैं (तत्काल के लिए 1 जुलाई 2025 से; सामान्य आरक्षण के पहले 15 मिनट के लिए 1 अक्टूबर 2025 से)। PIB (15 सितंबर 2025) के अनुसार PRS काउंटर पर सामान्य रिज़र्व टिकट के समय में कोई बदलाव नहीं है। अपना फ़ोन नंबर लिखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Thinking the counter will refuse the form without Aadhaar", "Mixing up the online Aadhaar rule with counter booking"],
+        hi: ["यह सोचना कि आधार के बिना काउंटर फॉर्म नहीं लेगा", "ऑनलाइन वाले आधार नियम को काउंटर बुकिंग से जोड़ देना"]
+      },
+      changed: {
+        en: "Changed in 2025 (online only): Aadhaar-authenticated users only for Tatkal on IRCTC from 1 July 2025 (PIB, 11 June 2025), and for the first 15 minutes of general reservation on IRCTC from 1 October 2025 (PIB, 15 September 2025).",
+        hi: "2025 का बदलाव (सिर्फ़ ऑनलाइन): IRCTC पर तत्काल 1 जुलाई 2025 से सिर्फ़ आधार-सत्यापित यूज़र (PIB, 11 जून 2025), और IRCTC पर सामान्य आरक्षण के पहले 15 मिनट 1 अक्टूबर 2025 से सिर्फ़ आधार-सत्यापित यूज़र (PIB, 15 सितंबर 2025)।"
+      }
+    },
+    {
+      label: { en: "Signature of the Applicant/Representative, Date, Time", hi: "आवेदक/प्रतिनिधि के हस्ताक्षर, तारीख़, समय" },
+      quick: { en: "Sign, and write today's date and time", hi: "हस्ताक्षर करें, आज की तारीख़ और समय लिखें" },
+      meaning: {
+        en: "Your signature, and the date and time you give the form.",
+        hi: "आपके हस्ताक्षर, और फॉर्म देने की तारीख़ व समय।"
+      },
+      write: {
+        en: "Sign and write the date and time. Before leaving the window, check your ticket and the balance money (note 3). A form not properly filled or not readable will not be accepted (note 4).",
+        hi: "हस्ताक्षर करें और तारीख़ व समय लिखें। खिड़की छोड़ने से पहले टिकट और बचे पैसे जाँच लें (नोट 3)। ठीक से न भरा या न पढ़ा जाने वाला फॉर्म नहीं लिया जाएगा (नोट 4)।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the counter without checking names, date and class on the ticket", "Unreadable handwriting"],
+        hi: ["टिकट पर नाम, तारीख़ और क्लास जाँचे बिना काउंटर से चले जाना", "न पढ़ी जाने वाली लिखावट"]
+      }
+    },
+    {
+      label: { en: "For Official Use Only", hi: "केवल कार्यालय उपयोग के लिए" },
+      quick: { en: "Leave blank; the reservation clerk fills it", hi: "ख़ाली छोड़ें; आरक्षण क्लर्क भरेगा" },
+      meaning: {
+        en: "The clerk writes the requisition serial number, PNR, berth/seat number and amount collected, and signs.",
+        hi: "क्लर्क यहाँ फॉर्म का क्रमांक, PNR, बर्थ/सीट नंबर और ली गई रक़म लिखकर हस्ताक्षर करता है।"
+      },
+      write: {
+        en: "Do not write here. The Commercial Manual says the clerk numbers each requisition form serially.",
+        hi: "यहाँ कुछ न लिखें। कमर्शियल मैनुअल के अनुसार क्लर्क हर फॉर्म पर क्रमांक डालता है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Writing your own PNR or amount in this part"],
+        hi: ["इस हिस्से में ख़ुद PNR या रक़म लिख देना"]
+      }
+    }
+  ]
+});

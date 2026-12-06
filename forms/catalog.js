@@ -58,7 +58,10 @@ window.CATALOG = {
   "kisan-credit-card":        { icon: "card",        short: { en: "Kisan Credit Card",     hi: "किसान क्रेडिट कार्ड" } },
   "railway-student-concession": { icon: "cap",       short: { en: "Rail student concession", hi: "रेल छात्र रियायत" } },
   "nps-registration":         { icon: "rupee",       short: { en: "NPS pension account",   hi: "एनपीएस पेंशन खाता" } },
-  "rti-application":          { icon: "certificate", short: { en: "RTI application",       hi: "आरटीआई आवेदन" } }
+  "rti-application":          { icon: "certificate", short: { en: "RTI application",       hi: "आरटीआई आवेदन" } },
+  "us-visa-ds160":            { icon: "globe",       short: { en: "US visa (DS-160)",      hi: "अमेरिका वीज़ा (DS-160)" } },
+  "form-124":                 { icon: "briefcase",   short: { en: "Form 124 (old 12BB)",   hi: "फॉर्म 124 (पुराना 12BB)" } },
+  "railway-reservation":      { icon: "card",        short: { en: "Train ticket slip",     hi: "रेल आरक्षण फॉर्म" } }
 };
 
 // Filter chips on the home page. A chip can cover more than one form category.
@@ -77,9 +80,9 @@ window.LIFE = [
   { icon: "cake",      title: { en: "I just turned 18",              hi: "मेरी उम्र 18 साल हो गई" },
     forms: ["voter-id-form-6", "pan-application", "aadhaar-update", "learner-licence", "sbi-account-opening"] },
   { icon: "cap",       title: { en: "Going to college",              hi: "कॉलेज में दाख़िला" },
-    forms: ["nsp-scholarship", "pm-vidyalaxmi-loan", "ugc-anti-ragging", "uk-income-certificate", "uk-caste-certificate", "uk-ews-certificate", "uk-domicile-certificate", "uk-tenant-verification", "railway-student-concession"] },
+    forms: ["nsp-scholarship", "pm-vidyalaxmi-loan", "ugc-anti-ragging", "uk-income-certificate", "uk-caste-certificate", "uk-ews-certificate", "uk-domicile-certificate", "uk-tenant-verification", "railway-student-concession", "railway-reservation"] },
   { icon: "briefcase", title: { en: "Starting my first job",         hi: "पहली नौकरी की शुरुआत" },
-    forms: ["epf-form-11", "pan-application", "sbi-account-opening", "bank-nomination-da1", "atal-pension-yojana", "nps-registration"] },
+    forms: ["epf-form-11", "pan-application", "sbi-account-opening", "bank-nomination-da1", "atal-pension-yojana", "nps-registration", "form-124"] },
   { icon: "exit",      title: { en: "Leaving or changing a job",     hi: "नौकरी छोड़ना या बदलना" },
     forms: ["epf-composite-claim", "epf-form-11", "form-15g", "scss-account"] },
   { icon: "heart",     title: { en: "Getting married",               hi: "शादी" },
@@ -93,7 +96,7 @@ window.LIFE = [
   { icon: "car",       title: { en: "Driving, buying or selling a vehicle", hi: "गाड़ी चलाना, खरीदना या बेचना" },
     forms: ["learner-licence", "driving-licence", "vehicle-transfer"] },
   { icon: "globe",     title: { en: "Going abroad to study or work", hi: "पढ़ाई या नौकरी के लिए विदेश जाना" },
-    forms: ["passport-fresh", "passport-reissue", "police-clearance-certificate", "schengen-visa", "canada-visitor-visa", "form-a2-lrs", "nri-account"] },
+    forms: ["passport-fresh", "passport-reissue", "police-clearance-certificate", "schengen-visa", "canada-visitor-visa", "us-visa-ds160", "form-a2-lrs", "nri-account"] },
   { icon: "rupee",     title: { en: "Saving money and bank work",    hi: "बचत और बैंक के काम" },
     forms: ["fill-cheque", "sbi-cheque-book", "sbi-neft-rtgs", "sbi-kyc-update", "post-office-savings", "ppf-account", "sukanya-samriddhi", "atal-pension-yojana", "pmsby", "pmjjby", "sbi-account-closure", "scss-account", "kisan-credit-card", "nps-registration", "form-15g"] }
 ];
