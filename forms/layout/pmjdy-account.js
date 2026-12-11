@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["pmjdy-account"] = {
-  pages: ["forms/img/pmjdy-account-1.jpg"],
+  pages: ["forms/img/pmjdy-account-1.webp"],
   spots: [
     [{ page: 0, x: 3.3, y: 13.6, w: 92.7, h: 13.6 }],   // Branch and location details
     [{ page: 0, x: 71.9, y: 3.6, w: 17.0, h: 9.1 }],   // Photograph

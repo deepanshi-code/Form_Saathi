@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["epf-composite-claim"] = {
-  pages: ["forms/img/epf-composite-claim-1.jpg"],
+  pages: ["forms/img/epf-composite-claim-1.webp"],
   spots: [
     [{ page: 0, x: 4.97, y: 18.9, w: 90.02, h: 2.94 }],   // Claim applied for (1)
     [{ page: 0, x: 4.97, y: 21.88, w: 90.02, h: 2.14 }],   // Name of the member (2)

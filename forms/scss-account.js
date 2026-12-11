@@ -5,7 +5,7 @@
 //    of proof of age" and page 2 has the "MIS/SCSS" declaration:
 //    https://www.indiapost.gov.in/api/documents/file/100a9s52rrrl01hcp05npx04p3a01eko0s5lh3hhl73a0qr09vcx3ifwm05mh2
 //    (indiapost.gov.in refused automated downloads on 03-12-2026 with "406 Not Acceptable", so the form was checked
-//    against the page images already rendered from that PDF for this site: forms/img/sukanya-samriddhi-1.jpg and -2.jpg)
+//    against the page images already rendered from that PDF for this site: forms/img/sukanya-samriddhi-1.webp and -2.webp)
 //  - Ministry of Finance (DEA) notification G.S.R. 916(E) dated 12-12-2019, the Senior Citizens' Savings Scheme, 2019,
 //    with its Form-1 (Gazette copy hosted on thc.nic.in:
 //    https://thc.nic.in/Central%20Governmental%20Schemes/Senior%20Citizens%E2%80%99%20Savings%20Scheme,2019.pdf)

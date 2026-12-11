@@ -3,7 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only this site's own scripts may run. connect-src also allows the optional AI worker (*.workers.dev, see worker/README.md). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://*.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://deepanshi-code.github.io/Form_Saathi/">
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1F2A6B">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Form Saathi</title>
   <meta name="description" content="Understand Indian official forms field by field, in simple English and Hindi.">
   <!-- Preview shown when the link is shared (WhatsApp, Facebook, LinkedIn) -->
@@ -17,8 +26,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Noto Sans for English and Hindi, as on the national portal -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261206-4">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261211-1">
 </head>
 <body>
   <a class="skip-link" href="#main" id="skip-link" data-text="skip"></a>
@@ -136,7 +145,7 @@
             <a class="mock" href="#form/pan-application" id="mock">
               <span class="mock-bar"><i></i><i></i><i></i><b id="mock-title"></b></span>
               <span class="mock-sheet"><span class="mock-inner" id="mock-inner">
-                <img src="forms/img/pan-application-1.jpg" alt="" decoding="async" id="mock-img">
+                <img src="forms/img/pan-application-1.webp" alt="" decoding="async" id="mock-img">
                 <span class="mock-spot" id="mock-spot"></span>
               </span></span>
               <span class="mock-steps" id="mock-steps"></span>
@@ -261,14 +270,14 @@
     <p class="wrap photo-credit">Banner photo: <a href="https://commons.wikimedia.org/wiki/File:India_Gate,_New_Delhi_by_Shagil_Kannur_6.jpg" target="_blank" rel="noopener">India Gate, New Delhi</a> by Shagil Kannur, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (resized, with a light overlay).</p>
   </footer>
 
-  <!-- All form guides in one file (built by tools/build-data.mjs from forms/*.js), then the catalog and the app -->
-  <script src="forms/bundle.js?v=20261206-4"></script>
-  <script src="forms/catalog.js?v=20261206-4"></script>
-  <script src="forms/layout.js?v=20261206-4"></script>
-  <script src="app.js?v=20261206-4"></script>
+  <!-- A summary of all form guides (built by tools/build-data.mjs; each full guide is in data/<id>.json), then the catalog and the app. "defer" keeps their order and lets the page show first. -->
+  <script src="forms/bundle.js?v=20261211-1" defer></script>
+  <script src="forms/catalog.js?v=20261211-1" defer></script>
+  <script src="forms/layout.js?v=20261211-1" defer></script>
+  <script src="app.js?v=20261211-1" defer></script>
   <!-- config.js switches on the optional AI answers (see worker/README.md) -->
-  <script src="config.js?v=20261206-4"></script>
-  <script src="search.js?v=20261206-4"></script>
-  <script src="assistant.js?v=20261206-4"></script>
+  <script src="config.js?v=20261211-1" defer></script>
+  <script src="search.js?v=20261211-1" defer></script>
+  <script src="assistant.js?v=20261211-1" defer></script>
 </body>
 </html>

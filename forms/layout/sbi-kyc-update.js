@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["sbi-kyc-update"] = {
-  pages: ["forms/img/sbi-kyc-update-1.jpg", "forms/img/sbi-kyc-update-2.jpg", "forms/img/sbi-kyc-update-3.jpg"],
+  pages: ["forms/img/sbi-kyc-update-1.webp", "forms/img/sbi-kyc-update-2.webp", "forms/img/sbi-kyc-update-3.webp"],
   spots: [
     [{ page: 0, x: 3.5, y: 6.95, w: 92.6, h: 13.2 }],   // Date, branch, customer ID, account no., application type, account type, CKYC no.
     [{ page: 0, x: 3.5, y: 22.2, w: 92.6, h: 6.1 }],   // 1. Name, 2. Maiden name

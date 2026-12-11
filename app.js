@@ -21,6 +21,10 @@ const UI = {
     hintEmail: "Check: this doesn't look like an email address (name@example.com).",
     offline: "You are offline. Forms you opened before still work.",
     online: "Back online.",
+    loading: "Opening the guide…",
+    loadFailed: "This guide could not be loaded. Check your internet connection and try again.",
+    retry: "Try again",
+    backHome: "Back to all forms",
     tagline: "Fill any form the right way",
     accent: "without fear, without mistakes",
     eyebrow: "Free · English & हिंदी · Checked against official sources",
@@ -114,7 +118,7 @@ const UI = {
     footerProject: "Project",
     footerSource: "Source code on GitHub",
     footerTesting: "User testing plan",
-    disclaimer: "Form Saathi explains forms in simple words. It is not an official service. The bank or office has the final word."
+    disclaimer: "Form Saathi explains forms in simple words. It is not an official service. The bank or office has the final word. Privacy: no accounts and no tracking; answers you type stay only in this browser on your device. If you use the microphone, your browser's own speech service turns speech into text."
   },
   hi: {
     topbar: "स्वतंत्र गाइड · यह सरकारी वेबसाइट नहीं है",
@@ -137,6 +141,10 @@ const UI = {
     hintEmail: "जाँचें: यह ईमेल पता जैसा नहीं लगता (name@example.com)।",
     offline: "आप ऑफ़लाइन हैं। पहले खोले गए फॉर्म अब भी चलेंगे।",
     online: "इंटरनेट वापस आ गया।",
+    loading: "गाइड खुल रही है…",
+    loadFailed: "यह गाइड खुल नहीं पाई। इंटरनेट देखें और फिर से कोशिश करें।",
+    retry: "फिर से कोशिश करें",
+    backHome: "सभी फॉर्म पर वापस",
     tagline: "कोई भी फॉर्म सही तरीके से भरें",
     accent: "बिना डर, बिना गलती",
     eyebrow: "मुफ़्त · हिंदी और English · आधिकारिक स्रोतों से जाँचा गया",
@@ -230,7 +238,7 @@ const UI = {
     footerProject: "प्रोजेक्ट",
     footerSource: "GitHub पर सोर्स कोड",
     footerTesting: "यूज़र टेस्टिंग योजना",
-    disclaimer: "फॉर्म साथी फॉर्म को आसान शब्दों में समझाता है। यह कोई सरकारी/आधिकारिक सेवा नहीं है। अंतिम निर्णय बैंक या दफ़्तर का होता है।"
+    disclaimer: "फॉर्म साथी फॉर्म को आसान शब्दों में समझाता है। यह कोई सरकारी/आधिकारिक सेवा नहीं है। अंतिम निर्णय बैंक या दफ़्तर का होता है। निजता: कोई अकाउंट या ट्रैकिंग नहीं; आप जो जवाब लिखते हैं, वे सिर्फ़ आपके इसी ब्राउज़र में रहते हैं। माइक इस्तेमाल करने पर आपके ब्राउज़र की अपनी स्पीच सेवा बोली को लिखाई में बदलती है।"
   }
 };
 
@@ -1350,6 +1358,36 @@ function renderForm(form) {
   applyView(form);
 }
 
+// Full guide text (what to write, common mistakes) lives in data/<id>.json; forms/bundle.js
+// has only a summary. The same "?v=" as the bundle keeps both from the same release.
+const DATA_VERSION = (document.querySelector('script[src*="forms/bundle.js"]')?.src.split("?v=")[1]) || "";
+const fullGuideRequests = {};
+function loadFullGuide(form) {
+  if (!fullGuideRequests[form.id]) {
+    fullGuideRequests[form.id] = fetch(`data/${form.id}.json?v=${DATA_VERSION}`)
+      .then(res => { if (!res.ok) throw new Error(res.status); return res.json(); })
+      .then(full => { Object.assign(form, full); delete form.lite; })
+      .catch(err => { delete fullGuideRequests[form.id]; throw err; });
+  }
+  return fullGuideRequests[form.id];
+}
+function showFormLoading(failed) {
+  ["breadcrumb", "form-tools", "form-panel", "view-switch", "field-list"].forEach(id => $(id).replaceChildren());
+  $("guide-view").hidden = true;
+  const box = el("div", "form-loading");
+  box.setAttribute("role", "status");
+  box.append(el("p", null, failed ? UI[lang].loadFailed : UI[lang].loading));
+  if (failed) {
+    const retry = el("button", "form-loading-retry", UI[lang].retry);
+    retry.type = "button";
+    retry.addEventListener("click", route);
+    const back = el("a", null, UI[lang].backHome);
+    back.href = "#";
+    box.append(retry, back);
+  }
+  $("form-header").replaceChildren(box);
+}
+
 function currentForm() {
   const match = location.hash.match(/^#form\/(.+)$/);
   return match && window.FORMS.find(f => f.id === match[1]);
@@ -1362,6 +1400,15 @@ function route() {
   const form = currentForm();
   $("list-view").hidden = Boolean(form);
   $("form-view").hidden = !form;
+
+  if (form && form.lite) {
+    // The home page only has a summary of each guide; fetch the full text, then show the form.
+    showFormLoading(false);
+    loadFullGuide(form).then(() => { if (currentForm() === form) route(); },
+                              () => { if (currentForm() === form) showFormLoading(true); });
+    window.scrollTo(0, 0);
+    return;
+  }
 
   if (form) {
     rememberForm(form);

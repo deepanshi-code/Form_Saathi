@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["voter-id-form-6b"] = {
-  pages: ["forms/img/voter-id-form-6b-1.jpg"],
+  pages: ["forms/img/voter-id-form-6b-1.webp"],
   spots: [
     [{ page: 0, x: 5.44, y: 15.38, w: 89.3, h: 2.29 }],   // Name of elector (top line)
     [{ page: 0, x: 5.44, y: 17.98, w: 89.3, h: 2.23 }],   // Assembly / Parliamentary Constituency

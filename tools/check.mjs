@@ -15,8 +15,12 @@ const problem = (where, what) => problems.push(`${where}: ${what}`);
 // Load everything the way the page does.
 const box = { window: {} };
 vm.createContext(box);
-vm.runInContext(read("forms/bundle.js"), box);
 vm.runInContext(read("forms/catalog.js"), box);
+// The guide files themselves (the page's bundle is only a summary of them).
+vm.runInContext("window.FORMS = [];", box);
+for (const id of Object.keys(box.window.CATALOG)) {
+  if (fs.existsSync(path.join(root, "forms", id + ".js"))) vm.runInContext(read(`forms/${id}.js`), box);
+}
 vm.runInContext(read("forms/layout.js"), box);
 const { FORMS, CATALOG, CHIPS, LIFE, LAYOUT_FILES } = box.window;
 for (const id of LAYOUT_FILES) vm.runInContext(read(`forms/layout/${id}.js`), box);
@@ -24,7 +28,12 @@ const LAYOUT = box.window.LAYOUT;
 
 // The bundle must match the guide files (someone may have edited a guide and not rebuilt).
 const guideFiles = fs.readdirSync(path.join(root, "forms")).filter(f => f.endsWith(".js") && !["catalog.js", "layout.js", "registry.js", "bundle.js"].includes(f));
-if (guideFiles.length !== FORMS.length) problem("forms/bundle.js", `has ${FORMS.length} guides but forms/ has ${guideFiles.length}; run node tools/build-data.mjs`);
+const bundleBox = { window: {} };
+vm.createContext(bundleBox);
+vm.runInContext(read("forms/bundle.js"), bundleBox);
+const bundled = bundleBox.window.FORMS;
+if (guideFiles.length !== bundled.length) problem("forms/bundle.js", `has ${bundled.length} guides but forms/ has ${guideFiles.length}; run node tools/build-data.mjs`);
+for (const f of bundled) if (!fs.existsSync(path.join(root, "data", f.id + ".json"))) problem(`data/${f.id}.json`, "missing; run node tools/build-data.mjs");
 const newest = Math.max(...guideFiles.map(f => fs.statSync(path.join(root, "forms", f)).mtimeMs), fs.statSync(path.join(root, "forms/catalog.js")).mtimeMs);
 if (fs.statSync(path.join(root, "forms/bundle.js")).mtimeMs < newest - 1000) problem("forms/bundle.js", "older than a guide file; run node tools/build-data.mjs");
 

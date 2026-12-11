@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["uk-domicile-certificate"] = {
-  pages: ["forms/img/uk-domicile-certificate-1.jpg", "forms/img/uk-domicile-certificate-2.jpg"],
+  pages: ["forms/img/uk-domicile-certificate-1.webp", "forms/img/uk-domicile-certificate-2.webp"],
   spots: [
     [{ page: 0, x: 12, y: 11.6, w: 36, h: 8.0 }],   // "सेवा में, उपजिलाधिकारी महोदय" (addressed to the SDM)
     [{ page: 0, x: 13, y: 24.3, w: 67, h: 2.1 }],   // Applicant's name (item 1)

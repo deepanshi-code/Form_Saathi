@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["voter-id-form-8"] = {
-  pages: ["forms/img/voter-id-form-8-1.jpg", "forms/img/voter-id-form-8-2.jpg"],
+  pages: ["forms/img/voter-id-form-8-1.webp", "forms/img/voter-id-form-8-2.webp"],
   spots: [
     [{ page: 0, x: 2.12, y: 16.87, w: 94.61, h: 8.32 }],   // Assembly / Parliamentary Constituency
     [{ page: 0, x: 2.12, y: 25.66, w: 91.83, h: 4.75 }],   // Name of the applicant and EPIC No. (item I)

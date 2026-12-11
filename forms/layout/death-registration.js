@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["death-registration"] = {
-  pages: ["forms/img/death-registration-1.jpg", "forms/img/death-registration-2.jpg"],
+  pages: ["forms/img/death-registration-1.webp", "forms/img/death-registration-2.webp"],
   spots: [
     [{ page: 0, x: 3.86, y: 7.07, w: 54.21, h: 1.36 }, { page: 1, x: 8.60, y: 7.38, w: 84.91, h: 6.95 }],   // Date of death (item 1)
     [{ page: 0, x: 3.86, y: 8.62, w: 54.21, h: 3.66 }, { page: 1, x: 8.60, y: 14.33, w: 84.91, h: 4.16 }],   // Deceased's name and Aadhaar (item 2a, 2b)

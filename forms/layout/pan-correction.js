@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["pan-correction"] = {
-  pages: ["forms/img/pan-correction-1.jpg", "forms/img/pan-correction-2.jpg"],
+  pages: ["forms/img/pan-correction-1.webp", "forms/img/pan-correction-2.webp"],
   spots: [
     [{ page: 0, x: 35.53, y: 8.56, w: 29.91, h: 8.06 }],   // PAN and Aadhaar Number
     [{ page: 0, x: 5.79, y: 2.67, w: 16.84, h: 15.31 }, { page: 0, x: 77.28, y: 2.67, w: 16.93, h: 15.31 }],   // Two photographs

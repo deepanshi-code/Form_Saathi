@@ -97,7 +97,7 @@ function labelScore(tokens, label) {
 function scoreField(tokens, field) {
   return Math.max(labelScore(tokens, field.label.en), labelScore(tokens, field.label.hi)) +
     askScore(tokens, (field.quick ? field.quick.en + " " + field.quick.hi : ""), 1) +
-    askScore(tokens, field.meaning.en + " " + field.meaning.hi, 0.5);
+    (field.meaning ? askScore(tokens, field.meaning.en + " " + field.meaning.hi, 0.5) : 0);
 }
 
 // Decides what a question is about. currentId is the open form (or null on the home page).

@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["learner-licence"] = {
-  pages: ["forms/img/learner-licence-1.jpg", "forms/img/learner-licence-2.jpg", "forms/img/learner-licence-3.jpg", "forms/img/learner-licence-4.jpg", "forms/img/learner-licence-5.jpg"],
+  pages: ["forms/img/learner-licence-1.webp", "forms/img/learner-licence-2.webp", "forms/img/learner-licence-3.webp", "forms/img/learner-licence-4.webp", "forms/img/learner-licence-5.webp"],
   spots: [
     [{ page: 0, x: 20.26, y: 24.62, w: 18.3, h: 7.7 }],   // To, The Licencing Authority
     [{ page: 0, x: 20.42, y: 33.59, w: 59.15, h: 18.94 }],   // Services applying for

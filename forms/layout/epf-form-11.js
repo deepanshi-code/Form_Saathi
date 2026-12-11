@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["epf-form-11"] = {
-  pages: ["forms/img/epf-form-11-1.jpg"],
+  pages: ["forms/img/epf-form-11-1.webp"],
   spots: [
     [{ page: 0, x: 4.1, y: 10.15, w: 84.6, h: 3.6 }],   // 1 Name of the member
     [{ page: 0, x: 4.1, y: 13.75, w: 84.6, h: 3.9 }],   // 2 Father's / Spouse's name

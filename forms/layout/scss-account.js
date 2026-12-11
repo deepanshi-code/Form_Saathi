@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["scss-account"] = {
-  pages: ["forms/img/sukanya-samriddhi-1.jpg", "forms/img/sukanya-samriddhi-2.jpg"],
+  pages: ["forms/img/sukanya-samriddhi-1.webp", "forms/img/sukanya-samriddhi-2.webp"],
   spots: [
     [{ page: 0, x: 3.36, y: 15.8, w: 25.53, h: 6.3 }, { page: 0, x: 3.36, y: 26.37, w: 91.72, h: 4.99 }],   // To the Postmaster; I/We apply under ... scheme
     [{ page: 0, x: 32.92, y: 15.68, w: 55.94, h: 9.03 }],   // Photographs

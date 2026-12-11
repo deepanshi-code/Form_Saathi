@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["atal-pension-yojana"] = {
-  pages: ["forms/img/atal-pension-yojana-1.jpg"],
+  pages: ["forms/img/atal-pension-yojana-1.webp"],
   spots: [
     [{ page: 0, x: 3.2, y: 10.2, w: 93.6, h: 2.1 }],   // Branch and bank / post office
     [{ page: 0, x: 5.6, y: 18.4, w: 90.4, h: 3.8 }],   // Bank details

@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["form-15g"] = {
-  pages: ["forms/img/form-15g-1.jpg", "forms/img/form-15g-2.jpg"],
+  pages: ["forms/img/form-15g-1.webp", "forms/img/form-15g-2.webp"],
   spots: [
     [{ page: 0, x: 11.64, y: 32.46, w: 76.73, h: 3.34 }],   // 1. Name
     [{ page: 0, x: 11.64, y: 35.54, w: 76.73, h: 3.15 }],   // 2. Address

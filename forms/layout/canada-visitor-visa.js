@@ -6,7 +6,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["canada-visitor-visa"] = {
-  pages: ["forms/img/canada-visitor-visa-1.jpg", "forms/img/canada-visitor-visa-2.jpg", "forms/img/canada-visitor-visa-3.jpg", "forms/img/canada-visitor-visa-4.jpg", "forms/img/canada-visitor-visa-5.jpg"],
+  pages: ["forms/img/canada-visitor-visa-1.webp", "forms/img/canada-visitor-visa-2.webp", "forms/img/canada-visitor-visa-3.webp", "forms/img/canada-visitor-visa-4.webp", "forms/img/canada-visitor-visa-5.webp"],
   spots: [
     [{ page: 0, x: 3.48, y: 21.68, w: 84.87, h: 3.23 }],   // UCI, service language, visa requested
     [{ page: 0, x: 3.48, y: 27.68, w: 92.99, h: 5.82 }, { page: 1, x: 3.48, y: 3.58, w: 92.99, h: 3.31 }, { page: 2, x: 3.48, y: 3.58, w: 92.99, h: 3.31 }, { page: 3, x: 3.48, y: 3.58, w: 92.99, h: 3.31 }, { page: 4, x: 3.48, y: 3.58, w: 92.99, h: 3.31 }],   // Full name (and Applicant Name / Date of Birth header on pages 2-5)

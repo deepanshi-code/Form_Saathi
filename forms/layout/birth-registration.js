@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["birth-registration"] = {
-  pages: ["forms/img/birth-registration-1.jpg", "forms/img/birth-registration-2.jpg"],
+  pages: ["forms/img/birth-registration-1.webp", "forms/img/birth-registration-2.webp"],
   spots: [
     [{ page: 0, x: 3.69, y: 10.81, w: 54.92, h: 1.66 }, { page: 1, x: 8.9, y: 7.84, w: 84.81, h: 5.7 }],   // Date of birth (item 1)
     [{ page: 0, x: 3.69, y: 12.48, w: 54.92, h: 1.66 }, { page: 1, x: 8.9, y: 13.43, w: 84.81, h: 1.66 }],   // Sex (item 2)

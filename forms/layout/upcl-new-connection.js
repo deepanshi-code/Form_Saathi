@@ -6,7 +6,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["upcl-new-connection"] = {
-  pages: ["forms/img/upcl-new-connection-1.jpg", "forms/img/upcl-new-connection-2.jpg", "forms/img/upcl-new-connection-3.jpg", "forms/img/upcl-new-connection-4.jpg", "forms/img/upcl-new-connection-5.jpg", "forms/img/upcl-new-connection-6.jpg"],
+  pages: ["forms/img/upcl-new-connection-1.webp", "forms/img/upcl-new-connection-2.webp", "forms/img/upcl-new-connection-3.webp", "forms/img/upcl-new-connection-4.webp", "forms/img/upcl-new-connection-5.webp", "forms/img/upcl-new-connection-6.webp"],
   spots: [
     [{ page: 0, x: 9.39, y: 19.79, w: 80.00, h: 2.46 }],   // Division and Sub-Division
     [{ page: 0, x: 9.22, y: 22.74, w: 80.35, h: 8.60 }],   // To be filled by the Distribution Licensee

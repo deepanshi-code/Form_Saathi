@@ -4,7 +4,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["pmjjby"] = {
-  pages: ["forms/img/pmjjby-1.jpg", "forms/img/pmjjby-2.jpg", "forms/img/pmjjby-3.jpg"],
+  pages: ["forms/img/pmjjby-1.webp", "forms/img/pmjjby-2.webp", "forms/img/pmjjby-3.webp"],
   spots: [
     [{ page: 0, x: 9.0, y: 6.0, w: 84.2, h: 21.6 }, { page: 0, x: 9.0, y: 57.0, w: 80.0, h: 3.9 }],   // Insurer, bank, master policy number
     [{ page: 0, x: 9.0, y: 28.3, w: 80.0, h: 11.1 }, { page: 0, x: 9.0, y: 62.0, w: 80.0, h: 19.2 }],   // Premium amount and yearly auto-debit

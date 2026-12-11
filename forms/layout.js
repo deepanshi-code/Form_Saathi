@@ -9,7 +9,7 @@ window.LAYOUT_FILES = ["voter-id-form-6", "voter-id-form-8", "aadhaar-update", "
 window.LAYOUT = window.LAYOUT || {};
 Object.assign(window.LAYOUT, {
   "pan-application": {
-    pages: ["forms/img/pan-application-1.jpg", "forms/img/pan-application-2.jpg"],
+    pages: ["forms/img/pan-application-1.webp", "forms/img/pan-application-2.webp"],
     spots: [
       [{ page: 0, x: 5.55, y: 21.26, w: 89.41, h: 6.89 }],   // 1A Name
       [{ page: 0, x: 5.55, y: 28.15, w: 89.41, h: 6.41 }],   // 1B Name as per Aadhaar

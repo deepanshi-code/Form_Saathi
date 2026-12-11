@@ -1,10 +1,11 @@
 // Builds two things from the form guides (forms/<id>.js). Run again after changing or adding any guide:
 //   node tools/build-data.mjs
 //
-// 1. forms/bundle.js: every guide in one file, in the order of forms/catalog.js, so the page
-//    downloads one file instead of one per form. index.html loads this file.
-// 2. data/<id>.json: each guide as plain JSON. The optional AI server reads these from the live
-//    site, so it can only ever talk about the verified guides.
+// 1. forms/bundle.js: a short summary of every guide (names, box labels, quick answers,
+//    documents, rule changes) in the order of forms/catalog.js. index.html loads only this,
+//    so the home page and search stay fast.
+// 2. data/<id>.json: each full guide as plain JSON. The page fetches it when the form is
+//    opened; the optional AI server reads these from the live site.
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
@@ -29,23 +30,30 @@ if (missing.length) {
   process.exit(1);
 }
 
-// 1. The bundle. Each guide's leading comment (its source notes) stays in the guide file only.
-const stripNotes = src => src.replace(/^(\s*\/\/[^\n]*\n)+/, "");
-const parts = ["// Built by tools/build-data.mjs from the files in forms/. Do not edit by hand.", "window.FORMS = [];"];
+// Load every guide file, in catalog order.
+const parts = ["window.FORMS = [];"];
 for (const id of order) {
   const file = path.join(formsDir, id + ".js");
   if (!fs.existsSync(file)) { console.error(`forms/catalog.js lists "${id}" but forms/${id}.js is missing`); process.exit(1); }
-  parts.push(stripNotes(fs.readFileSync(file, "utf8")).trim());
+  parts.push(fs.readFileSync(file, "utf8"));
 }
-fs.writeFileSync(path.join(formsDir, "bundle.js"), parts.join("\n") + "\n");
-
-// Load the guides the same way the page does, to build the JSON files.
 const sandbox = { window: {} };
 vm.createContext(sandbox);
-vm.runInContext(parts.join("\n"), sandbox, { filename: "bundle.js" });
+vm.runInContext(parts.join("\n"), sandbox, { filename: "guides" });
 
-// 2. Only what the AI needs to answer: names, notes and every box's explanation.
+// 1. The summary bundle. "lite: true" tells the page to fetch data/<id>.json before showing the form.
 const pick = (o, keys) => Object.fromEntries(keys.filter(k => o[k] !== undefined).map(k => [k, o[k]]));
+const lite = sandbox.window.FORMS.map(form => ({
+  ...pick(form, ["id", "verified", "source", "lastChecked", "caution", "category", "name", "about"]),
+  lite: true,
+  fields: form.fields.map(f => pick(f, ["label", "quick", "documents", "changed"]))
+}));
+fs.writeFileSync(path.join(formsDir, "bundle.js"),
+  "// Built by tools/build-data.mjs from the files in forms/. Do not edit by hand.\n" +
+  "window.FORMS = " + JSON.stringify(lite) + ";\n");
+
+// 2. Each full guide as JSON: the page loads it when the form is opened, and the optional AI
+//    server reads it from the live site, so it can only ever talk about these guides.
 const index = [];
 for (const form of sandbox.window.FORMS) {
   const data = {

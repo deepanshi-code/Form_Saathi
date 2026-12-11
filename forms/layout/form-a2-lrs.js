@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["form-a2-lrs"] = {
-  pages: ["forms/img/form-a2-lrs-1.jpg", "forms/img/form-a2-lrs-2.jpg"],
+  pages: ["forms/img/form-a2-lrs-1.webp", "forms/img/form-a2-lrs-2.webp"],
   spots: [
     [{ page: 0, x: 43.4, y: 10.6, w: 39.0, h: 14.7 }],   // Bank header boxes
     [{ page: 0, x: 9.0, y: 25.4, w: 75.8, h: 3.6 }],    // Name of applicant

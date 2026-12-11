@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["bank-nomination-da1"] = {
-  pages: ["forms/img/bank-nomination-da1-1.jpg", "forms/img/bank-nomination-da1-2.jpg", "forms/img/bank-nomination-da1-3.jpg", "forms/img/bank-nomination-da1-4.jpg"],
+  pages: ["forms/img/bank-nomination-da1-1.webp", "forms/img/bank-nomination-da1-2.webp", "forms/img/bank-nomination-da1-3.webp", "forms/img/bank-nomination-da1-4.webp"],
   spots: [
     [{ page: 0, x: 8.2, y: 24.02, w: 53.69, h: 6.89 }],   // Bank name, branch, branch code
     [{ page: 0, x: 8.2, y: 37.79, w: 50.24, h: 18.65 }],   // Name of depositor(s)

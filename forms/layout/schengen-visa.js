@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["schengen-visa"] = {
-  pages: ["forms/img/schengen-visa-1.jpg", "forms/img/schengen-visa-2.jpg", "forms/img/schengen-visa-3.jpg", "forms/img/schengen-visa-4.jpg"],
+  pages: ["forms/img/schengen-visa-1.webp", "forms/img/schengen-visa-2.webp", "forms/img/schengen-visa-3.webp", "forms/img/schengen-visa-4.webp"],
   spots: [
     [{ page: 0, x: 11.33, y: 42.2, w: 61.59, h: 7.6 }],   // 1-3 Surname, surname at birth, first names
     [{ page: 0, x: 11.33, y: 49.8, w: 61.59, h: 10.68 }],   // 4-7 Date, place, country of birth, nationality

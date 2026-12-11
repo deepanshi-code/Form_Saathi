@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page image.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["railway-reservation"] = {
-  pages: ["forms/img/railway-reservation-1.jpg"],
+  pages: ["forms/img/railway-reservation-1.webp"],
   spots: [
     [{ page: 0, x: 3.48, y: 7.92, w: 92.09, h: 3.96 }],   // Doctor / Pregnant woman tick boxes,
     [{ page: 0, x: 3.48, y: 11.87, w: 92.09, h: 5.30 }],   // Senior citizen concession rows,

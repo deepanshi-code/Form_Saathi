@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page image.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["uk-income-certificate"] = {
-  pages: ["forms/img/uk-income-certificate-1.jpg"],
+  pages: ["forms/img/uk-income-certificate-1.webp"],
   spots: [
     [{ page: 0, x: 8.82, y: 3.78, w: 75.08, h: 4.51 }],   // Where and how to apply
     [{ page: 0, x: 8.82, y: 11.02, w: 75.08, h: 4.51 }],   // Applicant's name

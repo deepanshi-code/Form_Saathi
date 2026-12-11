@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["canara-account-opening"] = {
-  pages: ["forms/img/canara-account-opening-1.jpg", "forms/img/canara-account-opening-2.jpg", "forms/img/canara-account-opening-3.jpg", "forms/img/canara-account-opening-4.jpg", "forms/img/canara-account-opening-5.jpg"],
+  pages: ["forms/img/canara-account-opening-1.webp", "forms/img/canara-account-opening-2.webp", "forms/img/canara-account-opening-3.webp", "forms/img/canara-account-opening-4.webp", "forms/img/canara-account-opening-5.webp"],
   spots: [
     [{ page: 0, x: 6.67, y: 23.96, w: 78.45, h: 1.76 }, { page: 2, x: 7.18, y: 19.26, w: 85.94, h: 14.77 }],   // 1 Account type / Type of Account / Mode of Operation
     [{ page: 0, x: 6.67, y: 27.56, w: 86.15, h: 4.92 }],   // 2 Name and Maiden Name

@@ -4,7 +4,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page image.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["sbi-neft-rtgs"] = {
-  pages: ["forms/img/sbi-neft-rtgs-1.jpg", "forms/img/sbi-neft-rtgs-2.jpg"],
+  pages: ["forms/img/sbi-neft-rtgs-1.webp", "forms/img/sbi-neft-rtgs-2.webp"],
   spots: [
     [{ page: 0, x: 54.86, y: 5.85, w: 43.57, h: 4.09 }],   // NEFT/RTGS tick and Date
     [{ page: 0, x: 31.85, y: 10.53, w: 66.58, h: 3.16 }],   // Branch and Branch Code

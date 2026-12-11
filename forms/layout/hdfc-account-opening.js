@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["hdfc-account-opening"] = {
-  pages: ["forms/img/hdfc-account-opening-1.jpg", "forms/img/hdfc-account-opening-2.jpg", "forms/img/hdfc-account-opening-3.jpg", "forms/img/hdfc-account-opening-4.jpg"],
+  pages: ["forms/img/hdfc-account-opening-1.webp", "forms/img/hdfc-account-opening-2.webp", "forms/img/hdfc-account-opening-3.webp", "forms/img/hdfc-account-opening-4.webp"],
   spots: [
       [{ page: 0, x: 1.34, y: 8.08, w: 97.94, h: 3.56 }],   // "Please open my / our" (account type)
       [{ page: 0, x: 1.34, y: 32.19, w: 97.94, h: 2.02 }],   // (B) Operating instruction

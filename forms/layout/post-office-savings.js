@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["post-office-savings"] = {
-  pages: ["forms/img/post-office-savings-1.jpg", "forms/img/post-office-savings-2.jpg"],
+  pages: ["forms/img/post-office-savings-1.webp", "forms/img/post-office-savings-2.webp"],
   spots: [
       [{ page: 0, x: 3.02, y: 15.32, w: 26.37, h: 7.25 }, { page: 0, x: 3.02, y: 26.72, w: 93.73, h: 4.63 }, { page: 0, x: 3.02, y: 36.7, w: 93.73, h: 3.21 }],   // Scheme name and account type
       [{ page: 0, x: 3.02, y: 48.94, w: 93.73, h: 3.33 }],   // Initial deposit

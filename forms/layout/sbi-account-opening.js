@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["sbi-account-opening"] = {
-  pages: ["forms/img/sbi-account-opening-1.jpg", "forms/img/sbi-account-opening-2.jpg", "forms/img/sbi-account-opening-3.jpg"],
+  pages: ["forms/img/sbi-account-opening-1.webp", "forms/img/sbi-account-opening-2.webp", "forms/img/sbi-account-opening-3.webp"],
   spots: [
     [{ page: 0, x: 3.53, y: 26.69, w: 92.58, h: 3.94 }],   // 1 Name
     [{ page: 0, x: 3.53, y: 30.88, w: 31.8, h: 1.69 }],   // 2 Date of birth

@@ -4,7 +4,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["nri-account"] = {
-  pages: ["forms/img/nri-account-1.jpg", "forms/img/nri-account-2.jpg", "forms/img/nri-account-3.jpg", "forms/img/nri-account-4.jpg"],
+  pages: ["forms/img/nri-account-1.webp", "forms/img/nri-account-2.webp", "forms/img/nri-account-3.webp", "forms/img/nri-account-4.webp"],
   spots: [
     [{ page: 1, x: 7.1, y: 3.8, w: 85.7, h: 6.2 }, { page: 2, x: 7.1, y: 92.7, w: 85.7, h: 3.9 }],   // 1 What you are asking for
     [{ page: 3, x: 7.1, y: 3.6, w: 85.7, h: 10.3 }, { page: 3, x: 7.1, y: 27.2, w: 85.7, h: 8.9 }],   // 2 Please Open + Mode of Operation

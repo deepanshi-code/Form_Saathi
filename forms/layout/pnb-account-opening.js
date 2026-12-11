@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["pnb-account-opening"] = {
-  pages: ["forms/img/pnb-account-opening-1.jpg", "forms/img/pnb-account-opening-2.jpg", "forms/img/pnb-account-opening-3.jpg", "forms/img/pnb-account-opening-4.jpg"],
+  pages: ["forms/img/pnb-account-opening-1.webp", "forms/img/pnb-account-opening-2.webp", "forms/img/pnb-account-opening-3.webp", "forms/img/pnb-account-opening-4.webp"],
   spots: [
     [{ page: 2, x: 4.3, y: 14.62, w: 62.94, h: 2.26 }],   // Part II: Type of Account
     [{ page: 0, x: 2.58, y: 19.0, w: 94.15, h: 3.99 }],   // 1.1 Name

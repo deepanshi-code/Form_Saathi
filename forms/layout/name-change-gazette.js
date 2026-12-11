@@ -4,7 +4,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["name-change-gazette"] = {
-  pages: ["forms/img/name-change-gazette-1.jpg", "forms/img/name-change-gazette-2.jpg", "forms/img/name-change-gazette-3.jpg", "forms/img/name-change-gazette-4.jpg"],
+  pages: ["forms/img/name-change-gazette-1.webp", "forms/img/name-change-gazette-2.webp", "forms/img/name-change-gazette-3.webp", "forms/img/name-change-gazette-4.webp"],
   spots: [
     [{ page: 0, x: 30.6, y: 15.5, w: 12.0, h: 2.6 }],   // Old name
     [{ page: 0, x: 42.7, y: 15.5, w: 46.6, h: 2.6 }],   // Son/daughter/Wife of (Father/Husband's name)

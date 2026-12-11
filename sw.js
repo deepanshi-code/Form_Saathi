@@ -1,15 +1,15 @@
 // Service worker: keeps Form Saathi usable with a weak or no internet connection
 // (for example inside a bank branch or a government office).
 //
-// - Pages, code and guide text: try the network first (so updates arrive at once),
+// - Pages, code and guide text (including each opened form's data/<id>.json): try the network first (so updates arrive at once),
 //   and keep a copy; when offline, use the copy.
 // - Form page images: use the saved copy first (they never change), else download and save.
 // Only forms the person has opened before are available offline.
 
-const CACHE = "form-saathi-v13";
+const CACHE = "form-saathi-v14";
 const SHELL = [
   "./", "index.html", "style.css", "app.js", "search.js", "assistant.js", "config.js",
-  "forms/bundle.js", "forms/catalog.js", "forms/layout.js", "img/preview.png"
+  "forms/bundle.js", "forms/catalog.js", "forms/layout.js", "manifest.webmanifest", "img/favicon-32.png", "img/icon-192.png"
 ];
 
 self.addEventListener("install", event => {

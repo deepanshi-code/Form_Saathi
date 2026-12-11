@@ -4,7 +4,7 @@
 // taken from the PDF's own table lines.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["form-124"] = {
-  pages: ["forms/img/form-124-1.jpg", "forms/img/form-124-2.jpg"],
+  pages: ["forms/img/form-124-1.webp", "forms/img/form-124-2.webp"],
   spots: [
     [{ page: 0, x: 30.20, y: 21.12, w: 48.10, h: 2.18 }],   // A1 Name
     [{ page: 0, x: 30.20, y: 23.30, w: 48.10, h: 2.17 }],   // A2 Address

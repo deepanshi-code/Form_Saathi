@@ -4,7 +4,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["pmsby"] = {
-  pages: ["forms/img/pmsby-1.jpg", "forms/img/pmsby-2.jpg"],
+  pages: ["forms/img/pmsby-1.webp", "forms/img/pmsby-2.webp"],
   spots: [
     [{ page: 0, x: 8.6, y: 20.6, w: 80.0, h: 37.4 }],   // Consent and auto-debit authorisation
     [{ page: 1, x: 10.0, y: 1.55, w: 77.1, h: 3.51 }],   // Name and father's / husband's name

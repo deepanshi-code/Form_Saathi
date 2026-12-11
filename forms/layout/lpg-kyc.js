@@ -3,7 +3,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["lpg-kyc"] = {
-  pages: ["forms/img/lpg-kyc-1.jpg", "forms/img/lpg-kyc-2.jpg"],
+  pages: ["forms/img/lpg-kyc-1.webp", "forms/img/lpg-kyc-2.webp"],
   spots: [
     [{ page: 0, x: 80.85, y: 0.48, w: 17.98, h: 15.08 }],   // Photograph
     [{ page: 0, x: 13.11, y: 7.36, w: 58.83, h: 11.04 }],   // Name (1a)

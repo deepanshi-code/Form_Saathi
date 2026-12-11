@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["aadhaar-update"] = {
-  pages: ["forms/img/aadhaar-update-1.jpg", "forms/img/aadhaar-update-2.jpg"],
+  pages: ["forms/img/aadhaar-update-1.webp", "forms/img/aadhaar-update-2.webp"],
   spots: [
     [{ page: 0, x: 7.6, y: 7.64, w: 85.78, h: 2.02 }],   // 1. Purpose: Enrolment OR Update *
     [{ page: 0, x: 7.6, y: 9.66, w: 85.78, h: 1.77 }],   // 2. Resident status *

@@ -19,8 +19,9 @@ TODO: add findings from interviews and the collected forms.
 | Ask Saathi assistant (type or speak in English/Hindi/Hinglish; finds the form or jumps to the box; answers only from the verified guides) | Done |
 | Listen (read aloud) and "My answers" printable sheet (answers stay only in the browser) | Done |
 | Share links with previews (one page per form in f/, plus sitemap.xml), "Report a problem" per form, accessibility fixes (keyboard focus, skip link, contrast) | Done. To appear on Google, submit sitemap.xml in Google Search Console |
-| Automated checks (node tools/check.mjs) and one bundled guide file (forms/bundle.js) | Done |
+| Automated checks (node tools/check.mjs); a small summary file for the home page (forms/bundle.js, about 200 KB compressed) with each full guide loaded only when opened (data/<id>.json) | Done |
 | Works offline for forms already opened (sw.js), and a document checklist for each life situation (tick and print) | Done |
+| Ready to serve: form pictures in WebP (14 MB in all, half of JPEG), site icon, installable app (manifest.webmanifest), robots.txt, 404 page, canonical link, content security policy, privacy note in the footer | Done |
 | Text size button (Aa), "Recently opened" forms, gentle format checks in My answers (date, mobile, PIN, IFSC, email) | Done |
 | Tests: node tools/test.mjs (46 search, privacy and AI-server tests); node tools/check-links.mjs (official source links) | Done |
 | Optional AI answers in Ask Saathi (Gemini via a Cloudflare Worker; answers only from the verified guides) | Code ready and tested with a mock; needs setup: [worker/README.md](worker/README.md) |
@@ -58,11 +59,11 @@ Double-click `index.html`. No install, no server.
    ```bash
    node tools/check.mjs
    ```
-   `build-data` puts every guide into `forms/bundle.js` (the one file the page loads) and writes `data/<id>.json` for the optional AI. `check` lists anything broken (missing Hindi, a quick answer over 12 words, a layout that doesn't match the boxes, a missing image) and reminds you about guides last checked more than 6 months ago.
+   `build-data` writes a short summary of every guide to `forms/bundle.js` (the one file the home page loads) and each full guide to `data/<id>.json` (loaded when that form is opened, and read by the optional AI). `check` lists anything broken (missing Hindi, a quick answer over 12 words, a layout that doesn't match the boxes, a missing image) and reminds you about guides last checked more than 6 months ago.
 
 ### Optional: show the boxes on the real form ("On the form" view)
 
-1. Render the pages of the official PDF that contain boxes to JPG images in `forms/img/` (for example `<new-id>-1.jpg`, about 1100 px wide).
+1. Render the pages of the official PDF that contain boxes to WebP images in `forms/img/` (for example `<new-id>-1.webp`, about 1150 px wide, quality 70; WebP is about half the size of JPEG).
 2. In `forms/layout.js`, add an entry with the image paths and one list of `spots` per field, in the same order as `fields`. Each spot is `{ page, x, y, w, h }` in percent of the page, where `page` is 0 for the first image.
 3. Check every spot visually before publishing: the highlight must cover exactly the box it describes.
 

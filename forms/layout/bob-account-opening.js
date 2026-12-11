@@ -2,7 +2,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["bob-account-opening"] = {
-  pages: ["forms/img/bob-account-opening-1.jpg", "forms/img/bob-account-opening-2.jpg", "forms/img/bob-account-opening-3.jpg", "forms/img/bob-account-opening-4.jpg"],
+  pages: ["forms/img/bob-account-opening-1.webp", "forms/img/bob-account-opening-2.webp", "forms/img/bob-account-opening-3.webp", "forms/img/bob-account-opening-4.webp"],
   spots: [
     [{ page: 0, x: 2.5, y: 17.0, w: 56.0, h: 2.4 }, { page: 2, x: 2.5, y: 19.5, w: 94.5, h: 3.2 }],   // Account type (Part I top, Part II section 1)
     [{ page: 0, x: 2.5, y: 23.4, w: 94.5, h: 5.3 }],   // Name and Maiden Name

@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["vehicle-transfer"] = {
-  pages: ["forms/img/vehicle-transfer-1.jpg", "forms/img/vehicle-transfer-2.jpg", "forms/img/vehicle-transfer-3.jpg"],
+  pages: ["forms/img/vehicle-transfer-1.webp", "forms/img/vehicle-transfer-2.webp", "forms/img/vehicle-transfer-3.webp"],
   spots: [
     [{ page: 0, x: 11.13, y: 21.20, w: 80.61, h: 5.53 }],   // 1 Form 29: To the Registering Authority (buyer's area)
     [{ page: 0, x: 11.13, y: 26.92, w: 81.04, h: 1.72 }, { page: 0, x: 11.13, y: 28.64, w: 7.30, h: 1.66 }],   // 2 Form 29: Seller's name, place and date of sale

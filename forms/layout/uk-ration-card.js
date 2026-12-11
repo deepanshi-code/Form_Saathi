@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page image.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["uk-ration-card"] = {
-  pages: ["forms/img/uk-ration-card-1.jpg", "forms/img/uk-ration-card-2.jpg"],
+  pages: ["forms/img/uk-ration-card-1.webp", "forms/img/uk-ration-card-2.webp"],
   spots: [
     [{ page: 0, x: 74.61, y: 4.6, w: 20.16, h: 16.8 }],   // Photo and signature of head
     [{ page: 0, x: 3.68, y: 18.4, w: 70.58, h: 2.0 }],   // Application no. and date

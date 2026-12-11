@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page image.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["nps-registration"] = {
-  pages: ["forms/img/nps-registration-1.jpg", "forms/img/nps-registration-2.jpg"],
+  pages: ["forms/img/nps-registration-1.webp", "forms/img/nps-registration-2.webp"],
   spots: [
     [{ page: 0, x: 1.22, y: 3.90, w: 97.57, h: 7.52 }],   // Section 1: CKYC / bank account, RA code, category, PRAN card, email
     [{ page: 0, x: 1.22, y: 12.80, w: 97.57, h: 1.53 }],   // Applicant's name

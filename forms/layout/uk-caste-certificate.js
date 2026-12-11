@@ -4,7 +4,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["uk-caste-certificate"] = {
-  pages: ["forms/img/uk-caste-certificate-1.jpg", "forms/img/uk-caste-certificate-2.jpg", "forms/img/uk-caste-certificate-3.jpg", "forms/img/uk-caste-certificate-4.jpg", "forms/img/uk-caste-certificate-5.jpg"],
+  pages: ["forms/img/uk-caste-certificate-1.webp", "forms/img/uk-caste-certificate-2.webp", "forms/img/uk-caste-certificate-3.webp", "forms/img/uk-caste-certificate-4.webp", "forms/img/uk-caste-certificate-5.webp"],
   spots: [
     [{ page: 0, x: 8.82, y: 9.22, w: 60.78, h: 2.44 }, { page: 1, x: 5, y: 18.1, w: 44, h: 6.9 }],   // Where to apply and who issues it
     [{ page: 0, x: 8.82, y: 9.22, w: 60.78, h: 2.44 }, { page: 1, x: 5, y: 6.8, w: 84, h: 11.3 }],   // SC / ST or OBC: which form?

@@ -5,7 +5,7 @@
 // One row of spots per field, in the same order as the form's `fields`. Positions in % of the page.
 window.LAYOUT = window.LAYOUT || {};
 window.LAYOUT["kisan-credit-card"] = {
-  pages: ["forms/img/kisan-credit-card-1.jpg"],
+  pages: ["forms/img/kisan-credit-card-1.webp"],
   spots: [
     [{ page: 0, x: 43.48, y: 3.2, w: 14.35, h: 2.65 }, { page: 0, x: 7.39, y: 5.66, w: 13.91, h: 3.69 }],   // Name of Bank, Branch; To the Branch Manager
     [{ page: 0, x: 9.74, y: 18.58, w: 83.74, h: 4.8 }],   // B. Type of KCC, Amount of loan required
