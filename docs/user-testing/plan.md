@@ -29,7 +29,7 @@ Write the "supported if" rule down **before** testing and don't change it afterw
   | P2, P4 | PAN Form 93 | Voter ID Form 6 |
 
 - **"Without" always comes first.** If someone used the site first, they would carry what they learned into the second form and spoil the "without" result. The cost: people are a little practised by the second form. Mention this limit in your report.
-- **Score error rates, not raw counts.** The two forms have different numbers of scored items (12 and 13), so compare errors ÷ items.
+- **Score error rates, not raw counts.** The two forms have different numbers of scored items (12 and 16), so compare errors ÷ items.
 - **In the "without" part, no phone and no Google.** This measures the form on its own. Real people might search online or ask someone; mention that too.
 
 ## 3. Participants (5 people, all 18 or older)

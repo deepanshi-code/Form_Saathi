@@ -27,7 +27,7 @@
     .box { display: inline-block; width: 13px; height: 13px; border: 1px solid #111; vertical-align: -2px; margin-right: 4px; }
     .say { border-left: 4px solid #12408F; padding: 6px 10px; background: #f4f6fb; margin: 8px 0; }
     .w-num { width: 70px; } .w-mark { width: 110px; text-align: center; }
-    .compact { font-size: 10.5pt; }
+    .compact { font-size: 10pt; line-height: 1.35; }
     .compact th, .compact td { padding: 2px 6px; }
     .compact h2 { margin: 10px 0 4px; }
     @media print { .screen-note { display: none; } .page { padding: 0; } }
@@ -48,12 +48,13 @@
     <dl>
       <dt>Name / नाम</dt><dd>Riya Sharma · रिया शर्मा</dd>
       <dt>Date of birth / जन्म तिथि</dt><dd>14 March 2008 · 14 मार्च 2008</dd>
+      <dt>Place of birth</dt><dd>Almora (town), District Almora, Uttarakhand · अल्मोड़ा, ज़िला अल्मोड़ा, उत्तराखंड</dd>
       <dt>Gender / लिंग</dt><dd>Female · महिला</dd>
       <dt>Father / पिता</dt><dd>Anil Sharma · अनिल शर्मा</dd>
-      <dt>Mother / माता</dt><dd>Sunita Sharma · सुनीता शर्मा</dd>
+      <dt>Mother / माता</dt><dd>Sunita Sharma · सुनीता शर्मा. Parents live together. Put your <strong>father's</strong> name on the PAN card.</dd>
       <dt>Aadhaar / आधार</dt><dd><span class="fake">1111 2222 3333</span> (test number, not real · नकली नंबर)</dd>
-      <dt>Home address<br>(on your Aadhaar)</dt><dd>House 12, Village Example, Post Office Example, Tehsil Example, District Almora, Uttarakhand, PIN 263601</dd>
-      <dt>Where you live now</dt><dd>Room 204, Girls' Hostel, Example College, Dehradun, Uttarakhand, PIN 248001 (since July 2026)</dd>
+      <dt>Home address<br>(on your Aadhaar)</dt><dd>House 12, Village Example, Post Office Example, Tehsil Example, District Almora, Uttarakhand, PIN 263601, India</dd>
+      <dt>Where you live now</dt><dd>Room 204, Girls' Hostel, Example College, Dehradun, Uttarakhand, PIN 248001, India (since July 2026)</dd>
       <dt>Mobile / मोबाइल</dt><dd>90000 00000</dd>
       <dt>Email / ईमेल</dt><dd>riya.test@example.com</dd>
       <dt>Documents you have</dt><dd>Aadhaar card (shows the home address) · Class 10 certificate (shows date of birth) · College ID card</dd>
@@ -144,37 +145,40 @@
   <h2>Voter ID Form 6 &nbsp; <small>(was this Form <span class="box"></span>A, without &nbsp;<span class="box"></span>B, with)</small></h2>
   <table>
     <tr><th class="w-num">Item</th><th>What</th><th class="w-mark">✓ / ✗ / n/s</th></tr>
-    <tr><td>F6-1</td><td>Name in both languages, English in CAPITALS</td><td></td></tr>
-    <tr><td>F6-2</td><td>Exactly one relative ticked, with name</td><td></td></tr>
+    <tr><td>F6-1</td><td>1(a) Hindi name filled; English in CAPITALS or blank</td><td></td></tr>
+    <tr><td>F6-2</td><td>One relative ticked; name in both 2(a) Hindi and 2(b) English</td><td></td></tr>
     <tr><td>F6-3</td><td>Aadhaar correct, or blank; option (b) not ticked</td><td></td></tr>
     <tr><td>F6-4</td><td>Gender: one box</td><td></td></tr>
     <tr><td>F6-5</td><td>Date of birth 14/03/2008, day first</td><td></td></tr>
-    <tr><td>F6-6</td><td>One listed age proof that Riya has</td><td></td></tr>
+    <tr><td>F6-6</td><td>Age proof from list 7(b)(i): Aadhaar or Class X</td><td></td></tr>
     <tr><td>F6-7</td><td>One complete address with PIN</td><td></td></tr>
-    <tr><td>F6-8</td><td>Address proof matches the address (no college ID)</td><td></td></tr>
-    <tr><td>F6-9</td><td>Family voter: father's EPIC only with the home address</td><td></td></tr>
-    <tr><td>F6-10</td><td>Declaration "since (month/year)" filled</td><td></td></tr>
-    <tr><td>F6-11</td><td>Point (iv) struck off / kept correctly</td><td></td></tr>
-    <tr><td>F6-12</td><td>Signature (not right thumb), date and place</td><td></td></tr>
+    <tr><td>F6-8</td><td>Home + Aadhaar, or hostel + document named in 8(b)(ii)</td><td></td></tr>
+    <tr><td>F6-9</td><td>Item 10: father's EPIC or blank (home); blank (hostel)</td><td></td></tr>
+    <tr><td>F6-10</td><td>Declaration (i) place of birth and (ii) "since" filled, matching</td><td></td></tr>
+    <tr><td>F6-11</td><td>Declaration (iv) struck off</td><td></td></tr>
+    <tr><td>F6-12</td><td>Signature or left thumb, date and place</td><td></td></tr>
     <tr><th colspan="2">Errors ✗ ______ ÷ items scored ______ = error rate ______ %</th><th></th></tr>
   </table>
   <h2>PAN Form 93 &nbsp; <small>(was this Form <span class="box"></span>A, without &nbsp;<span class="box"></span>B, with)</small></h2>
   <table>
     <tr><th class="w-num">Item</th><th>What</th><th class="w-mark">✓ / ✗ / n/s</th></tr>
-    <tr><td>P-1</td><td>1A full name, no title inside the name</td><td></td></tr>
+    <tr><td>P-1</td><td>1A full name, no title or initials</td><td></td></tr>
     <tr><td>P-2</td><td>1B exactly as on the Aadhaar</td><td></td></tr>
-    <tr><td>P-3</td><td>Date of birth 14032008, one digit per box</td><td></td></tr>
-    <tr><td>P-4</td><td>Aadhaar number correct</td><td></td></tr>
-    <tr><td>P-5</td><td>Residence address complete (post office, PIN), proof supports it</td><td></td></tr>
-    <tr><td>P-6</td><td>Item 22: exactly one address for communication</td><td></td></tr>
+    <tr><td>P-3</td><td>Gender (2): Female</td><td></td></tr>
+    <tr><td>P-4</td><td>Date of birth 14032008, one digit per box</td><td></td></tr>
+    <tr><td>P-5</td><td>Aadhaar number correct</td><td></td></tr>
+    <tr><td>P-6</td><td>Residence address complete (country, post office, PIN), proof supports it</td><td></td></tr>
     <tr><td>P-7</td><td>Resident only; passport blank</td><td></td></tr>
     <tr><td>P-8</td><td>91 in the country code boxes; email filled</td><td></td></tr>
-    <tr><td>P-9</td><td>"No income" ticked</td><td></td></tr>
-    <tr><td>P-10</td><td>Both parents; single parent "No"</td><td></td></tr>
-    <tr><td>P-11</td><td>Representative assessee blank</td><td></td></tr>
-    <tr><td>P-12</td><td>Date-of-birth proof is not Aadhaar</td><td></td></tr>
-    <tr><td>P-13</td><td>Signed across the left photo and in the declaration; right photo clean</td><td></td></tr>
-    <tr><th colspan="2">Errors ✗ ______ ÷ items scored ______ = error rate ______ % &nbsp;·&nbsp; AO code: noticed it needs a lookup? <span class="box"></span>Yes <span class="box"></span>No</th><th></th></tr>
+    <tr><td>P-9</td><td>"No Income" ticked</td><td></td></tr>
+    <tr><td>P-10</td><td>Item 12 single parent "No"; father (13) and mother (14) filled</td><td></td></tr>
+    <tr><td>P-11</td><td>Item 15: exactly one parent's name for the card</td><td></td></tr>
+    <tr><td>P-12</td><td>Representative assessee blank</td><td></td></tr>
+    <tr><td>P-13</td><td>Item 22: exactly one address for communication</td><td></td></tr>
+    <tr><td>P-14</td><td>Item 23: identity, address and date-of-birth boxes all ticked</td><td></td></tr>
+    <tr><td>P-15</td><td>Declaration: own name, capacity "Self", place, date</td><td></td></tr>
+    <tr><td>P-16</td><td>Signed in the box and across the left photo; right photo clean</td><td></td></tr>
+    <tr><th colspan="2">Errors ✗ ______ ÷ items scored ______ = error rate ______ % &nbsp;·&nbsp; AO code: noticed it needs a lookup? <span class="box"></span>Yes <span class="box"></span>No<br>Date-of-birth proof they would give (not scored): ____________</th><th></th></tr>
   </table>
 </section>
 
