@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Saathi test kit</title>
+  <style>
+    @page { size: A4; margin: 14mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 11.5pt/1.45 "Noto Sans", "Nirmala UI", "Noto Sans Devanagari", system-ui, sans-serif; color: #111; background: #fff; }
+    .screen-note { max-width: 780px; margin: 16px auto; padding: 12px 16px; border: 1px solid #12408F; border-radius: 8px; background: #E8EEF8; }
+    .page { max-width: 780px; margin: 0 auto; padding: 18px 16px 28px; page-break-after: always; break-after: page; }
+    .page:last-child { page-break-after: auto; break-after: auto; }
+    h1 { font-size: 17pt; margin: 0 0 4px; }
+    h2 { font-size: 13pt; margin: 18px 0 6px; }
+    .sub { margin: 0 0 12px; color: #444; }
+    table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; }
+    th, td { border: 1px solid #555; padding: 5px 7px; text-align: left; vertical-align: top; }
+    th { background: #eee; }
+    .card { border: 2px solid #111; border-radius: 6px; padding: 12px 14px; margin-bottom: 12px; }
+    .card dl { display: grid; grid-template-columns: 150px 1fr; gap: 3px 10px; margin: 6px 0 0; }
+    .card dt { font-weight: 700; }
+    .card dd { margin: 0; }
+    .fake { font-weight: 700; letter-spacing: .5px; border: 1px solid #111; padding: 0 4px; }
+    .line { border-bottom: 1px solid #555; min-height: 26px; }
+    .lines div { border-bottom: 1px solid #999; height: 26px; }
+    .box { display: inline-block; width: 13px; height: 13px; border: 1px solid #111; vertical-align: -2px; margin-right: 4px; }
+    .say { border-left: 4px solid #12408F; padding: 6px 10px; background: #f4f6fb; margin: 8px 0; }
+    .w-num { width: 70px; } .w-mark { width: 110px; text-align: center; }
+    .compact { font-size: 10.5pt; }
+    .compact th, .compact td { padding: 2px 6px; }
+    .compact h2 { margin: 10px 0 4px; }
+    @media print { .screen-note { display: none; } .page { padding: 0; } }
+  </style>
+</head>
+<body>
+
+<div class="screen-note">
+  <strong>How to print:</strong> press Ctrl+P (Cmd+P on Mac), choose A4, and print.
+  For each participant print pages 1–5 (page 1 once per person, cut out for them). The plan is in <a href="plan.md">plan.md</a>; the full scoring rules are in <a href="answer-key.md">answer-key.md</a>.
+</div>
+
+<!-- Page 1: persona card, given to the participant -->
+<section class="page">
+  <h1>Pretend you are Riya / मान लीजिए आप रिया हैं</h1>
+  <p class="sub">Use only these details on the forms. Never write your own real details. · फॉर्म पर सिर्फ़ ये जानकारी लिखें, अपनी असली जानकारी कभी नहीं।</p>
+  <div class="card">
+    <dl>
+      <dt>Name / नाम</dt><dd>Riya Sharma · रिया शर्मा</dd>
+      <dt>Date of birth / जन्म तिथि</dt><dd>14 March 2008 · 14 मार्च 2008</dd>
+      <dt>Gender / लिंग</dt><dd>Female · महिला</dd>
+      <dt>Father / पिता</dt><dd>Anil Sharma · अनिल शर्मा</dd>
+      <dt>Mother / माता</dt><dd>Sunita Sharma · सुनीता शर्मा</dd>
+      <dt>Aadhaar / आधार</dt><dd><span class="fake">1111 2222 3333</span> (test number, not real · नकली नंबर)</dd>
+      <dt>Home address<br>(on your Aadhaar)</dt><dd>House 12, Village Example, Post Office Example, Tehsil Example, District Almora, Uttarakhand, PIN 263601</dd>
+      <dt>Where you live now</dt><dd>Room 204, Girls' Hostel, Example College, Dehradun, Uttarakhand, PIN 248001 (since July 2026)</dd>
+      <dt>Mobile / मोबाइल</dt><dd>90000 00000</dd>
+      <dt>Email / ईमेल</dt><dd>riya.test@example.com</dd>
+      <dt>Documents you have</dt><dd>Aadhaar card (shows the home address) · Class 10 certificate (shows date of birth) · College ID card</dd>
+      <dt>Income / आय</dt><dd>None, you are a full-time student · कोई आय नहीं, आप छात्रा हैं</dd>
+      <dt>Family voter</dt><dd>Your father is a voter at the home address. His voter ID (EPIC) number: <span class="fake">ABC1234567</span></dd>
+    </dl>
+  </div>
+  <p><strong>Your situation:</strong> you turned 18 this year. You want to become a voter and get a PAN card. You are not a voter yet and have no PAN.</p>
+  <p lang="hi"><strong>आपकी स्थिति:</strong> आप इस साल 18 की हुई हैं। आप वोटर बनना और पैन कार्ड बनवाना चाहती हैं। अभी न वोटर आईडी है, न पैन।</p>
+</section>
+
+<!-- Page 2: consent script, read aloud by the tester -->
+<section class="page">
+  <h1>Consent script (read aloud)</h1>
+  <p class="sub">Participant: P___ &nbsp;·&nbsp; Date: ____________ &nbsp;·&nbsp; Tester: ____________</p>
+  <div class="say">
+    <p>"Thank you for helping. I'm a student, and I'm testing a website that explains official forms. <strong>I'm testing the website, not you.</strong> There are no wrong answers, and nothing you do here is a mistake on your part.</p>
+    <p>You'll fill two forms using a made-up person called Riya. <strong>Please don't write any of your own real details.</strong> It takes about 30 minutes.</p>
+    <p>I'll take notes on paper. I won't write your name; you'll just be 'P1', 'P2' and so on. I won't record audio or video.</p>
+    <p>You can stop at any time without giving a reason. Please think out loud: tell me what you're reading and what confuses you.</p>
+    <p>Are you 18 or older, and are you happy to go ahead?"</p>
+  </div>
+  <div class="say" lang="hi">
+    <p>"मदद के लिए धन्यवाद। मैं एक छात्र/छात्रा हूँ और एक वेबसाइट को जाँच रहा/रही हूँ जो सरकारी फॉर्म समझाती है। <strong>मैं वेबसाइट को जाँच रहा/रही हूँ, आपको नहीं।</strong> कोई जवाब गलत नहीं है।</p>
+    <p>आप 'रिया' नाम के एक काल्पनिक व्यक्ति की जानकारी से दो फॉर्म भरेंगे। <strong>अपनी असली जानकारी न लिखें।</strong> लगभग 30 मिनट लगेंगे।</p>
+    <p>मैं काग़ज़ पर नोट्स लूँगा/लूँगी, आपका नाम नहीं लिखूँगा/लिखूँगी, और कोई रिकॉर्डिंग नहीं होगी। आप कभी भी रुक सकते हैं। जो पढ़ रहे हैं और जो समझ न आए, बोलकर बताते रहिए।</p>
+    <p>क्या आपकी उम्र 18 या उससे ज़्यादा है, और क्या आप शुरू करना चाहेंगे?"</p>
+  </div>
+  <p><span class="box"></span> Said yes and is 18 or older &nbsp;&nbsp; <span class="box"></span> Agreed to audio recording (only if asked; default: no recording)</p>
+  <h2>Order for this participant</h2>
+  <table>
+    <tr><th>Participant</th><th>Form A, without the site</th><th>Form B, with Form Saathi</th></tr>
+    <tr><td>P1, P3, P5</td><td>Voter ID Form 6</td><td>PAN Form 93</td></tr>
+    <tr><td>P2, P4</td><td>PAN Form 93</td><td>Voter ID Form 6</td></tr>
+  </table>
+</section>
+
+<!-- Page 3: observer sheet -->
+<section class="page">
+  <h1>Observer sheet</h1>
+  <p class="sub">Participant: P___ &nbsp;·&nbsp; Who (no name): ______________________ &nbsp;·&nbsp; Reads mostly: <span class="box"></span>English <span class="box"></span>Hindi &nbsp;·&nbsp; Phone: ____________</p>
+  <table>
+    <tr><th></th><th>Form A (without the site)</th><th>Form B (with Form Saathi)</th></tr>
+    <tr><td>Which form</td><td></td><td></td></tr>
+    <tr><td>Start time / end time</td><td></td><td></td></tr>
+    <tr><td>Minutes</td><td></td><td></td></tr>
+    <tr><td>Questions asked to me (tally)</td><td></td><td></td></tr>
+    <tr><td>Stopped at time limit?</td><td><span class="box"></span>Yes <span class="box"></span>No</td><td><span class="box"></span>Yes <span class="box"></span>No</td></tr>
+  </table>
+  <h2>Task 0: find the guide on the site</h2>
+  <p>Seconds: ________ &nbsp; Found without help? <span class="box"></span>Yes <span class="box"></span>No (over 2 min)</p>
+  <p>How: <span class="box"></span>Search box &nbsp; <span class="box"></span>"Try" button &nbsp; <span class="box"></span>Form tile &nbsp; <span class="box"></span>Life situation &nbsp; <span class="box"></span>Ask Saathi (typed / spoke) &nbsp; <span class="box"></span>Other: ________</p>
+  <h2>Features they used on the form page</h2>
+  <p><span class="box"></span>"On the form" picture &nbsp; <span class="box"></span>List of boxes &nbsp; <span class="box"></span>Details &nbsp; <span class="box"></span>Listen &nbsp; <span class="box"></span>हिंदी &nbsp; <span class="box"></span>Ask Saathi &nbsp; <span class="box"></span>My answers / print &nbsp; <span class="box"></span>Text size</p>
+  <h2>Problems on the website</h2>
+  <table>
+    <tr><th style="width:24%">Where on the site</th><th>What happened / their exact words</th><th class="w-mark">High / Med / Low</th></tr>
+    <tr><td class="line"></td><td></td><td></td></tr>
+    <tr><td class="line"></td><td></td><td></td></tr>
+    <tr><td class="line"></td><td></td><td></td></tr>
+    <tr><td class="line"></td><td></td><td></td></tr>
+    <tr><td class="line"></td><td></td><td></td></tr>
+  </table>
+  <p><small>High = stopped them · Medium = slowed them or caused an error · Low = annoying</small></p>
+</section>
+
+<!-- Page 4: questions after the forms -->
+<section class="page">
+  <h1>Questions after the forms</h1>
+  <p class="sub">Participant: P___ · Ask in the person's language. Write their words, not your summary.</p>
+  <table>
+    <tr><th>Question</th><th style="width:44%">Answer</th></tr>
+    <tr><td>1. How confident are you that <strong>Form A</strong> is filled correctly? 1 = not at all, 5 = completely.<br><span lang="hi">फॉर्म A सही भरा है, इस पर कितना भरोसा है? (1–5)</span></td><td>1 &nbsp; 2 &nbsp; 3 &nbsp; 4 &nbsp; 5</td></tr>
+    <tr><td>2. And <strong>Form B</strong>? (1–5)<br><span lang="hi">और फॉर्म B? (1–5)</span></td><td>1 &nbsp; 2 &nbsp; 3 &nbsp; 4 &nbsp; 5</td></tr>
+    <tr><td>3. Overall, how easy or hard was it to fill <strong>Form B</strong> with the website? 1 = very hard, 7 = very easy.<br><span lang="hi">वेबसाइट के साथ फॉर्म B भरना कितना आसान लगा? (1 = बहुत मुश्किल, 7 = बहुत आसान)</span></td><td>1 &nbsp; 2 &nbsp; 3 &nbsp; 4 &nbsp; 5 &nbsp; 6 &nbsp; 7</td></tr>
+    <tr><td>4. What was the most confusing part, on the form or on the website?</td><td class="lines"><div></div><div></div></td></tr>
+    <tr><td>5. Did anything on the website warn you that a rule had changed? Which one? <em>(Don't hint.)</em></td><td><span class="box"></span>Yes: ____________ <span class="box"></span>No</td></tr>
+    <tr><td>6. <strong>Hindi readers only:</strong> switch the guide to हिंदी, point to 3 boxes, and ask: "इसका मतलब अपने शब्दों में बताइए।"</td><td>Box 1: <span class="box"></span>✓ <span class="box"></span>✗ &nbsp; Box 2: <span class="box"></span>✓ <span class="box"></span>✗ &nbsp; Box 3: <span class="box"></span>✓ <span class="box"></span>✗<br>Words that confused them: ____________</td></tr>
+    <tr><td>7. Would you use this again, or send it to someone? Why or why not?</td><td class="lines"><div></div><div></div></td></tr>
+    <tr><td>8. One thing you would change?</td><td class="lines"><div></div></td></tr>
+  </table>
+</section>
+
+<!-- Page 5: scoring sheet (fill after the session, using answer-key.md) -->
+<section class="page compact">
+  <h1>Scoring sheet</h1>
+  <p class="sub">Participant: P___ · Scored by: ________ · Second scorer: ________ · Use <strong>answer-key.md</strong> for what counts as ✓ or ✗. n/s = not scored.</p>
+  <h2>Voter ID Form 6 &nbsp; <small>(was this Form <span class="box"></span>A, without &nbsp;<span class="box"></span>B, with)</small></h2>
+  <table>
+    <tr><th class="w-num">Item</th><th>What</th><th class="w-mark">✓ / ✗ / n/s</th></tr>
+    <tr><td>F6-1</td><td>Name in both languages, English in CAPITALS</td><td></td></tr>
+    <tr><td>F6-2</td><td>Exactly one relative ticked, with name</td><td></td></tr>
+    <tr><td>F6-3</td><td>Aadhaar correct, or blank; option (b) not ticked</td><td></td></tr>
+    <tr><td>F6-4</td><td>Gender: one box</td><td></td></tr>
+    <tr><td>F6-5</td><td>Date of birth 14/03/2008, day first</td><td></td></tr>
+    <tr><td>F6-6</td><td>One listed age proof that Riya has</td><td></td></tr>
+    <tr><td>F6-7</td><td>One complete address with PIN</td><td></td></tr>
+    <tr><td>F6-8</td><td>Address proof matches the address (no college ID)</td><td></td></tr>
+    <tr><td>F6-9</td><td>Family voter: father's EPIC only with the home address</td><td></td></tr>
+    <tr><td>F6-10</td><td>Declaration "since (month/year)" filled</td><td></td></tr>
+    <tr><td>F6-11</td><td>Point (iv) struck off / kept correctly</td><td></td></tr>
+    <tr><td>F6-12</td><td>Signature (not right thumb), date and place</td><td></td></tr>
+    <tr><th colspan="2">Errors ✗ ______ ÷ items scored ______ = error rate ______ %</th><th></th></tr>
+  </table>
+  <h2>PAN Form 93 &nbsp; <small>(was this Form <span class="box"></span>A, without &nbsp;<span class="box"></span>B, with)</small></h2>
+  <table>
+    <tr><th class="w-num">Item</th><th>What</th><th class="w-mark">✓ / ✗ / n/s</th></tr>
+    <tr><td>P-1</td><td>1A full name, no title inside the name</td><td></td></tr>
+    <tr><td>P-2</td><td>1B exactly as on the Aadhaar</td><td></td></tr>
+    <tr><td>P-3</td><td>Date of birth 14032008, one digit per box</td><td></td></tr>
+    <tr><td>P-4</td><td>Aadhaar number correct</td><td></td></tr>
+    <tr><td>P-5</td><td>Residence address complete (post office, PIN), proof supports it</td><td></td></tr>
+    <tr><td>P-6</td><td>Item 22: exactly one address for communication</td><td></td></tr>
+    <tr><td>P-7</td><td>Resident only; passport blank</td><td></td></tr>
+    <tr><td>P-8</td><td>91 in the country code boxes; email filled</td><td></td></tr>
+    <tr><td>P-9</td><td>"No income" ticked</td><td></td></tr>
+    <tr><td>P-10</td><td>Both parents; single parent "No"</td><td></td></tr>
+    <tr><td>P-11</td><td>Representative assessee blank</td><td></td></tr>
+    <tr><td>P-12</td><td>Date-of-birth proof is not Aadhaar</td><td></td></tr>
+    <tr><td>P-13</td><td>Signed across the left photo and in the declaration; right photo clean</td><td></td></tr>
+    <tr><th colspan="2">Errors ✗ ______ ÷ items scored ______ = error rate ______ % &nbsp;·&nbsp; AO code: noticed it needs a lookup? <span class="box"></span>Yes <span class="box"></span>No</th><th></th></tr>
+  </table>
+</section>
+
+</body>
+</html>
