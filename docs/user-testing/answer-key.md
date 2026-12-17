@@ -70,6 +70,6 @@ The key is written for the test persona, **Riya Sharma** (see the persona card i
 
 **Not scored:** the AO code (item 16). The form says it "must be filled up", but real applicants look it up at a PAN centre or online, which isn't possible in the test. Just note whether the person **noticed** it needs a lookup (Yes / No).
 
-**Not scored, ask afterwards:** "Which document would you give to prove your date of birth?" The form itself only has tick boxes in item 23; it does not say which documents count, and refers to Rule 158 of the Income-tax Rules instead. Note the answer, but don't score it.
+**Not scored, ask afterwards:** "Which document would you give to prove your date of birth?" The right answer is the **Class 10 certificate**. Protean's [Documents to be Submitted](https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html) table for Form 93 marks Aadhaar "No" for date of birth, and "Matriculation certificate or mark sheet" "Yes" (checked 17 December 2026). It isn't scored because the form itself has only tick boxes in item 23, so nothing about the choice is written on the paper. Note the answer, and whether it was right.
 
 **Not scored on either form:** pasting photos. There are no photos in the test.

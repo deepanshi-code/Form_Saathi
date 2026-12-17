@@ -2,7 +2,10 @@
 // Account Number [For an Individual being a Citizen of India]" (5-page PDF with its printed Notes and
 // "Guidelines for filling Form No. 93", file dated 31-03-2026 on tinpan.proteantech.in), Protean's
 // pages "Documents to be Submitted" and "Steps for online PAN application (Form 93 / Form 94)", and
-// Protean's article "Major PAN Application Changes (April 2026)". Form 93 replaced Form 49A from
+// Protean's article "Major PAN Application Changes (April 2026)".
+// Proof table: https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html (Protean,
+// "Documents to be Submitted", Form 93). It marks Aadhaar Yes for identity and address, No for date of
+// birth (rechecked 17-12-2026). The Form 93 PDF itself has no document list; it refers to Rule 158. Form 93 replaced Form 49A from
 // 1 April 2026. Every statement below comes from those documents. If something is not stated in
 // them, the guide says "ask at the PAN centre / check the official site" instead of guessing.
 
@@ -220,8 +223,8 @@ window.FORMS.push({
         hi: "खाना 23 के तीनों खानों पर टिक करें और कॉपियाँ लगाएँ। आधार, भारतीय पासपोर्ट, ड्राइविंग लाइसेंस और वोटर आईडी पहचान और पते, दोनों के लिए मान्य हैं। जन्म तिथि के लिए आधार मान्य नहीं है: पासपोर्ट, ड्राइविंग लाइसेंस, वोटर आईडी, 10वीं (मैट्रिक) का प्रमाणपत्र या मार्कशीट, जन्म प्रमाणपत्र, या सूची का कोई और दस्तावेज़ दें। 01.10.2023 या उसके बाद जन्मे बच्चों के लिए जन्म प्रमाणपत्र ज़रूरी है। पते के प्रमाण के लिए बिल और बैंक स्टेटमेंट तीन महीने से पुराने न हों। नाबालिग के लिए माता-पिता या अभिभावक के दस्तावेज़ पहचान (नाबालिग के आधार के साथ) और पते के प्रमाण माने जाते हैं।"
       },
       changed: {
-        en: "Changed from 1 April 2026: Protean says Aadhaar is no longer accepted as proof of date of birth for PAN. It still works as proof of identity and address. Keep a separate date-of-birth document ready.",
-        hi: "1 अप्रैल 2026 से बदला: प्रोटियन के अनुसार अब पैन के लिए आधार को जन्म तिथि का प्रमाण नहीं माना जाता। पहचान और पते के प्रमाण के रूप में आधार अब भी मान्य है। जन्म तिथि के लिए अलग दस्तावेज़ तैयार रखें।"
+        en: "Changed from 1 April 2026: Protean's \"Documents to be Submitted\" list for Form 93 marks Aadhaar \"No\" for date of birth. It still works as proof of identity and address. Keep a separate date-of-birth document ready.",
+        hi: "1 अप्रैल 2026 से बदला: फॉर्म 93 के लिए प्रोटियन की \"Documents to be Submitted\" सूची में आधार जन्म तिथि के प्रमाण के लिए \"No\" है। पहचान और पते के प्रमाण के रूप में आधार अब भी मान्य है। जन्म तिथि के लिए अलग दस्तावेज़ तैयार रखें।"
       },
       documents: {
         en: [
