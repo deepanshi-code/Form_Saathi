@@ -13,6 +13,7 @@ Object.assign(window.LAYOUT, {
     spots: [
       [{ page: 0, x: 5.55, y: 21.26, w: 89.41, h: 6.89 }],   // 1A Name
       [{ page: 0, x: 5.55, y: 28.15, w: 89.41, h: 6.41 }],   // 1B Name as per Aadhaar
+      [{ page: 0, x: 5.55, y: 34.56, w: 89.41, h: 1.54 }],   // 2 Gender
       [{ page: 0, x: 5.55, y: 36.1, w: 89.41, h: 1.66 }],    // 3 Date of birth
       [{ page: 0, x: 5.55, y: 37.77, w: 89.41, h: 1.78 }],   // 4 Aadhaar
       [{ page: 0, x: 5.55, y: 39.67, w: 89.41, h: 23.28 }, { page: 1, x: 5.55, y: 48.81, w: 89.41, h: 2.38 }], // 5, 6 & 22 Addresses
@@ -24,6 +25,7 @@ Object.assign(window.LAYOUT, {
       [{ page: 1, x: 5.55, y: 19.0, w: 89.41, h: 28.03 }],   // 17-21 Representative assessee
       [{ page: 1, x: 5.55, y: 53.68, w: 89.41, h: 4.39 }],   // 23 Proof documents
       [{ page: 0, x: 7.56, y: 2.61, w: 16.97, h: 15.32 }, { page: 0, x: 74.29, y: 2.61, w: 17.14, h: 15.32 }], // Photographs
+      [{ page: 1, x: 5.55, y: 63.0, w: 89.41, h: 14.2 }],    // Verification & declaration
       [{ page: 0, x: 7.56, y: 2.61, w: 16.97, h: 15.32 }, { page: 1, x: 53.45, y: 77.2, w: 38.15, h: 11.88 }]  // Signature
     ]
   }

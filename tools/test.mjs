@@ -69,14 +69,16 @@ for (const [q, kind, want] of home) {
 
 // ---------- On the PAN form page: question -> box ----------
 const pan = [
-  ["date of birth mein kya likhu", 3],
-  ["pita ka naam", 9],
-  ["माता का नाम", 9],
-  ["signature kahan karna hai", 14],
-  ["photo kaisa ho", 13],
-  ["mobile number", 7],
-  ["aadhaar number", 4],
-  ["address kya likhe", 5]
+  ["date of birth mein kya likhu", 4],
+  ["pita ka naam", 10],
+  ["माता का नाम", 10],
+  ["signature kahan karna hai", 16],
+  ["photo kaisa ho", 14],
+  ["mobile number", 8],
+  ["aadhaar number", 5],
+  ["address kya likhe", 6],
+  ["gender kya tick karu", 3],
+  ["in the capacity of kya likhe", 15]
 ];
 for (const [q, box] of pan) {
   const m = findMatch(q, "pan-application");

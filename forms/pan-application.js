@@ -65,6 +65,20 @@ window.FORMS.push({
       }
     },
     {
+      label: { en: "2. Gender", hi: "2. लिंग" },
+      quick: { en: "Tick one: Male, Female or Transgender; it is mandatory", hi: "कोई एक टिक करें: Male, Female या Transgender; यह ज़रूरी है" },
+      meaning: {
+        en: "Options on the form: Male, Female, Transgender. The form says \"select one\".",
+        hi: "फॉर्म पर विकल्प: Male (पुरुष), Female (महिला), Transgender (ट्रांसजेंडर)। फॉर्म पर लिखा है \"select one\" यानी कोई एक चुनें।"
+      },
+      write: {
+        en: "Tick exactly one box. The guidelines for Form 93 say it is mandatory to select one of the options as applicable.",
+        hi: "सिर्फ़ एक खाने पर टिक करें। फॉर्म 93 के निर्देशों के अनुसार इनमें से कोई एक विकल्प चुनना ज़रूरी है।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: { en: ["Leaving item 2 blank", "Ticking more than one box"], hi: ["खाना 2 खाली छोड़ना", "एक से ज़्यादा खानों पर टिक करना"] }
+    },
+    {
       label: { en: "3. Date of Birth", hi: "3. जन्म तिथि" },
       quick: { en: "DDMMYYYY, one digit per box; must match DOB proof (not Aadhaar)", hi: "दिन-महीना-साल, हर खाने में एक अंक; जन्म तिथि प्रमाण (आधार नहीं) से मेल खाए" },
       meaning: { en: "The day you were born.", hi: "आपके जन्म की तारीख।" },
@@ -258,6 +272,23 @@ window.FORMS.push({
       mistakes: {
         en: ["Stapling or clipping the photos", "A coloured background or an old or blurry photo", "Any signature or mark on the right-side photo"],
         hi: ["फ़ोटो स्टेपल या क्लिप करना", "रंगीन बैकग्राउंड, पुरानी या धुंधली फ़ोटो", "दाईं ओर वाली फ़ोटो पर हस्ताक्षर या कोई निशान"]
+      }
+    },
+    {
+      label: { en: "Verification & Declaration (name, capacity, place, date)", hi: "सत्यापन और घोषणा (नाम, हैसियत, जगह, तारीख़)" },
+      quick: { en: "\"I, (your name), in the capacity of Self\"; then place and date", hi: "\"I, (आपका नाम), in the capacity of Self\"; फिर जगह और तारीख़" },
+      meaning: {
+        en: "On the last page, above the signature box. In (a) you confirm that everything in the form is true. In (b) you declare that the applicant does not already have a PAN, and that you are liable for legal consequences under the Income-tax Act, 2025 if this is incorrect.",
+        hi: "आख़िरी पेज पर, हस्ताक्षर वाले खाने के ऊपर। (a) में आप पुष्टि करते हैं कि फॉर्म में लिखी हर बात सच है। (b) में आप घोषणा करते हैं कि आवेदक के पास पहले से पैन नहीं है, और ग़लत होने पर आयकर अधिनियम, 2025 के तहत क़ानूनी कार्रवाई हो सकती है।"
+      },
+      write: {
+        en: "After \"I,\" write your full name. After \"in the capacity of\" write \"Self\" if you are applying for yourself. \"Representative Assessee\" is only for the person who applies on someone else's behalf (Part E, for example for a minor). Then fill Place and Date. The form also has Name and Designation lines under the signature box; the form's guidelines don't explain them, so if you are unsure, ask at the PAN centre / check the official site.",
+        hi: "\"I,\" के बाद अपना पूरा नाम लिखें। \"in the capacity of\" के बाद \"Self\" लिखें, अगर आप अपने लिए आवेदन कर रहे हैं। \"Representative Assessee\" सिर्फ़ उस व्यक्ति के लिए है जो किसी और की ओर से आवेदन करता है (भाग E, जैसे नाबालिग के लिए)। फिर Place (जगह) और Date (तारीख़) भरें। हस्ताक्षर वाले खाने के नीचे Name और Designation की लाइनें भी हैं; फॉर्म के निर्देशों में इनके बारे में कुछ नहीं लिखा, इसलिए पक्का न हो तो पैन केंद्र पर पूछें / आधिकारिक साइट देखें।"
+      },
+      documents: { en: [], hi: [] },
+      mistakes: {
+        en: ["Leaving the capacity blank", "Writing \"Representative Assessee\" when applying for yourself", "Missing the place or date", "Applying when you already have a PAN"],
+        hi: ["हैसियत (capacity) खाली छोड़ना", "अपने लिए आवेदन करते समय \"Representative Assessee\" लिखना", "जगह या तारीख़ न भरना", "पहले से पैन होते हुए आवेदन करना"]
       }
     },
     {
