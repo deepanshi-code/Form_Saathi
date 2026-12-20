@@ -99,6 +99,11 @@ for (const [q, box] of pan) {
   test(`PAN page: "passport banwana hai" -> passport form, not a PAN box`, m.kind === "forms" && m.picks[0].id === "passport-fresh", describe(m));
 }
 
+for (const [q, id, label] of [["passport number", "pan-application", "Passport Number"], ["aadhaar number", "voter-id-form-6", "Aadhaar details"]]) {
+  const m = findMatch(q, id);
+  test(`${id} page: "${q}" -> its "${label}" box`, m.kind === "box" && m.form.fields[m.index].label.en.includes(label), describe(m));
+}
+
 // ---------- On the Census 2027 page: question -> box ----------
 const census = [
   ["date of birth kaise likhe", 4],
@@ -119,7 +124,7 @@ for (const [q, box] of census) {
   const m = findMatch("voter id banwana hai", "census-2027");
   test(`Census page: "voter id banwana hai" -> voter form, not a census box`, m.kind === "forms" && m.picks[0].id === "voter-id-form-6", describe(m));
 }
-for (const [q, want] of [["voter id", "voter-id-form-6"], ["वोटर आईडी", "voter-id-form-6"], ["bank account", "bob-account-opening"], ["bank account kholna hai", "bob-account-opening"], ["aadhaar update karna hai", "aadhaar-update"], ["jaati praman patra chahiye", "uk-caste-certificate"]]) {
+for (const [q, want] of [["voter id", "voter-id-form-6"], ["voter id number", "voter-id-form-6"], ["वोटर आईडी नंबर", "voter-id-form-6"], ["वोटर आईडी", "voter-id-form-6"], ["bank account", "bob-account-opening"], ["bank account kholna hai", "bob-account-opening"], ["aadhaar update karna hai", "aadhaar-update"], ["jaati praman patra chahiye", "uk-caste-certificate"]]) {
   const m = findMatch(q, "census-2027");
   test(`Census page: "${q}" -> ${want}, not a census box`, m.kind === "forms" && m.picks.some(f => f.id === want), describe(m));
 }

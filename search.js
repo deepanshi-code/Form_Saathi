@@ -35,7 +35,7 @@ const SYNONYMS = {
   bharna: "fill", bhare: "fill", bharu: "fill", "भरना": "fill", "भरें": "fill", likhna: "fill write",
   cheque: "cheque", check: "cheque", chek: "cheque", chequebook: "cheque book", checkbook: "cheque book", "चेक": "cheque", leaf: "cheque", bounce: "cheque",
   nominee: "nominee nomination", "नॉमिनी": "nominee", kyc: "kyc", tds: "tds", interest: "tds",
-  income: "income", aay: "income", "आय": "income", seid: "self enumeration", caste: "caste", jati: "caste", jaati: "caste", jaat: "caste", "जाति": "caste",
+  income: "income", aay: "income", "आय": "income", seid: "self enumeration", "आईडी": "id", "नंबर": "number", caste: "caste", jati: "caste", jaati: "caste", jaat: "caste", "जाति": "caste",
   domicile: "domicile residence", niwas: "residence", "निवास": "residence", police: "police", "पुलिस": "police",
   ragging: "ragging", loan: "loan", karz: "loan", "लोन": "loan", "ऋण": "loan",
   census: "census", janganana: "census", jangarna: "census", jangadna: "census", jansankhya: "census", janshankhya: "census",
@@ -131,14 +131,36 @@ const EVERYDAY = new Set(["dena", "dene", "lena", "देना", "देने"
 // talks about bank accounts and Aadhaar, not about the bank or Aadhaar forms. The box keeps the
 // question when nothing asks to get or change something, the question has a word of its own
 // beyond form names, and every word that points to another form also appears in that box.
+// Splits the question's words: "pointing" words name another form (voter, passport, bank),
+// "asking" words are the rest of the question (kitne, zaroori, nahi).
+function splitQuestion(tokens, form) {
+  const others = window.FORMS.filter(f => f.id !== form.id);
+  const boxWord = t => BOX_WORDS.has(t) || (SYNONYMS[t] && SYNONYMS[t].split(" ").every(x => BOX_WORDS.has(x)));
+  const pointing = tokens.filter(t => !isGenericWord(t) && !boxWord(t) && !EVERYDAY.has(t) && others.some(f => scoreForm([t], f) > 0));
+  // A Hindi word that only stands for these ("नंबर" = number) isn't a question word either.
+  const plain = t => pointing.includes(t) || isGenericWord(t) || BOX_WORDS.has(t);
+  const asking = tokens.filter(t => !plain(t) && !(SYNONYMS[t] && SYNONYMS[t].split(" ").every(plain)));
+  return { pointing, asking };
+}
+
 function boxCoversQuestion(query, tokens, form, index) {
   if (tokens.some(t => LEAVE.has(t)) || WANT.test(query)) return false;
   const field = form.fields[index];
-  const others = window.FORMS.filter(f => f.id !== form.id);
-  const pointing = tokens.filter(t => !isGenericWord(t) && !BOX_WORDS.has(t) && !EVERYDAY.has(t) && others.some(f => scoreForm([t], f) > 0));
-  // "voter id" alone just names another form; "kitne bank account" asks something about this box.
-  const asking = tokens.filter(t => !pointing.includes(t) && !isGenericWord(t) && !BOX_WORDS.has(t));
-  return asking.length > 0 && pointing.every(t => scoreField([t], field) > 0);
+  const { pointing, asking } = splitQuestion(tokens, form);
+  // "voter id" alone just names another form; "kitne bank account" asks something about this box;
+  // "passport number" on the PAN page names a box ("Passport Number"), but "bank account" alone
+  // names the bank forms.
+  const inLabel = t => labelScore([t], field.label.en) > 0 || labelScore([t], field.label.hi) > 0;
+  return pointing.every(t => scoreField([t], field) > 0) &&
+    (asking.length > 0 || (pointing.every(inLabel) && tokens.some(t => BOX_WORDS.has(t) && scoreField([t], field) > 0)));
+}
+
+// "voter id number" on the census page is just another form's name plus a box word: open that form.
+// "aadhaar number" on the PAN page stays, because the box itself is called "Aadhaar Number".
+function namesOtherForm(tokens, form, index) {
+  const label = form.fields[index].label;
+  const { pointing, asking } = splitQuestion(tokens, form);
+  return asking.length === 0 && pointing.some(t => labelScore([t], label.en) === 0 && labelScore([t], label.hi) === 0);
 }
 
 // Decides what a question is about. currentId is the open form (or null on the home page).
@@ -164,7 +186,7 @@ function findMatch(query, currentId) {
     const best = form.fields.map((f, i) => ({ i, s: scoreField(tokens, f) })).sort((a, b) => b.s - a.s)[0];
     const formTokens = tokens.filter(t => !BOX_WORDS.has(t));
     const other = forms.filter(f => f.id !== form.id).map(f => scoreForm(formTokens, f)).sort((a, b) => b - a)[0] || 0;
-    if (best && best.s >= 1.7 && (other <= best.s || boxCoversQuestion(query, tokens, form, best.i))) return { kind: "box", form, index: best.i };
+    if (best && best.s >= 1.7 && !namesOtherForm(tokens, form, best.i) && (other <= best.s || boxCoversQuestion(query, tokens, form, best.i))) return { kind: "box", form, index: best.i };
   }
 
   // 2. A life situation ("getting married", "going abroad") that matches clearly.
