@@ -53,7 +53,7 @@ const STOP = new Set(("i me my mine we want wanted need to a an the of for in on
 
 // Words that describe a box on almost every form. They point to a box on the open form,
 // never to a different form.
-const BOX_WORDS = new Set("name date birth dob address number photo photograph signature mobile contact email father mother parent husband wife spouse guardian gender sex age id caste".split(" "));
+const BOX_WORDS = new Set("name date birth dob address number photo photograph signature mobile contact email father mother parent husband wife spouse guardian gender sex age id".split(" "));
 
 function askTokens(text) {
   // "SE ID" is the census self-enumeration ID; "se" alone is a Hindi stop word ("from").
@@ -119,6 +119,26 @@ function scoreField(tokens, field) {
     (field.meaning ? askScore(tokens, field.meaning.en + " " + field.meaning.hi, 0.5) : 0);
 }
 
+// Words that ask to get or change something ("banwana", "kholna", "update"): the question is about another form.
+const LEAVE = new Set("new apply open change correction update".split(" "));
+// "chahiye" (I need) is a stop word for scoring, but here it means 'I want to get one'.
+const WANT = /\b(chahiye|chahie|chaiye|banwana|banvana|banana|banwani|banani)\b|चाहिए|बनवाना|बनाना/i;
+
+// Everyday verbs that appear in some form names ("आधार देना" in Form 6B) but don't name a form.
+const EVERYDAY = new Set(["dena", "dene", "lena", "देना", "देने", "लेना"]);
+
+// On a form page, "kitne bank account" or "aadhaar number dena zaroori" asks about a box that
+// talks about bank accounts and Aadhaar, not about the bank or Aadhaar forms. The box keeps the
+// question when nothing asks to get or change something and every word that points to another
+// form also appears in that box.
+function boxCoversQuestion(query, tokens, form, index) {
+  if (tokens.some(t => LEAVE.has(t)) || WANT.test(query)) return false;
+  const field = form.fields[index];
+  const others = window.FORMS.filter(f => f.id !== form.id);
+  const pointing = tokens.filter(t => !isGenericWord(t) && !BOX_WORDS.has(t) && !EVERYDAY.has(t) && others.some(f => scoreForm([t], f) > 0));
+  return pointing.every(t => scoreField([t], field) > 0);
+}
+
 // Decides what a question is about. currentId is the open form (or null on the home page).
 // Returns one of:
 //   { kind: "box", form, index }            a box on the open form
@@ -142,7 +162,7 @@ function findMatch(query, currentId) {
     const best = form.fields.map((f, i) => ({ i, s: scoreField(tokens, f) })).sort((a, b) => b.s - a.s)[0];
     const formTokens = tokens.filter(t => !BOX_WORDS.has(t));
     const other = forms.filter(f => f.id !== form.id).map(f => scoreForm(formTokens, f)).sort((a, b) => b - a)[0] || 0;
-    if (best && best.s >= 1.7 && other <= best.s) return { kind: "box", form, index: best.i };
+    if (best && best.s >= 1.7 && (other <= best.s || boxCoversQuestion(query, tokens, form, best.i))) return { kind: "box", form, index: best.i };
   }
 
   // 2. A life situation ("getting married", "going abroad") that matches clearly.
