@@ -129,14 +129,16 @@ const EVERYDAY = new Set(["dena", "dene", "lena", "देना", "देने"
 
 // On a form page, "kitne bank account" or "aadhaar number dena zaroori" asks about a box that
 // talks about bank accounts and Aadhaar, not about the bank or Aadhaar forms. The box keeps the
-// question when nothing asks to get or change something and every word that points to another
-// form also appears in that box.
+// question when nothing asks to get or change something, the question has a word of its own
+// beyond form names, and every word that points to another form also appears in that box.
 function boxCoversQuestion(query, tokens, form, index) {
   if (tokens.some(t => LEAVE.has(t)) || WANT.test(query)) return false;
   const field = form.fields[index];
   const others = window.FORMS.filter(f => f.id !== form.id);
   const pointing = tokens.filter(t => !isGenericWord(t) && !BOX_WORDS.has(t) && !EVERYDAY.has(t) && others.some(f => scoreForm([t], f) > 0));
-  return pointing.every(t => scoreField([t], field) > 0);
+  // "voter id" alone just names another form; "kitne bank account" asks something about this box.
+  const asking = tokens.filter(t => !pointing.includes(t) && !isGenericWord(t) && !BOX_WORDS.has(t));
+  return asking.length > 0 && pointing.every(t => scoreField([t], field) > 0);
 }
 
 // Decides what a question is about. currentId is the open form (or null on the home page).

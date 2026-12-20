@@ -119,7 +119,7 @@ for (const [q, box] of census) {
   const m = findMatch("voter id banwana hai", "census-2027");
   test(`Census page: "voter id banwana hai" -> voter form, not a census box`, m.kind === "forms" && m.picks[0].id === "voter-id-form-6", describe(m));
 }
-for (const [q, want] of [["bank account kholna hai", "bob-account-opening"], ["aadhaar update karna hai", "aadhaar-update"], ["jaati praman patra chahiye", "uk-caste-certificate"]]) {
+for (const [q, want] of [["voter id", "voter-id-form-6"], ["वोटर आईडी", "voter-id-form-6"], ["bank account", "bob-account-opening"], ["bank account kholna hai", "bob-account-opening"], ["aadhaar update karna hai", "aadhaar-update"], ["jaati praman patra chahiye", "uk-caste-certificate"]]) {
   const m = findMatch(q, "census-2027");
   test(`Census page: "${q}" -> ${want}, not a census box`, m.kind === "forms" && m.picks.some(f => f.id === want), describe(m));
 }
