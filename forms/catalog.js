@@ -61,7 +61,8 @@ window.CATALOG = {
   "rti-application":          { icon: "certificate", short: { en: "RTI application",       hi: "आरटीआई आवेदन" } },
   "us-visa-ds160":            { icon: "globe",       short: { en: "US visa (DS-160)",      hi: "अमेरिका वीज़ा (DS-160)" } },
   "form-124":                 { icon: "briefcase",   short: { en: "Form 124 (old 12BB)",   hi: "फॉर्म 124 (पुराना 12BB)" } },
-  "railway-reservation":      { icon: "card",        short: { en: "Train ticket slip",     hi: "रेल आरक्षण फॉर्म" } }
+  "railway-reservation":      { icon: "card",        short: { en: "Train ticket slip",     hi: "रेल आरक्षण फॉर्म" } },
+  "census-2027":              { icon: "home",        short: { en: "Census 2027 (janganana)", hi: "जनगणना 2027" } }
 };
 
 // Filter chips on the home page. A chip can cover more than one form category.

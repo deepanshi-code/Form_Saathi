@@ -58,10 +58,14 @@ const home = [
   ["birth certificate", "form", "birth-registration"],
   ["xyz qwerty", "none", null],
   // A form the site doesn't have must say so, not offer a guide that shares only "fill" or "apply".
-  ["main ghar ka mukhiya hoon, janshankhya ka form bharna hai", "none", null],
-  ["janganana form", "none", null],
-  ["जनगणना फॉर्म भरना है", "none", null],
-  ["census form kaise bhare", "none", null],
+  ["xyz form bharna hai", "none", null],
+  ["main ghar ka mukhiya hoon, janshankhya ka form bharna hai", "form", "census-2027"],
+  ["janganana form", "form", "census-2027"],
+  ["जनगणना फॉर्म भरना है", "form", "census-2027"],
+  ["census form kaise bhare", "form", "census-2027"],
+  ["head of family form", "form", "census-2027"],
+  ["parivar ka mukhiya form", "form", "census-2027"],
+  ["परिवार में किसी का देहांत", "event", "Someone in the family passed away"],
   ["khata kholna hai", "form", "sbi-account-opening"]
 ];
 for (const [q, kind, want] of home) {
@@ -93,6 +97,23 @@ for (const [q, box] of pan) {
 {
   const m = findMatch("passport banwana hai", "pan-application");
   test(`PAN page: "passport banwana hai" -> passport form, not a PAN box`, m.kind === "forms" && m.picks[0].id === "passport-fresh", describe(m));
+}
+
+// ---------- On the Census 2027 page: question -> box ----------
+const census = [
+  ["date of birth kaise likhe", 4],
+  ["mother tongue", 10],
+  ["jaati nahi batani", 7],
+  ["caste kya likhe", 7],
+  ["SE ID kya hai", 18]
+];
+for (const [q, box] of census) {
+  const m = findMatch(q, "census-2027");
+  test(`Census page: "${q}" -> box ${box}`, m.kind === "box" && m.index === box - 1, describe(m));
+}
+{
+  const m = findMatch("voter id banwana hai", "census-2027");
+  test(`Census page: "voter id banwana hai" -> voter form, not a census box`, m.kind === "forms" && m.picks[0].id === "voter-id-form-6", describe(m));
 }
 
 // ---------- Privacy: personal details removed before sending ----------

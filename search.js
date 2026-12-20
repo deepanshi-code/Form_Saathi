@@ -35,9 +35,14 @@ const SYNONYMS = {
   bharna: "fill", bhare: "fill", bharu: "fill", "भरना": "fill", "भरें": "fill", likhna: "fill write",
   cheque: "cheque", check: "cheque", chek: "cheque", chequebook: "cheque book", checkbook: "cheque book", "चेक": "cheque", leaf: "cheque", bounce: "cheque",
   nominee: "nominee nomination", "नॉमिनी": "nominee", kyc: "kyc", tds: "tds", interest: "tds",
-  income: "income", aay: "income", "आय": "income", caste: "caste", jati: "caste", "जाति": "caste",
+  income: "income", aay: "income", "आय": "income", seid: "self enumeration", caste: "caste", jati: "caste", jaati: "caste", jaat: "caste", "जाति": "caste",
   domicile: "domicile residence", niwas: "residence", "निवास": "residence", police: "police", "पुलिस": "police",
-  ragging: "ragging", loan: "loan", karz: "loan", "लोन": "loan", "ऋण": "loan"
+  ragging: "ragging", loan: "loan", karz: "loan", "लोन": "loan", "ऋण": "loan",
+  census: "census", janganana: "census", jangarna: "census", jangadna: "census", jansankhya: "census", janshankhya: "census",
+  jansankhiya: "census", "जनगणना": "census", "जनसंख्या": "census", "गणना": "census", ginti: "census", enumeration: "census",
+  enumerator: "census", pragnak: "census", "प्रगणक": "census",
+  mukhiya: "head household", "मुखिया": "head household", parivar: "family household", "परिवार": "family household",
+  family: "family household", household: "household", head: "head household"
 };
 
 // Small words that carry no meaning for finding a form.
@@ -48,10 +53,11 @@ const STOP = new Set(("i me my mine we want wanted need to a an the of for in on
 
 // Words that describe a box on almost every form. They point to a box on the open form,
 // never to a different form.
-const BOX_WORDS = new Set("name date birth dob address number photo photograph signature mobile contact email father mother parent husband wife spouse guardian gender sex age".split(" "));
+const BOX_WORDS = new Set("name date birth dob address number photo photograph signature mobile contact email father mother parent husband wife spouse guardian gender sex age id caste".split(" "));
 
 function askTokens(text) {
-  const words = text.toLowerCase().match(/[a-z0-9]+|[ऀ-ॿ]+/g) || [];
+  // "SE ID" is the census self-enumeration ID; "se" alone is a Hindi stop word ("from").
+  const words = text.toLowerCase().replace(/\bse[\s-]?id\b/g, "seid").match(/[a-z0-9]+|[ऀ-ॿ]+/g) || [];
   const out = [];
   words.forEach(w => {
     if (STOP.has(w)) return;
@@ -73,6 +79,8 @@ function askScore(tokens, text, weight) {
   });
   return score;
 }
+
+const EVENT_IGNORE = new Set(["family", "household", "head", "parivar", "परिवार", "mukhiya", "मुखिया"]);
 
 // Words found in many form names. They count less than words that pick out one form,
 // so "death certificate" finds death registration, not the other certificates.
@@ -138,8 +146,11 @@ function findMatch(query, currentId) {
   }
 
   // 2. A life situation ("getting married", "going abroad") that matches clearly.
+  // Everyday words ("family", "head") don't pick a life situation: "head of family form"
+  // must not open "Someone in the family passed away".
+  const eventTokens = tokens.filter(t => !EVENT_IGNORE.has(t));
   const events = (window.LIFE || []).map(ev => ({
-    ev, s: askScore(tokens, ev.title.en + " " + ev.title.hi, 2),
+    ev, s: askScore(eventTokens, ev.title.en + " " + ev.title.hi, 2),
     list: ev.forms.map(id => forms.find(f => f.id === id)).filter(Boolean)
   })).filter(x => x.list.length).sort((a, b) => b.s - a.s);
   if (events[0] && (events[0].s >= 4 || (events[0].s >= 2 && events[0].s >= topForm))) {

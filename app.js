@@ -364,10 +364,15 @@ function renderStaticText() {
 function searchForms(query) {
   // Search both languages and short names, so "बैंक", "bank" and "pan" all work.
   const q = query.trim().toLowerCase();
-  return window.FORMS.filter(form => {
+  const exact = window.FORMS.filter(form => {
     const m = meta(form);
     return [form.name.en, form.name.hi, form.category.en, form.category.hi, m.short.en, m.short.hi].join(" ").toLowerCase().includes(q);
   });
+  if (exact.length || typeof findMatch !== "function") return exact;
+  // Nothing contains the exact text ("janshankhya", "जनगणना फॉर्म"): use Ask Saathi's matching,
+  // which knows Hindi and Hinglish words and ignores filler words like "form" or "bharna".
+  const m = findMatch(query, null);
+  return m.kind === "forms" ? m.close : m.kind === "event" ? m.list : [];
 }
 
 // Command-style search: results appear as you type; arrow keys move, Enter opens.
