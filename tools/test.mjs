@@ -56,7 +56,13 @@ const home = [
   ["aadhar update", "form", "aadhaar-update"],
   ["death certificate", "form", "death-registration"],
   ["birth certificate", "form", "birth-registration"],
-  ["xyz qwerty", "none", null]
+  ["xyz qwerty", "none", null],
+  // A form the site doesn't have must say so, not offer a guide that shares only "fill" or "apply".
+  ["main ghar ka mukhiya hoon, janshankhya ka form bharna hai", "none", null],
+  ["janganana form", "none", null],
+  ["जनगणना फॉर्म भरना है", "none", null],
+  ["census form kaise bhare", "none", null],
+  ["khata kholna hai", "form", "sbi-account-opening"]
 ];
 for (const [q, kind, want] of home) {
   const m = findMatch(q);

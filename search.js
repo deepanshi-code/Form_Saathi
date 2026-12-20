@@ -43,8 +43,8 @@ const SYNONYMS = {
 // Small words that carry no meaning for finding a form.
 const STOP = new Set(("i me my mine we want wanted need to a an the of for in on at and or is are am be do does how what which where when " +
   "can should please help with about it this that get got make my form forms apply application " +
-  "mujhe muje mera meri mere hai hain ho karna karni karne kaise kya kahan kab ka ki ke ko se me mein par aur liye chahiye " +
-  "मुझे मेरा मेरी मेरे है हैं हो करना करनी करने कैसे क्या कहाँ कब का की के को से में पर और लिए चाहिए फॉर्म").split(" "));
+  "main hoon hun hu mujhe muje mera meri mere hai hain ho karna karni karne kaise kya kahan kab ka ki ke ko se me mein par aur liye chahiye " +
+  "मैं हूँ हूं मुझे मेरा मेरी मेरे है हैं हो करना करनी करने कैसे क्या कहाँ कब का की के को से में पर और लिए चाहिए फॉर्म").split(" "));
 
 // Words that describe a box on almost every form. They point to a box on the open form,
 // never to a different form.
@@ -76,7 +76,7 @@ function askScore(tokens, text, weight) {
 
 // Words found in many form names. They count less than words that pick out one form,
 // so "death certificate" finds death registration, not the other certificates.
-const GENERIC = new Set("certificate card account form registration application new apply open change correction".split(" "));
+const GENERIC = new Set("certificate card account form registration application new apply open change correction fill write".split(" "));
 
 function scoreForm(tokens, form) {
   const m = (window.CATALOG || {})[form.id] || { short: form.name };
@@ -85,6 +85,17 @@ function scoreForm(tokens, form) {
     askScore(t, form.category.en + " " + form.category.hi, 1) +
     askScore(t, form.id.replace(/-/g, " "), 2);
   return score(tokens.filter(t => !GENERIC.has(t))) + 0.4 * score(tokens.filter(t => GENERIC.has(t)));
+}
+
+// "bharna" means "fill" and "kholna" means "open": a word whose meanings are all generic is generic too.
+function isGenericWord(t) {
+  return GENERIC.has(t) || (SYNONYMS[t] && SYNONYMS[t].split(" ").every(x => GENERIC.has(x)));
+}
+
+// True when at least one word that picks out a form (not just "fill" or "apply") matches it.
+// Without this, "janshankhya ka form bharna hai" found the cheque guide through "fill" alone.
+function hasSpecificMatch(tokens, form) {
+  return scoreForm(tokens.filter(t => !isGenericWord(t)), form) > 0;
 }
 
 function labelScore(tokens, label) {
@@ -109,7 +120,11 @@ function scoreField(tokens, field) {
 function findMatch(query, currentId) {
   const tokens = askTokens(query);
   const forms = window.FORMS;
-  const ranked = forms.map(f => ({ f, s: scoreForm(tokens, f) })).filter(x => x.s > 0).sort((a, b) => b.s - a.s);
+  // If the question has its own words ("janshankhya"), a form must match one of them;
+  // a question of only generic words ("account kholna hai") may still match on those.
+  const needsSpecific = tokens.some(t => !isGenericWord(t));
+  const ranked = forms.map(f => ({ f, s: scoreForm(tokens, f) }))
+    .filter(x => x.s > 0 && (!needsSpecific || hasSpecificMatch(tokens, x.f))).sort((a, b) => b.s - a.s);
   const topForm = ranked[0] ? ranked[0].s : 0;
 
   // 1. On a form page, a matching box wins, unless the question clearly names another form
